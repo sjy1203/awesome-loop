@@ -1,4 +1,104 @@
 {
- "updated": "2026-11-28",
- "candidates": []
+ "updated": "2026-11-30",
+ "candidates": [
+  {
+   "id": "2611.37814",
+   "title": "Rectifying Latent Dynamics inside Looped Transformers",
+   "date": "2026-11-27",
+   "authors": [
+    "Jizhihui Liu",
+    "Mingyue Guo",
+    "Jinpeng Wang",
+    "Lu Wang",
+    "Yaowei Wang"
+   ],
+   "url": "https://arxiv.org/abs/2611.37814",
+   "terms": [
+    "looped transformer",
+    "looped transformers",
+    "looped language model",
+    "looped language models",
+    "recurrent depth"
+   ],
+   "abstract": "Looped transformers iteratively refine token representations in the hidden space, providing a promising way for latent reasoning. However, the test-time scaling of looped transformers is limited by the overthinking issue: the performance first peaks and then drops with the growth of loop iterations. We analyse the latent dynamics and identify two potential causes for this phenomenon: 1) an excessively large update in the first loop directly leads tokens into the wrong space; 2) the persistent an",
+   "cites_seeds": []
+  },
+  {
+   "id": "2611.37142",
+   "title": "Towards One-Loop Inference for Looped Language Models",
+   "date": "2026-11-27",
+   "authors": [
+    "Yifei Zhao",
+    "Ying Tang"
+   ],
+   "url": "https://arxiv.org/abs/2611.37142",
+   "terms": [
+    "looped language model",
+    "looped language models",
+    "looped model",
+    "looped models"
+   ],
+   "abstract": "Looped language models refine predictions through repeated hidden-state updates, but serial loops make inference costly. Can the effect of many loops be recovered with far fewer? We propose a paradigm in which a lightweight predictor uses the first native loop's output to estimate the final state for direct readout or the penultimate state for a final native loop to improve agreement with full-loop outputs. We provide conditions for reconstructing late states and a criterion for when to use the ",
+   "cites_seeds": []
+  },
+  {
+   "id": "2611.36567",
+   "title": "Loo-P beyond Language: Scaling Looped Transformers with Structured Residuals",
+   "date": "2026-11-26",
+   "authors": [
+    "Yiran Xu",
+    "Yawen Luo",
+    "Hanwen Jiang",
+    "Chongjian Ge",
+    "Zefan Cai"
+   ],
+   "url": "https://arxiv.org/abs/2611.36567",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Looped Transformers trade independent parameters for repeated computation, yet effective training, scaling, and performance at matched compute remain open questions. We introduce Loo-P, a pretraining recipe that combines structured residuals with hyperparameter transfer. Normalized module-wise and visit-wise coefficients allocate computation across attention, feed-forward modules, and recurrent visits, while coordinated residual and optimizer scaling support transfer across recurrence counts and",
+   "cites_seeds": []
+  },
+  {
+   "id": "2611.36219",
+   "title": "Looped-WAM: Efficient Robotic Manipulation via Looped World Action Modeling",
+   "date": "2026-11-26",
+   "authors": [
+    "Jingpeng Yang",
+    "Yikun Wang",
+    "Panjun Liu",
+    "Xinyao Zhuang",
+    "Weiye Xu",
+    "Jiajun Deng"
+   ],
+   "url": "https://arxiv.org/abs/2611.36219",
+   "terms": [
+    "looped transformer",
+    "recurrent depth"
+   ],
+   "abstract": "World Action Models (WAMs) have attracted increasing attention for their ability to jointly model robot actions and their visual consequences. However, their substantial computational and memory demands hinder efficient deployment. Existing acceleration strategies primarily focus on step distillation, feature reuse, and token pruning, with less attention to the parameter efficiency of the underlying architecture. In this paper, we propose Looped-WAM, a parameter-efficient WAM built on a looped T",
+   "cites_seeds": []
+  },
+  {
+   "id": "2611.35712",
+   "title": "Looped Transformers: When Does Recurrence Pay Off?",
+   "date": "2026-11-26",
+   "authors": [
+    "Minh Le",
+    "Truong Giang Doan",
+    "Bao-Ngoc Dao",
+    "Minh Chu Xuan",
+    "Binh Anh Nguyen",
+    "Pham Chau Long"
+   ],
+   "url": "https://arxiv.org/abs/2611.35712",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Looped Transformers repeatedly apply shared layers or blocks to evolving hidden representations, enabling deeper computation without a proportional increase in model size and, in some architectures, flexible inference depths. Despite growing interest in looped Transformers, understanding when recurrent computation improves model quality or computational efficiency remains challenging due to the diversity of design choices and evaluation settings. In this paper, we present a unified analysis of l",
+   "cites_seeds": []
+  }
+ ]
 }
