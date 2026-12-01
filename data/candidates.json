@@ -1,6 +1,185 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "candidates": [
+  {
+   "id": "2611.41582",
+   "title": "Mixture of Looped Modalities",
+   "date": "2026-11-30",
+   "authors": [
+    "Pedro M. P. Curvo",
+    "Mohammad Mahdi Derakhshani",
+    "Gertjan J. Burghouts",
+    "Jan-Willem van de Meent",
+    "Cees G. M. Snoek"
+   ],
+   "url": "https://arxiv.org/abs/2611.41582",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Multimodal transformers usually pass every token through the same blocks the same number of times. Mixture-of-Transformers relaxes this by giving each modality its own weights, yet all modalities still share one depth. Looped transformers make that depth adjustable at inference by reusing their blocks, but a looped multimodal core still advances every modality together. Combining the two, we introduce Mixture of Looped Modalities (MoLo), a generative transformer that unties depth across modaliti",
+   "cites_seeds": []
+  },
+  {
+   "id": "2611.41178",
+   "title": "IGGLoop: Instance-Grounded Gaussian Looped Transformer for Feed-Forward 4D Driving Scene Reconstruction",
+   "date": "2026-11-30",
+   "authors": [
+    "Guanfeng Tang",
+    "Renkai Luo",
+    "Cheng Dai",
+    "Siming Li",
+    "Hao Zhao"
+   ],
+   "url": "https://arxiv.org/abs/2611.41178",
+   "terms": [
+    "looped transformer"
+   ],
+   "abstract": "Reconstructing dynamic driving scenes for controllable re-simulation requires accurate reconstruction of individual traffic participants and their motion, together with the ability to manipulate them independently. Existing feed-forward approaches primarily target scene-level visual fidelity, while instance-level modeling and control often rely on auxiliary models or 3D annotations. Our key observation is that persistent instance associations allow complementary visual cues to be aggregated acro",
+   "cites_seeds": []
+  },
+  {
+   "id": "2611.40948",
+   "title": "What Survives a Loop? A Shared Decision Model for Encoders and Decoders",
+   "date": "2026-11-30",
+   "authors": [
+    "Yixin Peng",
+    "Stefan Decker"
+   ],
+   "url": "https://arxiv.org/abs/2611.40948",
+   "terms": [
+    "looped transformer"
+   ],
+   "abstract": "A looped Transformer refines token representations by applying the same layers across successive passes. With additive residuals, each pass receives a single accumulated state per token. Attending to every earlier sublayer output would let the model reweight individual updates, but each pass would lengthen the list it must read. We investigate whether bidirectional encoders and causal decoders benefit equally from access to this history when selecting a commonsense answer. Our Looped Attention R",
+   "cites_seeds": []
+  },
+  {
+   "id": "2611.40377",
+   "title": "StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Latent Reasoning in Language Models",
+   "date": "2026-11-30",
+   "authors": [
+    "Ahmed Elshabrawy",
+    "Masao Utiyama",
+    "Alham Fikri Aji"
+   ],
+   "url": "https://arxiv.org/abs/2611.40377",
+   "terms": [
+    "recurrent-depth"
+   ],
+   "abstract": "Chain-of-thought (CoT) improves reasoning by externalizing intermediate work into text, yet ties computation to noisy token-by-token generation. Existing latent-reasoning paradigms replace written tokens via indirect language-modeling supervision, single-anchor distillation, recurrent-depth looping, token-space step decoding, or two-stage compression, yet lack a single-stage representation-space objective directly supervising step-to-step logical transitions. We propose StepJEPA, which encodes l",
+   "cites_seeds": []
+  },
+  {
+   "id": "2611.40037",
+   "title": "Meet the Future Halfway: Foresight-Guided Speculative Decoding for Looped Transformers",
+   "date": "2026-11-29",
+   "authors": [
+    "Ziyang Ma",
+    "Zihong Zhang",
+    "Tinghao Dong",
+    "Zuchao Li",
+    "Lefei Zhang"
+   ],
+   "url": "https://arxiv.org/abs/2611.40037",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Looped transformers gain effective depth through repeated use of shared layers, but sequential recurrence makes autoregressive generation expensive. Existing self-speculative pipelines overlap shallow prediction with full-depth verification, while their lookahead remains token-wise. We propose \\textbf{LoopAhead}, a training-free decoding framework that uses early bonus logits to sustain longer drafts and advance them through the pipeline as blocks. An online draft automaton incorporates first-st",
+   "cites_seeds": []
+  },
+  {
+   "id": "2611.39694",
+   "title": "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
+   "date": "2026-11-29",
+   "authors": [
+    "Dehong Zheng",
+    "Tong Zhu",
+    "Yunkai Chai",
+    "Xiaoyang Chen",
+    "Zefeng He",
+    "Zhe Xu"
+   ],
+   "url": "https://arxiv.org/abs/2611.39694",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Looped Transformers scale computational depth at a fixed parameter count, yet their key--value (KV) cache grows linearly with recursion depth under standard attention. Because recursions process the same sequence, their KV representations may encode shared and recursion-specific information. By learning memory-sharing policies during pretraining, we find that under simulated storage pressure, early KV representations are broadly reused while intermediate representations remain useful. This motiv",
+   "cites_seeds": []
+  },
+  {
+   "id": "2611.39477",
+   "title": "MoTA: Moment-Tilted Attention for Looped Transformers",
+   "date": "2026-11-29",
+   "authors": [
+    "Long Qian",
+    "Bingke Zhu",
+    "Yu Li",
+    "Xiaomian Kang",
+    "Jiajun Zhang",
+    "Yingying Chen"
+   ],
+   "url": "https://arxiv.org/abs/2611.39477",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Looped Transformers increase the computational depth of language models by repeatedly applying shared layers. However, standard looped Transformers rely on hidden-state updates to guide subsequent attention reads, leaving the next retrieval goal implicit. In this paper, we introduce Moment-Tilted Attention (MoTA), which uses the same attention weights to retrieve content and write a compact target for the next loop. To guide the next read, MoTA uses soft moment matching to move the attention-wei",
+   "cites_seeds": []
+  },
+  {
+   "id": "2611.39471",
+   "title": "Intelligence per Iteration: Auditing the Cost of Looped Models on Edge Devices",
+   "date": "2026-11-29",
+   "authors": [
+    "Steven Kolawole",
+    "Pearse Jim",
+    "Opegbemi M. Busoye",
+    "Virginia Smith"
+   ],
+   "url": "https://arxiv.org/abs/2611.39471",
+   "terms": [
+    "looped model",
+    "looped models"
+   ],
+   "abstract": "On devices with limited memory, models increasingly gain capability by iterating rather than by growing. Looped models do so most directly, applying one block of weights repeatedly to their hidden state. However, existing measures cannot tell how such a model performs in practice: parameter count ignores how many iterations it runs, FLOPs ignore the device, and a compiled model that runs is assumed to be correct. In this work, we study seven looped models on 47 devices, from microcontroller NPUs",
+   "cites_seeds": []
+  },
+  {
+   "id": "2611.39287",
+   "title": "VeloLoop: Mixture-of-Loops Observation Encoders for Flow-Matching Manipulation Policies",
+   "date": "2026-11-29",
+   "authors": [
+    "A Adith"
+   ],
+   "url": "https://arxiv.org/abs/2611.39287",
+   "terms": [
+    "looped transformer"
+   ],
+   "abstract": "We present VeloLoop, a multimodal flow-matching policy for robotic manipulation whose observation encoder is a looped Transformer built on the Mixture-of-Loops Transformer (MoLT). One weight-shared stack is applied several times to the camera, language and proprioceptive tokens. Every loop restarts from the input embeddings and receives feedback only as key-value memory from the previous loop, read under a single softmax with the loop's own per-layer key-value pairs. A cross-only decoder serves ",
+   "cites_seeds": []
+  },
+  {
+   "id": "2611.38273",
+   "title": "Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting",
+   "date": "2026-11-27",
+   "authors": [
+    "Jiajun Fan",
+    "Ziwen Wang",
+    "Neil He",
+    "Changyi Yang",
+    "Qinglong Zheng",
+    "Andy Mao"
+   ],
+   "url": "https://arxiv.org/abs/2611.38273",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Looped transformers apply one stack of layers several times per token, promising test-time scaling in depth: loop more, think deeper. In practice the scaling stops around the trained depth, and looping well beyond it costs accuracy; every remedy that changes the model so far retrains it. We trace why. Past the trained depth the model hesitates, restarting with \"Wait\" and \"Hmm\" until it runs out of tokens, and further out the answers it finishes are more often wrong. Uniform gain scaling, the obv",
+   "cites_seeds": []
+  },
   {
    "id": "2611.37814",
    "title": "Rectifying Latent Dynamics inside Looped Transformers",
@@ -22,6 +201,19 @@
    ],
    "abstract": "Looped transformers iteratively refine token representations in the hidden space, providing a promising way for latent reasoning. However, the test-time scaling of looped transformers is limited by the overthinking issue: the performance first peaks and then drops with the growth of loop iterations. We analyse the latent dynamics and identify two potential causes for this phenomenon: 1) an excessively large update in the first loop directly leads tokens into the wrong space; 2) the persistent an",
    "cites_seeds": []
+  },
+  {
+   "id": "2611.37439",
+   "title": "Parallel-Parallel Speculative Decoding",
+   "date": "2026-11-27",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2611.37439",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers",
+    "Huginn"
+   ]
   },
   {
    "id": "2611.37142",
@@ -79,6 +271,21 @@
    ],
    "abstract": "World Action Models (WAMs) have attracted increasing attention for their ability to jointly model robot actions and their visual consequences. However, their substantial computational and memory demands hinder efficient deployment. Existing acceleration strategies primarily focus on step distillation, feature reuse, and token pruning, with less attention to the parameter efficiency of the underlying architecture. In this paper, we propose Looped-WAM, a parameter-efficient WAM built on a looped T",
    "cites_seeds": []
+  },
+  {
+   "id": "2611.35881",
+   "title": "When Gradient Disagreement Improves Prediction in Looped Networks",
+   "date": "2026-11-26",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2611.35881",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers",
+    "Huginn",
+    "MoR",
+    "Ouro"
+   ]
   },
   {
    "id": "2611.35712",
