@@ -1,0 +1,18 @@
+id: "2611.39287"
+tier: radar
+title: "VeloLoop: Mixture-of-Loops Observation Encoders for Flow-Matching Manipulation Policies"
+date: "2026-11-29"
+venue: arXiv
+authors: [A Adith]
+links:
+  paper: https://arxiv.org/abs/2611.39287
+category: applications
+focus: related
+facets:
+  placement: encoder
+  depth_train: fixed
+  kv: per-pass
+tldr:
+  en: "VeloLoop builds a flow-matching robotic manipulation policy around a MoLT-based looped observation encoder that restarts from input embeddings each loop while reading previous-loop KV memory under a single softmax, trained with loop forcing (action loss after every loop) and a non-looped cross-only action decoder; on 1,116 demonstrations (56 held-out episodes) it reaches 3.24° arm error over 1.6s chunks (vs 3.22° ACT, 3.21° Diffusion Policy, 3.03° SmolVLA), prevents the overfitting of a parameter-matched non-looped ablation (3.26° to 3.59°), and runs closed-loop at 35 ms per 48-step chunk (17/25 grasps, 14 placements)."
+  zh: "VeloLoop 基于 MoLT 构造流匹配机器人操作策略的循环观测编码器，每遍从输入嵌入重启并通过单一 softmax 读取前一遍的 KV 记忆，配合每遍施加动作损失的 loop forcing 与非循环交叉注意力动作解码器；在 1,116 条示教（56 个留出回合）上 1.6s 动作块臂误差为 3.24°（对比 ACT 3.22°、Diffusion Policy 3.21°、SmolVLA 3.03°），抑制了同参数非循环消融的过拟合（3.26° 恶化至 3.59°），真机闭环推理耗时 35 ms/48 步块（25 次抓取成功 17 次、放置 14 次）。"
+added: "2026-12-04"

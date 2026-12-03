@@ -1,0 +1,17 @@
+id: "2611.36726"
+tier: radar
+title: "Same-Expert Iteration Improves a Translation MoE Where Expert Communication Does Not"
+date: "2026-11-26"
+venue: "TMLR 2026"
+authors: [Libo Sun, Peixiong He, Po-wei Harn, Xiao Qin]
+links:
+  paper: https://arxiv.org/abs/2611.36726
+category: architecture/placement
+focus: core
+facets:
+  placement: partial
+  depth_train: fixed
+tldr:
+  en: Evaluates ten inter-expert communication methods across seven axes on WMT14 En-De with a small decoder-only MoE Transformer and finds no clear gain, whereas applying the same router-selected expert twice in sequence (expert depth) lowers validation perplexity by 7.4% at matched FLOPs and equal epochs across five seeds; a wall-clock-matched baseline trained longer reaches lower perplexity, making it a FLOP-efficiency rather than wall-clock result.
+  zh: 在 WMT14 英德翻译的小型 decoder-only MoE Transformer 上沿七个维度评估十种专家间通信方法，未见明显收益；而将路由选中的同一专家连续运行两遍（expert depth）在等 FLOPs 和等 epoch 下跨五个随机种子将验证困惑度降低 7.4%，不过按墙钟时间对齐训练更久的基线困惑度更低，因此属于 FLOP 效率而非墙钟时间收益。
+added: "2026-12-04"

@@ -1,0 +1,18 @@
+id: "2611.41178"
+tier: radar
+title: "IGGLoop: Instance-Grounded Gaussian Looped Transformer for Feed-Forward 4D Driving Scene Reconstruction"
+date: "2026-11-30"
+venue: arXiv
+authors: [Guanfeng Tang, Renkai Luo, Cheng Dai, Siming Li, Hao Zhao]
+links:
+  paper: https://arxiv.org/abs/2611.41178
+category: applications
+focus: related
+facets:
+  placement: whole-stack
+  depth_train: fixed
+  kv: n/a
+tldr:
+  en: "IGGLoop unifies instance segmentation, tracking, Gaussian reconstruction, and motion estimation for feed-forward 4D driving scene reconstruction using a shared-weight Looped Transformer that iteratively refines multi-frame geometric features for camera pose and depth estimation; evaluated on Waymo, nuScenes, and Argoverse 2, it achieves a 2.57% PSNR gain over the state-of-the-art pose-free baseline on Waymo with only 6.4% of its parameters and a 3.45x speedup."
+  zh: "IGGLoop 面向前馈 4D 驾驶场景重建统一了实例分割、跟踪、高斯重建与运动估计，利用权重共享的 Looped Transformer 迭代细化多帧几何特征以估计相机位姿与深度；在 Waymo、nuScenes 与 Argoverse 2 上的实验表明，其在 Waymo 上相对最先进的无位姿基线取得 2.57% PSNR 提升，参数量仅为其 6.4%，推理提速 3.45 倍。"
+added: "2026-12-04"

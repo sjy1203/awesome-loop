@@ -1,0 +1,21 @@
+id: "2611.36219"
+tier: radar
+title: "Looped-WAM: Efficient Robotic Manipulation via Looped World Action Modeling"
+date: "2026-11-26"
+venue: arXiv
+authors: [Jingpeng Yang, Yikun Wang, Panjun Liu, Xinyao Zhuang, Weiye Xu, Jiajun Deng, Wengang Zhou, Houqiang Li]
+links:
+  paper: https://arxiv.org/abs/2611.36219
+  code: https://github.com/Looped-WAM/Looped-WAM
+  weights: [https://huggingface.co/flyflying/Looped-WAM]
+  project: https://looped-wam.github.io/
+category: applications
+focus: related
+facets:
+  placement: prelude-core-coda
+  depth_train: fixed
+  kv: n/a
+tldr:
+  en: "Looped-WAM replaces untied Transformer stacks in both the video world-model backbone (distilled from Wan2.2-5B) and action expert with a Pre-loop, shared In-loop, and Post-loop layout (~3B parameters) plus test-time adaptive loop depth; on LIBERO-Plus it reaches 70.24% (fixed 4 loops) and 71.47% (adaptive) average success vs 51.4% for 6B Fast-WAM, and on RoboTwin 2.0 it achieves 92.8% (fixed) and 92.6% (adaptive) vs 91.8% for Fast-WAM."
+  zh: "Looped-WAM 将视频世界模型主干（从 Wan2.2-5B 蒸馏）与动作专家中的非共享 Transformer 栈替换为 Pre-loop、共享 In-loop 与 Post-loop 结构（约 3B 参数），并结合推理期自适应循环深度；在 LIBERO-Plus 上平均成功率达 70.24%（固定 4 遍）和 71.47%（自适应），高于 6B Fast-WAM 的 51.4%，在 RoboTwin 2.0 上达 92.8%（固定）和 92.6%（自适应），对比 Fast-WAM 为 91.8%。"
+added: "2026-12-04"

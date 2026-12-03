@@ -1,0 +1,18 @@
+id: "2612.03102"
+tier: radar
+title: "BiLoopFormer: Reusing a Shared Transformer Stack Forward and Backward for Vision"
+date: "2026-12-02"
+venue: arXiv
+authors: [Zhuoran Zheng]
+links:
+  paper: https://arxiv.org/abs/2612.03102
+category: applications
+focus: related
+facets:
+  placement: whole-stack
+  depth_train: fixed
+  kv: n/a
+tldr:
+  en: "BiLoopFormer breaks self-attention's permutation equivariance to make a looped vision Transformer bidirectional by running the shared stack forward under a prefix mask and backward in reverse block order under a suffix mask, concatenating the two pooled states; at matched FLOPs it uses 3.6x fewer parameters than a ViT and reaches 64.58% on CIFAR-10 (vs 67.33% ViT and 83.41% ResNet), with the masked backward sweep adding +2.63 points over unidirectional looping and landing within 0.5 dB of a compute-matched UNet on a synthetic underwater-restoration probe."
+  zh: "BiLoopFormer 利用掩码打破自注意力的置换等变性，使循环视觉 Transformer 实现双向遍历：正向在前缀掩码下运行共享栈，反向按逆块序在后缀掩码下运行并拼接两路池化状态；在等 FLOPs 下其参数量比 ViT 少 3.6 倍，CIFAR-10 达 64.58%（对比 ViT 67.33%、ResNet 83.41%），掩码反向遍历比单向循环高 +2.63 分，在合成水下复原探针上与等算力 UNet 差距在 0.5 dB 以内。"
+added: "2026-12-04"

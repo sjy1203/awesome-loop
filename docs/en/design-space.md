@@ -6,8 +6,9 @@ English · [简体中文](../zh/design-space.md) · [Back to the list](../../REA
 
 Every core paper with a stated loop placement and training depth, grouped by cell.
 
-## <a id="whole-stack--fixed"></a>whole stack × fixed (81)
+## <a id="whole-stack--fixed"></a>whole stack × fixed (82)
 
+- 2026-11-30 · [What Survives a Loop? A Shared Decision Model for Encoders and Decoders](https://arxiv.org/abs/2611.40948)
 - 2026-11-24 · [Beyond the Last Loop: Reinforcement Learning with a Teacher Extrapolated from the Model Itself](https://arxiv.org/abs/2611.31939)
 - 2026-11-24 · [The Teacher Is Already Inside: Self-Distilling Looped Language Models Beyond Their Last Loop](https://arxiv.org/abs/2611.32452)
 - 2026-11-24 · [Sample-Efficient In-Context Adaptation via Sleep](https://arxiv.org/abs/2611.32802)
@@ -90,8 +91,9 @@ Every core paper with a stated loop placement and training depth, grouped by cel
 - 2021-10-14 · [The Neural Data Router: Adaptive Control Flow in Transformers Improves Systematic Generalization](https://arxiv.org/abs/2110.07732)
 - 2021-08-26 · [The Devil is in the Detail: Simple Tricks Improve Systematic Generalization of Transformers](https://arxiv.org/abs/2108.12284)
 
-## <a id="whole-stack--sampled"></a>whole stack × sampled (7)
+## <a id="whole-stack--sampled"></a>whole stack × sampled (8)
 
+- 2026-11-30 · [Mixture of Looped Modalities](https://arxiv.org/abs/2611.41582)
 - 2026-11-22 · [Loop-Count Schedules in Looped Transformers: An Empirical Study](https://arxiv.org/abs/2611.29704)
 - 2026-10-16 · [ReLaDrift: Recurrent Language Generation via Drifting for Test-Time Scaling](https://arxiv.org/abs/2610.23225)
 - 2026-07-30 · [Looped Transformers with Source-Centered State Evolution](https://arxiv.org/abs/2607.27656)
@@ -144,8 +146,10 @@ Every core paper with a stated loop placement and training depth, grouped by cel
 - 2018-12-05 · [Attending to Mathematical Language with Transformers](https://arxiv.org/abs/1812.02825)
 - 2018-07-10 · [Universal Transformers](https://arxiv.org/abs/1807.03819)
 
-## <a id="prelude-core-coda--fixed"></a>middle core (prelude-core-coda) × fixed (36)
+## <a id="prelude-core-coda--fixed"></a>middle core (prelude-core-coda) × fixed (38)
 
+- 2026-12-02 · [Recurloop Transformer: Superposition Across Depth and Tokens](https://arxiv.org/abs/2612.03907)
+- 2026-11-26 · [Loo-P beyond Language: Scaling Looped Transformers with Structured Residuals](https://arxiv.org/abs/2611.36567)
 - 2026-11-25 · [Scaling Looped MoE Language Models under Matched Budgets: Information Flow and Parameter Allocation](https://arxiv.org/abs/2611.34276)
 - 2026-11-25 · [LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?](https://arxiv.org/abs/2611.34821)
 - 2026-11-23 · [Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals](https://arxiv.org/abs/2611.31094) · **[deep card](2611.31094.md)**
@@ -218,8 +222,9 @@ Every core paper with a stated loop placement and training depth, grouped by cel
 - 2026-09-16 · [How Model Growth, Recursion, and Boundary Operators Influence Scaling Exponents](https://arxiv.org/abs/2609.19107)
 - 2025-11-10 · [Teaching Pretrained Language Models to Think Deeper with Retrofitted Recurrence](https://arxiv.org/abs/2511.07384) · **[deep card](2511.07384.md)**
 
-## <a id="prelude-core-coda--adaptive"></a>middle core (prelude-core-coda) × learned / adaptive (8)
+## <a id="prelude-core-coda--adaptive"></a>middle core (prelude-core-coda) × learned / adaptive (9)
 
+- 2026-11-30 · [Thinking Deeper, Not Longer: Adaptive Looped Latent Reasoning for Video](https://arxiv.org/abs/2611.40542)
 - 2026-10-28 · [Compute Has Shape: Self-Morphing the Internal Computation of Frozen LLMs](https://arxiv.org/abs/2610.38382)
 - 2026-10-23 · [Do Halting Heads Really Save Compute in Looped Language Models?](https://arxiv.org/abs/2610.32246)
 - 2026-10-20 · [PAR: Progress-Aligned Recurrence for Length Generalization in State Tracking](https://arxiv.org/abs/2610.27628)
@@ -246,8 +251,9 @@ Every core paper with a stated loop placement and training depth, grouped by cel
 
 - 2026-11-04 · [LooM: Loop-Invariant Memory for Causal Encoder-Decoder Language Models](https://arxiv.org/abs/2611.06835)
 
-## <a id="partial--fixed"></a>partial (one early/late block or sub-module) × fixed (13)
+## <a id="partial--fixed"></a>partial (one early/late block or sub-module) × fixed (14)
 
+- 2026-11-26 · [Same-Expert Iteration Improves a Translation MoE Where Expert Communication Does Not](https://arxiv.org/abs/2611.36726)
 - 2026-11-25 · [DuoMI: Dual Mutual Information Regularization for Expert Reuse in Looped Transformers](https://arxiv.org/abs/2611.33952)
 - 2026-10-30 · [There Is No Free Loop: When Does Looping a Trained Model Pay for Its Inference Compute?](https://arxiv.org/abs/2610.42030)
 - 2026-10-20 · [Meta Expert: Cross-Layer Expert Sharing for Storage- and Retrieval-Efficient MoE](https://arxiv.org/abs/2610.27598)
@@ -324,6 +330,7 @@ Every core paper with a stated loop placement and training depth, grouped by cel
 
 - 2025-02-10 · [Implicit Language Models are RNNs: Balancing Parallelization and Expressivity](https://arxiv.org/abs/2502.07827)
 
-## <a id="implicit--adaptive"></a>implicit fixed point × learned / adaptive (1)
+## <a id="implicit--adaptive"></a>implicit fixed point × learned / adaptive (2)
 
+- 2026-11-30 · [Closing the Loop with Fixed-Point Self-Attention](https://arxiv.org/abs/2611.40535)
 - 2026-05-12 · [Solve the Loop: Attractor Models for Language and Reasoning](https://arxiv.org/abs/2605.12466)

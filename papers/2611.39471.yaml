@@ -1,0 +1,14 @@
+id: "2611.39471"
+tier: radar
+title: "Intelligence per Iteration: Auditing the Cost of Looped Models on Edge Devices"
+date: "2026-11-29"
+venue: arXiv
+authors: [Steven Kolawole, Pearse Jim, Opegbemi M. Busoye, Virginia Smith]
+links:
+  paper: https://arxiv.org/abs/2611.39471
+category: systems
+focus: core
+tldr:
+  en: Auditing seven looped models across 47 devices from microcontroller NPUs to datacenter GPUs shows that FLOP estimates miss on-device cost by up to 97× and 94 of 280 compiled builds run without error yet produce wrong answers; FirstLight measures intelligence per iteration once on a host, uses a single iteration's energy and duration on the target device to predict cost and accuracy under any latency budget, and compares hidden states with the host after two iterations to catch every held-out broken build without labels.
+  zh: 本文在从微控制器 NPU 到数据中心 GPU 的 47 台设备上审计七个循环模型，发现 FLOP 估计与实测开销偏差最高达 97×，且 280 个编译构建中有 94 个无报错运行却输出错误结果；FirstLight 在宿主机上一次性测量单次迭代的智能产出，在目标设备上用单次迭代的能耗和耗时预测任意延迟预算下的开销与准确率，并在两次迭代后比对隐状态以在无标签条件下捕获所有留出错误构建。
+added: "2026-12-04"

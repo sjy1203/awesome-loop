@@ -1,0 +1,17 @@
+id: "2611.36567"
+tier: radar
+title: "Loo-P beyond Language: Scaling Looped Transformers with Structured Residuals"
+date: "2026-11-26"
+venue: arXiv
+authors: [Yiran Xu, Yawen Luo, Hanwen Jiang, Chongjian Ge, Zefan Cai]
+links:
+  paper: https://arxiv.org/abs/2611.36567
+category: scaling
+focus: core
+facets:
+  placement: prelude-core-coda
+  depth_train: fixed
+tldr:
+  en: Loo-P combines normalized module-wise and visit-wise residual coefficients (selected on small proxies with no added learned parameters) with coordinated residual and optimizer scaling for hyperparameter transfer across recurrence counts and unique depths. In language pretraining it lowers validation cross-entropy over prior looped baselines while narrowing but not closing the gap to independent layers; at matched compute it achieves 34.6% fewer parameters in 3D reconstruction and surpasses a non-looped baseline on GenEval and DPG-Bench with 45% fewer parameters in text-to-image generation.
+  zh: Loo-P 在三明治式循环结构上结合模块级与访问级归一化残差系数（在小代理任务上选定、不增加可学习参数）以及协同的残差与优化器缩放，实现跨循环次数和唯一深度的超参迁移。它在语言预训练中验证交叉熵低于此前的循环基线，但缩小而未完全弥合与独立层的差距；在等算力下，3D 重建参数减少 34.6%，文生图微调后以少 45% 的参数在 GenEval 和 DPG-Bench 上超过非循环基线。
+added: "2026-12-04"

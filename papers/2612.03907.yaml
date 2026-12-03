@@ -1,0 +1,24 @@
+id: "2612.03907"
+tier: radar
+title: "Recurloop Transformer: Superposition Across Depth and Tokens"
+date: "2026-12-02"
+venue: arXiv
+authors: [Wenjun Feng, Yifei Shen, Hao Liu, Jinbo Sun, Haoxiang Guan, Guang Liang, Xiaoqian Cheng, Zhouchen Lin, Bin Shao, Jiyan He]
+links:
+  paper: https://arxiv.org/abs/2612.03907
+  code: https://github.com/zgcagi/Recurloop
+  weights:
+    - https://huggingface.co/zgcagi/Recurloop-1.3B
+    - https://huggingface.co/zgcagi/Recurloop-766M
+    - https://huggingface.co/zgcagi/Recurloop-400M
+    - https://huggingface.co/zgcagi/Recurloop-113M
+category: architecture/state
+focus: core
+facets:
+  placement: prelude-core-coda
+  depth_train: fixed
+  kv: per-pass
+tldr:
+  en: Recurloop unifies vertical depth loops and horizontal cross-token state feedback via gated RMS-rescaled feedback, asymmetric two-stream multiplexing, and a periodic multi-pass schedule. Across 113M-1.3B parameters it outperforms standard and looped baselines at matched tokens and FLOPs with up to 2.39x FLOP efficiency (2.0x without data repetition) and 1.64x-1.85x H100 wall-clock training speedups; at 1.3B it surpasses Qwen3.5-2B-Base on the ten-task mean and all four math and coding benchmarks, while full-prefix Parallel KV decoding adds +7.6 points at 87%-93% of single-pass decode speed.
+  zh: Recurloop 通过门控 RMS 重缩放反馈、非对称双流复用和周期性多遍调度，将纵向深度循环与横向跨 token 状态反馈结合。在 113M-1.3B 规模下，它在等 token 与等 FLOPs 条件下超越标准和循环基线，最高实现 2.39 倍 FLOP 效率（无数据重复时为 2.0 倍）及 1.64-1.85 倍 H100 墙钟训练加速；1.3B 模型在十项任务均分及全部四项数学与代码基准上超过 Qwen3.5-2B-Base，全前缀 Parallel KV 解码带来 +7.6 分增益并保持单遍解码速度的 87%-93%。
+added: "2026-12-04"

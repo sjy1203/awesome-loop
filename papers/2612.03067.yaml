@@ -1,0 +1,16 @@
+id: "2612.03067"
+tier: radar
+title: "Shallow Training, Deep Gains: Scaling Reward Fine-Tuning Across Depths in Looped Models"
+date: "2026-12-02"
+venue: arXiv
+authors: [Boshi Zhang, SiYuan Ma, Yudong Gao, Yutian Zhang, Fenghua Zhang, Xiaojin Huang, Runhan Huang]
+links:
+  paper: https://arxiv.org/abs/2612.03067
+  code: https://github.com/DocZbs/ShallowTraining
+  project: https://doczbs.github.io/ShallowTraining/
+category: training
+focus: core
+tldr:
+  en: Evaluates shallow-depth reward fine-tuning across Looped-DiT, Ouro, Dory, Huginn, SenseNova-Loop, and LoopVL, showing that under matched training-time budgets shallow rollouts outperform full-depth training in almost all primary image and language comparisons (e.g., +2.6 GenEval points on Looped-DiT B/16 at 4-pass deployment when trained with 1 pass vs. 4) whenever shallow outputs provide informative reward signals, and reusing the updated core across all deployment passes beats every single-position substitution.
+  zh: 在 Looped-DiT、Ouro、Dory、Huginn、SenseNova-Loop 与 LoopVL 上系统评估浅层深度奖励微调，表明在匹配训练时间预算下，只要浅层输出能提供有效奖励信号，浅层采样训练在几乎所有主要图像与语言对比中均优于满深度训练（例如 Looped-DiT B/16 在 4 遍部署时，1 遍浅层训练比 4 遍满深度训练高 2.6 个 GenEval 分），且部署时在全部遍次复用更新后的核心优于任意单位置替换。
+added: "2026-12-04"

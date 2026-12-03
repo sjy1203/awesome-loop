@@ -1,0 +1,17 @@
+id: "2611.40948"
+tier: radar
+title: "What Survives a Loop? A Shared Decision Model for Encoders and Decoders"
+date: "2026-11-30"
+venue: arXiv
+authors: [Yixin Peng, Stefan Decker]
+links:
+  paper: https://arxiv.org/abs/2611.40948
+category: architecture/state
+focus: core
+facets:
+  placement: whole-stack
+  depth_train: fixed
+tldr:
+  en: Looped Attention Residuals lets each sublayer weight earlier outputs from the current pass individually and read a separate tokenwise sum from each completed pass; pretrained on 3B FineWeb-Edu tokens across eight encoder and decoder variants, replacing additive residuals with depth reads at four passes under direct fine-tuning raises held-out CommonsenseQA accuracy by 10.23 percentage points for the encoder and 0.96 for the decoder, reaching 50.36% for the encoder after concept-description modeling and relation ranking.
+  zh: Looped Attention Residuals 让每个子层对当前遍中更早的子层输出逐一加权，并从每个已完成的遍读取独立的逐 token 和；在 3B FineWeb-Edu token 上预训练八个编码器与解码器变体后，在四遍循环和直接微调下用深度读取替代加法残差，使编码器和解码器在留出 CommonsenseQA 上的准确率分别提升 10.23 和 0.96 个百分点，结合概念描述建模与关系排序后编码器达到 50.36%。
+added: "2026-12-04"

@@ -1,0 +1,17 @@
+id: "2611.40535"
+tier: radar
+title: "Closing the Loop with Fixed-Point Self-Attention"
+date: "2026-11-30"
+venue: "NeurIPS 2026"
+authors: [Mrinal Mathur, Barak A. Pearlmutter, Sergey Plis]
+links:
+  paper: https://arxiv.org/abs/2611.40535
+category: architecture/placement
+focus: core
+facets:
+  placement: implicit
+  depth_train: adaptive
+tldr:
+  en: Fixed-Point Self-Attention (FPSA) iterates only the attention sublayer in-layer—holding values V fixed while recomputing queries and keys from an evolving state until approximate equilibrium—without adding parameters; at a median of 3-6 steps per layer (roughly 1.6x GFLOPs and 1.3-1.4x wall-clock time over BERT-Base), it improves reproduced encoder baselines on GLUE (+10.1 avg.) and SQuAD (+15.1 F1), yields gains on vision and vision-language tasks, and transfers to 7B decoder-only models under matched LoRA fine-tuning.
+  zh: 固定点自注意力（FPSA）仅在层内迭代注意力子层：保持 V 固定、由演化的状态重新计算 Q 和 K 直至近似收敛，不增加参数量；在每层中位迭代 3-6 步（相对 BERT-Base 约 1.6 倍 GFLOPs、1.3-1.4 倍墙钟时间）下，它将复现编码器基线的 GLUE 均分提升 10.1、SQuAD F1 提升 15.1，在视觉与视觉语言任务上也取得收益，并在匹配 LoRA 微调下迁移到 7B decoder-only 模型。
+added: "2026-12-04"

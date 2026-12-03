@@ -1,0 +1,17 @@
+id: "2612.02900"
+tier: radar
+title: "Layer duplication and redundancy in Bielik models on Polish benchmarks: 4.5B, 7B and 11B"
+date: "2026-12-01"
+venue: arXiv
+authors: [Jakub Mojsiejuk, Marcin Pietron]
+links:
+  paper: https://arxiv.org/abs/2612.02900
+category: understanding
+focus: related
+facets:
+  placement: partial
+  depth_train: n/a
+tldr:
+  en: "Studies weight-free duplication and pruning of 1–4 consecutive layers across Bielik-4.5B, Bielik-Minitron-7B, and Bielik-11B on nine zero-shot Polish benchmarks, finding that sensitivity falls with scale: repeating layers 52–54 of Bielik-4.5B raises accuracy by +5.63 (+2.45 without CBD), Bielik-Minitron-7B gains +1.2 to +1.4 p.p., and Bielik-11B gains stay below 1 p.p. while layers 20–23 can be pruned for -0.07 overall (-1.86 without CBD)."
+  zh: "在九项零样本波兰语基准上研究对 Bielik-4.5B、Bielik-Minitron-7B 与 Bielik-11B 进行免训练的 1–4 连续层复制与剪枝，发现深度编辑敏感度随规模增大而下降：重复 Bielik-4.5B 第 52–54 层使准确率提升 +5.63（不含 CBD 为 +2.45），Bielik-Minitron-7B 提升 +1.2 至 +1.4 p.p.，而 Bielik-11B 增益低于 1 p.p. 且移除第 20–23 层总体仅变化 -0.07（不含 CBD 为 -1.86）。"
+added: "2026-12-04"

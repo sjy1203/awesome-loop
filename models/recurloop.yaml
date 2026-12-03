@@ -1,0 +1,32 @@
+id: recurloop
+name: Recurloop
+paper: "2612.03907"
+hf: [zgcagi/Recurloop-113M, zgcagi/Recurloop-400M, zgcagi/Recurloop-766M, zgcagi/Recurloop-1.3B]
+params: "113M / 400M / 766M / 1.3B"
+tokens: "10B / 40B / 80B / 130B"
+context: "2,048 / 4,096 / 8,192 / 8,192"
+passes:
+  default: "2 cross-token passes x 8 core iterations"
+  range: "configurable passes and core_iterations; cards evaluate 1-pass cached and 2-3 pass full-prefix Parallel KV decoding"
+kv: per-pass
+license: not stated on the model cards or GitHub repo
+inference: [transformers-remote-code, custom]
+notes:
+  en: >-
+    Base language models (no instruction tuning) trained on a curated mixture from the ZGCM-1 training corpus
+    (zgcagi/ZGCM-Recurloop-Data). Each checkpoint uses a prelude-core-coda stack with stage_depth 2, 4, 6 and 8 at the
+    four sizes, repeating the shared core 8 times per pass (core_iterations 8) with default passes 2 and asymmetric
+    two-stream cross-token feedback. Checkpoints store FP32 parameters in safetensors (1,292,542,432 unique parameters
+    for Recurloop-1.3B) and load via transformers with trust_remote_code=True or the official GitHub repo
+    (zgcagi/Recurloop), which also includes a Triton + FlashAttention 2 --backend fast engine. Supports single-pass
+    cached decoding (one KV cache) and train-aligned full-prefix decoding with Parallel KV (one KV cache per pass;
+    default K = 2).
+  zh: >-
+    基座语言模型（未做指令微调），在 ZGCM-1 训练语料的精选混合数据集（zgcagi/ZGCM-Recurloop-Data）上训练。四个规模均采用 prelude-core-coda 结构，stage_depth 分别为 2、4、6 和 8，每遍循环重复共享核心 8 次（core_iterations 为 8），默认 passes 为 2 并结合非对称双流跨 token 反馈。checkpoint 以 safetensors 保存 FP32 参数（Recurloop-1.3B 唯一参数量为 1,292,542,432），可通过 transformers 配合 trust_remote_code=True 或官方 GitHub 仓库（zgcagi/Recurloop，含基于 Triton 与 FlashAttention 2 的 --backend fast 引擎）加载。推理支持单遍缓存解码（一份 KV 缓存）和与训练对齐的全前缀 Parallel KV 解码（每遍各一份 KV 缓存，默认 K = 2）。
+ref: >-
+  HF API and model cards of zgcagi/Recurloop-{113M,400M,766M,1.3B} (training tokens 10B/40B/80B/130B, context lengths
+  2,048/4,096/8,192/8,192, unique parameters 1,292,542,432 for 1.3B, FP32 safetensors, two-pass Parallel KV default, no
+  license field); config.json and modeling_recurloop.py (prelude/core_block/coda, stage_depth 2/4/6/8, core_iterations
+  8, passes 2, max_position_embeddings); GitHub zgcagi/Recurloop README (trust_remote_code=True usage, --backend fast
+  with Triton + FlashAttention 2, five latency-benchmark decoding strategies, no license field).
+added: "2026-12-04"

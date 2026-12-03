@@ -1,0 +1,19 @@
+id: "2611.38227"
+tier: radar
+title: "LoopVGGT: Training-Free Looped Vision Geometry Transformers"
+date: "2026-11-27"
+venue: arXiv
+authors: [Yifei Liu, Jiahui Sun, Huaxi Huang, Hongjie Zhang, Xiao Sun, Zhihang Zhong]
+links:
+  paper: https://arxiv.org/abs/2611.38227
+  code: https://github.com/Visionary-Laboratory/LoopVGGT
+category: applications
+focus: related
+facets:
+  placement: partial
+  depth_train: n/a
+  kv: n/a
+tldr:
+  en: "LoopVGGT applies training-free looped inference to five pretrained feed-forward geometric foundation models (VGGT, Pi3, Depth Anything 3, MapAnything, VGGT-Ω) by replaying a contiguous block window with damped updates and dual-stream cache updates across internal DPT readout layers; evaluated across nine static and dynamic benchmarks with one fixed configuration per model, it raises VGGT's HiRoom reconstruction F1 from 53.79 to 60.43 and improves all reported reconstruction metrics for MapAnything."
+  zh: "LoopVGGT 在 VGGT、Pi3、Depth Anything 3、MapAnything 与 VGGT-Ω 五个预训练前馈几何基础模型上实现免训练循环推理，通过带阻尼更新地重放连续块窗口并在内部 DPT 读出层引入双流缓存更新来保持原生计算图；在九个静态与动态基准上每模型仅用一组固定配置，将 VGGT 的 HiRoom 重建 F1 从 53.79 提升至 60.43，并提升了 MapAnything 全部报告的重建指标。"
+added: "2026-12-04"

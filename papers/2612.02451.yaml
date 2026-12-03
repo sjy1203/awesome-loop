@@ -1,0 +1,19 @@
+id: "2612.02451"
+tier: radar
+title: "Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers"
+date: "2026-12-01"
+venue: arXiv
+authors: [Shangye Song, Yun Sing Koh, Xinyu Zhang]
+links:
+  paper: https://arxiv.org/abs/2612.02451
+  project: https://wrecklong.github.io/LoopCache/
+category: applications
+focus: related
+facets:
+  placement: n/a
+  depth_train: n/a
+  kv: n/a
+tldr:
+  en: "LoopCache accelerates Looped Diffusion Transformers without training by monitoring the total hidden-state update across loop passes to adaptively end warm-up per image, followed by a drift-corrected velocity cache that adds back missed displacement at each refresh with no extra forward passes; at 3.5x and 4.8x speed-ups it stays closer to the full model than existing caching methods and keeps over 99% of the original average score."
+  zh: "LoopCache 面向循环扩散 Transformer 提出免训练缓存加速方法，通过监测循环遍内的总状态更新量按图像自适应结束预热，随后采用带漂移校正的速度缓存在每次刷新时补回跳过步丢失的位移且不增加前向遍数；在 3.5 倍和 4.8 倍加速下，其生成图像比现有缓存方法更接近完整模型，并保留超过 99% 的原始平均分。"
+added: "2026-12-04"

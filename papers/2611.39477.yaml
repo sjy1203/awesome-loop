@@ -1,0 +1,16 @@
+id: "2611.39477"
+tier: radar
+title: "MoTA: Moment-Tilted Attention for Looped Transformers"
+date: "2026-11-29"
+venue: arXiv
+authors: [Long Qian, Bingke Zhu, Yu Li, Xiaomian Kang, Jiajun Zhang, Yingying Chen, Jinqiao Wang]
+links:
+  paper: https://arxiv.org/abs/2611.39477
+category: architecture/state
+focus: core
+facets:
+  placement: prelude-core-coda
+tldr:
+  en: Moment-Tilted Attention (MoTA) replaces the first attention layer of a looped Transformer's shared core so each read both retrieves content and writes a compact target for the next loop via soft moment matching using source covariance and a closed-form step size with a dual-objective descent guarantee; across four model scales it raises pretraining CORE by 2.20, 1.06, 2.62, and 3.56 points over standard looped Transformers, with gains extending to mathematical adaptation and midtraining.
+  zh: MoTA 替换循环 Transformer 共享核心中的第一层注意力，使每次读取在检索内容的同时为下一轮循环写入紧凑目标，并基于源特征协方差与闭式步长做软矩匹配，且对偶目标具有下降保证；在四个模型规模上，其预训练 CORE 指标分别比标准循环 Transformer 高 2.20、1.06、2.62 和 3.56 分，收益并延续至数学适配与中期训练。
+added: "2026-12-04"

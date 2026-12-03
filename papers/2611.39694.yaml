@@ -1,0 +1,17 @@
+id: "2611.39694"
+tier: radar
+title: "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents"
+date: "2026-11-29"
+venue: arXiv
+authors: [Dehong Zheng, Tong Zhu, Yunkai Chai, Xiaoyang Chen, Zefeng He, Zhe Xu, Xuyang Hu, Xinyu Zhang, Zongliang Wu, Zhongzhi Zhang, Yafu Li, Yu Cheng]
+links:
+  paper: https://arxiv.org/abs/2611.39694
+  code: https://github.com/ddshif/TALA
+category: systems
+focus: core
+facets:
+  kv: compressed
+tldr:
+  en: Token-Anchored Latent Attention (TALA) derives a single base latent from each token's initial representation, shares it across all physical layers and recursions, and pairs it with compact stage-specific latents that each layer decodes and adds into keys and values before attention; in equal-token pretraining against vanilla looped Transformers, TALA achieves approximately 12× KV cache compression and 28.4% fewer training FLOPs with lower validation NLL and higher mean commonsense and RULER-NIAH scores, and reaches 1.92× the training compute efficiency at a matched training NLL.
+  zh: Token-Anchored Latent Attention（TALA）从每个 token 的初始表示导出单一基础隐变量并在所有物理层与循环间共享，同时配以紧凑的阶段隐变量，在每层注意力前分别解码为键和值并相加；在等 token 预训练中对比原生循环 Transformer，TALA 实现约 12× KV cache 压缩并减少 28.4% 训练 FLOPs，验证 NLL 更低且常识与 RULER-NIAH 平均分更高，在相同训练 NLL 下达到 1.92× 训练算力效率。
+added: "2026-12-04"

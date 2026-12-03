@@ -1,0 +1,18 @@
+id: "2611.35881"
+tier: radar
+title: "When Gradient Disagreement Improves Prediction in Looped Networks"
+date: "2026-11-26"
+venue: arXiv
+authors: [Xinyu Tian, Xiaotong Shen]
+links:
+  paper: https://arxiv.org/abs/2611.35881
+category: training
+focus: related
+facets:
+  placement: n/a
+  depth_train: fixed
+  kv: n/a
+tldr:
+  en: Introduces LoopAda, an adaptive optimizer for looped networks that retains the summed shared-parameter gradient while pooling squared gradient contributions across repeated block applications to estimate second moments and choosing step sizes from minibatch loss; it establishes conditions for lower expected excess prediction risk than Adam in smooth least-squares regression and shows lower prediction error on simulated and real-data regression tasks.
+  zh: 提出面向循环网络的自适应优化器 LoopAda，在保留共享参数累加梯度的同时，汇集各次重复块应用的平方梯度贡献来估计二阶矩，并依据 minibatch 损失选择步长；论文在光滑最小二乘回归下给出其期望超额预测风险低于 Adam 的充分条件，并在模拟与真实回归任务上取得更低预测误差。
+added: "2026-12-04"

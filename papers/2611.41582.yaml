@@ -1,0 +1,17 @@
+id: "2611.41582"
+tier: radar
+title: "Mixture of Looped Modalities"
+date: "2026-11-30"
+venue: arXiv
+authors: [Pedro M. P. Curvo, Mohammad Mahdi Derakhshani, Gertjan J. Burghouts, Jan-Willem van de Meent, Cees G. M. Snoek]
+links:
+  paper: https://arxiv.org/abs/2611.41582
+category: architecture/placement
+focus: core
+facets:
+  placement: whole-stack
+  depth_train: sampled
+tldr:
+  en: Mixture of Looped Modalities (MoLo) combines Mixture-of-Transformers with modality-specific recurrent cores on independent depth grids and joint attention over each modality's latest state, trained by independently sampling depths and supervising every pass of the generated modality; a 188M-parameter model handles both text-to-image and image-to-text generation, benefits from more loops on the generated modality while needing at most one on the conditioning modality, and beats 13 of 15 published text-to-image generators (including all four above 6B parameters) on five prompt-following benchmarks using under 3% of their parameters.
+  zh: Mixture of Looped Modalities（MoLo）将 Mixture-of-Transformers 与各模态独立的循环核心和深度网格结合，通过联合注意力读取其他模态的最新状态，并在训练时独立采样深度网格、监督生成模态的每一遍输出；单个 188M 参数模型同时支持文生图与图生文，生成模态随循环增多持续受益而条件模态至多需一遍，在五个提示词遵循基准上平均分超过 15 个已发表文生图模型中的 13 个（含全部四个 6B 以上模型），参数量不足其 3%。
+added: "2026-12-04"

@@ -1,0 +1,14 @@
+id: "2612.01625"
+tier: radar
+title: "Learning to Reason More Implicitly Improves Explicit Reasoning on Harder Problems"
+date: "2026-12-01"
+venue: arXiv
+authors: [Yupei Du, Yuekun Yao, Michael Sullivan, Philipp Mondorf, Alexander Koller]
+links:
+  paper: https://arxiv.org/abs/2612.01625
+category: understanding
+focus: related
+tldr:
+  en: Step dropout (SeDo) trains LLMs on both complete CoTs and CoTs with randomly omitted steps so models learn implicit multi-step reasoning and generalize better to harder explicit-CoT problems; beyond SeDo, evaluating pretrained looped LLMs (recurrent TinyLlama, recurrent OLMo, Ouro-1.4B, and Ouro-2.6B) shows that increasing loops improves both answer-only multi-step arithmetic and single-step CoT accuracy on GSM-∞ (Pearson r = 0.846 overall; r = 0.952 and 0.990 within families) even on calculations solved perfectly in isolation with one loop.
+  zh: Step dropout（SeDo）在完整 CoT 与随机省略步骤的 CoT 上联合训练 LLM，促使其学习隐式多步推理并提升在更难显式 CoT 问题上的泛化；在 SeDo 之外，对预训练循环 LLM（recurrent TinyLlama、recurrent OLMo、Ouro-1.4B 与 Ouro-2.6B）的评测表明，增加循环遍数可同时提升无 CoT 多步算术与 GSM-∞ 中的单步 CoT 准确率（总体 Pearson r = 0.846，家族内达 r = 0.952 与 0.990），即便这些计算在孤立单遍下已能完美求解。
+added: "2026-12-04"

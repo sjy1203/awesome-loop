@@ -173,3 +173,20 @@
 2611.33414  # amortized initialization for adversarial attacks on VLMs; no layer reuse
 2611.31755  # recursive VLM harness (agent loop over model calls)
 2611.34179  # linguistics of mental-state vocabulary; no loops
+2612.04220 # StratEdit: weight editing for CoT text-repetition overthinking, not a looped transformer
+2612.02425 # KV-cache VAE analysis of standard autoregressive CoT dynamics, not depth-looped
+2612.01025 # Exact Fits, Unstable Loops: distribution-matching RL policy updates, not looped transformer
+2611.41819 # Prefix-LM: width-adaptive progressive inference, not depth-looped
+2611.41343 # Small spiking networks for 4x4 Sudoku, not looped transformer
+2611.41324 # InfiX-V1: progressive width/depth growth during pretraining, not weight-shared depth looping
+2611.40506 # VeilLens: visual privacy risks, not looped transformer
+2611.40388 # LRT: single forward pass through lightweight reasoning network, no depth looping
+2611.40377 # StepJEPA: step-level JEPA latent reasoning without weight-shared depth looping
+2611.39952 # Active Vision Transformers: foveated tokenisation with temporal spatial memory, not depth-looped
+2611.39837 # Selecting the Minimizer: test-time monocular depth completion via LoRA, not looped transformer
+2611.38097 # Steering Out of the Loop: audits weight-space programming on CoT text repetition, not looped transformer
+2611.37781 # 3D toric code quantum error correction, not looped transformer
+2611.37087 # UniFoS: feed-forward 3D human Gaussian splatting, not looped transformer
+2611.36561 # Fresh, Not Full: closed-loop C-V2X cooperative perception, not looped transformer
+2611.36210 # Fast Weights Recurrent Transformer: sequence-level gated KV memory, not depth-looped
+2611.36048 # VASP: visual-anchored agent for scientific poster generation, not looped transformer

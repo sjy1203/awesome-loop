@@ -1,0 +1,17 @@
+id: "2612.02014"
+tier: radar
+title: "Beyond Reweighting: Architectural Post-Training for Reasoning LLMs"
+date: "2026-12-01"
+venue: arXiv
+authors: [BoHao Chen]
+links:
+  paper: https://arxiv.org/abs/2612.02014
+category: training
+focus: related
+facets:
+  placement: prelude-core-coda
+  depth_train: sampled
+tldr:
+  en: Architectural Post-Training (APT) rewires a frozen pretrained reasoning LLM in place and trains only newly inserted modules, demonstrated with two reference instantiations—an instant decision head and a three-stage looped reasoner that iterates a frozen middle core with trainable cross-pass mixers and low-rank adapters to trade explicit CoT tokens for latent computation—together with an evaluation protocol for a public leaderboard and SWE-bench Verified.
+  zh: Architectural Post-Training（APT）冻结预训练推理 LLM 并在原位改写计算图、仅训练新插入模块，给出两类参考实例化——即时决策头与三段式循环推理器（在冻结中段核心上迭代并训练跨遍 mixer 与低秩 adapter，以隐式计算替代显式 CoT token）——并提出面向公开榜单与 SWE-bench Verified 的评测协议与参考实现。
+added: "2026-12-04"

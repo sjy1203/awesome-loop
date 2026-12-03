@@ -1,0 +1,17 @@
+id: "2611.37814"
+tier: radar
+title: "Rectifying Latent Dynamics inside Looped Transformers"
+date: "2026-11-27"
+venue: arXiv
+authors: [Jizhihui Liu, Mingyue Guo, Jinpeng Wang, Lu Wang, Yaowei Wang]
+links:
+  paper: https://arxiv.org/abs/2611.37814
+  weights:
+    - https://huggingface.co/Danielement321/RLD-Ouro-1.4B
+    - https://huggingface.co/Danielement321/RLD-Ouro-2.6B
+category: architecture/state
+focus: core
+tldr:
+  en: Rectifying Latent Dynamics (RLD) adds a Recurrent Depth Modulator, a Latent Residual Rectifier, and Update Clipping (under 5M trainable parameters) to curb first-loop overshoot and late-stage drift in looped Transformers; evaluated across 18 benchmarks, it retains 95.2% of default-depth LoopVL accuracy on ChartQA at 2× inference depth (vs. an 80.7% vanilla drop) and loses 0.8% of peak GSM8k score on looped LLMs beyond training depth (vs. a 77.2% drop for standard SFT).
+  zh: Rectifying Latent Dynamics（RLD）以不到 5M 可训练参数加入 Recurrent Depth Modulator、Latent Residual Rectifier 与 Update Clipping，抑制循环 Transformer 的首遍过大更新与后期漂移；在 18 个基准上评测，2× 推理深度下于 ChartQA 保留默认深度 LoopVL 分数的 95.2%（原版下降 80.7%），在超出训练深度的循环 LLM 上于 GSM8k 仅损失最高分的 0.8%（标准 SFT 下降 77.2%）。
+added: "2026-12-04"

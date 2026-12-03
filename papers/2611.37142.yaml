@@ -1,0 +1,15 @@
+id: "2611.37142"
+tier: radar
+title: "Towards One-Loop Inference for Looped Language Models"
+date: "2026-11-27"
+venue: arXiv
+authors: [Yifei Zhao, Ying Tang]
+links:
+  paper: https://arxiv.org/abs/2611.37142
+  code: https://github.com/Machine-learning-and-complex-systems/Towards-One-Loop-Inference-for-Looped-Language-Models
+category: systems
+focus: core
+tldr:
+  en: A lightweight predictor maps the first native loop's output of a frozen looped LM to the final state, or to the penultimate state followed by a final native loop; on Looped GPT-BERT, keeping only the first and final loops lowers WikiText-2 loss with around a fivefold GPU forward speedup over twelve loops, and across four recent architectures at most two loops stay within three percentage points of the three-loop baseline in all 12 settings with a 1.34–1.50× GPU forward speedup on text continuation (and on a synthetic chain-of-thought task, applying Inkling's final loop to a predicted state raises correct answers from 77 to 115 out of 128).
+  zh: 该方法用轻量级预测器把冻结循环 LM 首遍原生循环的输出映射到末遍状态，或映射到倒数第二遍状态再执行最后一遍原生循环；在 Looped GPT-BERT 上，只保留首末两遍即可降低 WikiText-2 loss，并相比十二遍循环获得约五倍 GPU 前向加速，在四种近期架构的全部 12 组设置中，至多两遍循环的准确率与三遍基线相差不超过三个百分点，文本续写获得 1.34–1.50× GPU 前向加速（在合成思维链任务上，对预测状态施加 Inkling 末遍循环将 128 题中的正确数从 77 提升到 115）。
+added: "2026-12-04"

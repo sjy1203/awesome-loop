@@ -1,0 +1,14 @@
+id: "2611.38273"
+tier: radar
+title: "Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting"
+date: "2026-11-27"
+venue: arXiv
+authors: [Jiajun Fan, Ziwen Wang, Neil He, Changyi Yang, Qinglong Zheng, Andy Mao, Xi Zhu, Zetian Li, Tong Wei, Xianrui Zhong, Xizheng Yu, Kaiqu Liang, Ruihan Guo, Chaoran Cheng, Yanchuan Tang, Zhenyu Zhang, Xu Huang, Ge Liu]
+links:
+  paper: https://arxiv.org/abs/2611.38273
+category: training
+focus: core
+tldr:
+  en: Altum gives a frontier LLM agent a sandboxed looped Transformer's weights and a fixed forward-pass budget on practice problems to diagnose depth-extrapolation failures and rewrite weights without retraining; on Ouro it discovers gain scaling plus a readout edit on five hesitation tokens, raising mean accuracy on held-out grade-school and competition math by a relative gain growing from 6% at three loops to 72% at sixteen with no extra compute per token.
+  zh: Altum 将循环 Transformer 权重与固定前向预算的练习题交给沙箱中的前沿 LLM 智能体，使其逐遍诊断深度外推失败并直接改写权重而无需重训；在 Ouro 上它自主发现增益缩放与针对五个犹豫 token 的 readout 编辑，在未见的小学与竞赛数学平均准确率上取得从 3 遍的 6% 增至 16 遍的 72% 的相对提升，且不增加每 token 计算量。
+added: "2026-12-04"

@@ -1,0 +1,16 @@
+id: "2612.02990"
+tier: radar
+title: "DLA: Decomposed Latent Attention for Looped Language Models"
+date: "2026-12-02"
+venue: arXiv
+authors: [Zhenhe Wu, Weihua He, Xinlai Kang, Yaping Jin, Haoyu Wang, Hanlin Xu, Weizhe Lin, Yonghan Dong, Yihang Luo, Xianjie Wu, Yaoyuan Wang, Jie Hu, Hanting Chen]
+links:
+  paper: https://arxiv.org/abs/2612.02990
+category: systems
+focus: core
+facets:
+  kv: compressed
+tldr:
+  en: Decomposed Latent Attention (DLA) stores the full-dimensional mean KV state across loops and compresses cross-loop variation into low-dimensional contrast codes reconstructed on demand, while its sliding-window variant DLA-SW keeps exact KV states for recent tokens and compressed codes for distant history, trained with task loss only; averaged over Ouro-1.4B-Thinking and Huginn-3.5B on MATH-500, MBPP+, and QASPER, DLA reduces resident memory by 23.5% relative to LLA, DLA-SW reduces it by 15.2% relative to HLA, and across all twelve paired comparisons the DLA variants improve task scores by 2.29 points on average.
+  zh: Decomposed Latent Attention（DLA）存储跨循环的全维平均 KV 状态，并将跨循环差异压缩为按需重构的低维对比编码，其滑窗变体 DLA-SW 对近期 token 保留精确 KV、对远距离历史保留压缩编码，且仅用任务损失训练；在 Ouro-1.4B-Thinking 和 Huginn-3.5B 的 MATH-500、MBPP+ 和 QASPER 六组设置上平均，DLA 相比 LLA 降低常驻显存 23.5%，DLA-SW 相比 HLA 降低 15.2%，在全部十二组配对对比中 DLA 变体平均提升任务分数 2.29 分。
+added: "2026-12-04"

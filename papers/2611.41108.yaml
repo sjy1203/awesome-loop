@@ -1,0 +1,16 @@
+id: "2611.41108"
+tier: radar
+title: "Evolving Loop Programs: Discovering How Frozen Transformers Should Loop"
+date: "2026-11-30"
+venue: arXiv
+authors: [Yang Chen, Kaitai Shen, Xuemei Zhou, Teng Long, Vincent Tao Hu]
+links:
+  paper: https://arxiv.org/abs/2611.41108
+  code: https://github.com/vibe-hust/elp_code
+  project: https://vibe-hust.github.io/elp_page/
+category: depth
+focus: core
+tldr:
+  en: Evolving Loop Programs (ELP) uses an offline LLM to search and freeze executable looping programs—jointly editing which frozen blocks repeat, hidden-state update dynamics, and execution controls—across image, video, and text models without weight updates; a searched RAE program improves GenEval and DPG-Bench at a 5.19× FLOPs speedup over standard unlooped inference, and searched programs also improve Looped-DiT, LongLive and Self-Forcing long-video consistency, and aggregate reasoning accuracy on Qwen3-4B.
+  zh: Evolving Loop Programs（ELP）利用离线 LLM 搜索并冻结可执行循环程序，在不更新权重的前提下联合编辑重复块选择、隐藏状态更新动态与执行控制，覆盖图像、视频与文本模型；搜索得到的 RAE 程序以 5.19× FLOPs 加速超越标准非循环推理并提升 GenEval 与 DPG-Bench，同时提升了 Looped-DiT、LongLive 与 Self-Forcing 的长视频一致性以及 Qwen3-4B 的综合推理准确率。
+added: "2026-12-04"

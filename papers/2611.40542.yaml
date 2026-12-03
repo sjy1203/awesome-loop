@@ -1,0 +1,19 @@
+id: "2611.40542"
+tier: radar
+title: "Thinking Deeper, Not Longer: Adaptive Looped Latent Reasoning for Video"
+date: "2026-11-30"
+venue: arXiv
+authors: [Joungbin An, Mi Luo, Kristen Grauman]
+links:
+  paper: https://arxiv.org/abs/2611.40542
+  project: https://vision.cs.utexas.edu/projects/vloop
+category: depth
+focus: core
+facets:
+  placement: prelude-core-coda
+  depth_train: adaptive
+  kv: first-pass
+tldr:
+  en: "VLoop retrofits video-language models (Qwen2.5-VL and Qwen3-VL-8B-Instruct) to encode the video once into cached KV and repeatedly loop only the question tokens and compact latent slots through middle core decoder layers (+1.2% inference FLOPs per loop), paired with ALDER reinforcement learning to learn adaptive stopping depth; across six video benchmarks it improves on its base model by up to 7.2 points on temporal reasoning and 3.9 points on average (3.6 points at 16 frames and 3.4 at 32 frames on Qwen3-VL) while answering 5x faster than text-CoT."
+  zh: "VLoop 改造视频语言模型（Qwen2.5-VL 与 Qwen3-VL-8B-Instruct），将视频仅编码一次并缓存 KV，仅让问题 token 与紧凑隐槽反复通过中间核心解码层（每增加一遍仅增加 1.2% 推理 FLOPs），并提出 ALDER 强化学习策略以学习自适应停止深度；在六个视频基准上相对基座模型在时序推理上最高提升 7.2 分、平均提升 3.9 分（Qwen3-VL 上 16 帧提升 3.6 分、32 帧提升 3.4 分），且回答速度比 text-CoT 快 5 倍。"
+added: "2026-12-04"

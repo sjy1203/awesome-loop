@@ -1,0 +1,18 @@
+id: "2611.41903"
+tier: radar
+title: "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control"
+date: "2026-11-30"
+venue: arXiv
+authors: [Shu Han, Bohan Li, Shuaiwei Wang, Gen Li, Hangyu Li, Yu Dong, Ji Wu, Hao Zhao, Xiaopeng Li]
+links:
+  paper: https://arxiv.org/abs/2611.41903
+category: applications
+focus: related
+facets:
+  placement: prelude-core-coda
+  depth_train: fixed
+  kv: n/a
+tldr:
+  en: "LoopCA is a looped dual-stream diffusion Transformer for embodied 4D world modeling that jointly generates RGB videos and pointmaps using a weight-shared looped core with logical-depth-specific conditioning, multi-exit supervision, and pixel-aligned Plücker ray and action fields; on a camera-diverse RoboTwin benchmark it reaches 27.91 dB PSNR and 3.67 cm 3D point error with 35.7% fewer parameters than the non-looped baseline, while two-loop inference cuts latency by 25.7% with a 0.15 dB PSNR drop and policy data augmentation raises manipulation success by 61.8 percentage points."
+  zh: "LoopCA 提出用于具身 4D 世界建模的循环双流扩散 Transformer，借助带逻辑深度条件与多出口监督的共享循环核心以及像素对齐的 Plücker 射线场和动作场联合生成 RGB 视频与点图；在多视角 RoboTwin 基准上达到 27.91 dB PSNR 与 3.67 cm 3D 点误差，参数量较非循环基线减少 35.7%，双遍推理可降低 25.7% 延迟而 PSNR 仅降 0.15 dB，用其生成视角增强策略训练可将操作成功率提高 61.8 个百分点。"
+added: "2026-12-04"

@@ -1,0 +1,14 @@
+id: "2611.37439"
+tier: radar
+title: "Parallel-Parallel Speculative Decoding"
+date: "2026-11-27"
+venue: arXiv
+authors: [Michael Hersche, Ilias Mc Auliffe, Nicolas Menet, Abbas Rahimi]
+links:
+  paper: https://arxiv.org/abs/2611.37439
+category: systems
+focus: related
+tldr:
+  en: PaPaSpec runs a multi-layer, prefix- and depth-causal target-latent-conditioned parallel drafter concurrently with autoregressive verification to hide drafting latency, and loops over intermediate drafter layers while waiting for new target latents to increase acceptance length at fixed drafter size; on H100 GPUs across seven benchmarks, single-request decoding accelerates AR generation by 3.44–5.98× on average (19–31% over DFlash and 9–18% over D-PACE), with vLLM gains of 5–10% over D-PACE in single-batch and 1.7–11.1% on SPEED-bench up to 16 concurrent requests.
+  zh: PaPaSpec 将多层、前缀与深度因果的目标隐状态条件并行起草器与自回归验证并发执行以隐藏起草延迟，并在等待新目标隐状态时循环执行中间起草层以在固定起草器规模下增加接受长度；在 H100 GPU 的七个基准上，单请求解码平均将自回归生成加速 3.44–5.98×（较 DFlash 提升 19–31%，较 D-PACE 提升 9–18%），在 vLLM 单 batch 下较 D-PACE 提升 5–10%，在最多 16 并发请求的 SPEED-bench 上提升 1.7–11.1%。
+added: "2026-12-04"

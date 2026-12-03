@@ -1,0 +1,20 @@
+id: "2612.03196"
+tier: radar
+title: "LoopT³: Looped Test-Time Training as a Neural Optimizer for Feed-forward 3DGS Reconstruction"
+date: "2026-12-02"
+venue: arXiv
+authors: [Xujie Song, Haowei Sun, Jun Gao, Xintao Yan, Jiawei Wang, Henry X. Liu]
+links:
+  paper: https://arxiv.org/abs/2612.03196
+  code: https://github.com/michigan-traffic-lab/LoopT3
+  project: https://michigan-traffic-lab.github.io/LoopT3
+category: applications
+focus: related
+facets:
+  placement: whole-stack
+  depth_train: fixed
+  kv: n/a
+tldr:
+  en: "LoopT³ uses a looped test-time training (TTT) network as a linear-time neural optimizer for feed-forward 3D Gaussian Splatting, feeding rendering-vs-input residuals back into the same network each loop and optionally incorporating diffusion-imagined views as extra constraints; on DL3DV-140 and Tanks&Temples with 16 to 64 views it outperforms the previous state-of-the-art linear-time method by up to 1.25 dB, surpasses optimization-based 3DGS in PSNR at 64 views while running over 30x faster, and improves extrapolated-view PSNR by up to 0.8 dB with imagined views."
+  zh: "LoopT³ 将循环测试时训练（TTT）网络用作前馈 3D 高斯泼溅（3DGS）的线性时间神经优化器，每遍将渲染图与输入视角的残差反馈回同一网络以修正高斯参数，并可将视频扩散模型想象的视角作为附加约束；在 16 至 64 视角的 DL3DV-140 与 Tanks&Temples 上较此前最优线性时间方法最高提升 1.25 dB，在 64 视角下 PSNR 超过基于优化的 3DGS 且速度快 30 倍以上，加入想象视角后外推视角 PSNR 最高再提升 0.8 dB。"
+added: "2026-12-04"

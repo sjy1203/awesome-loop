@@ -1,0 +1,19 @@
+id: "2611.35712"
+tier: radar
+title: "Looped Transformers: Architecture, Training, and Inference"
+date: "2026-11-26"
+venue: arXiv
+authors: [Minh Le, Truong Giang Doan, Bao-Ngoc Dao, Minh Chu Xuan, Binh Anh Nguyen, Pham Chau Long, Huy Huu Nguyen, Quyen Tran, Quan Dao, Yong Liu, Dimitris N. Metaxas, Jieyang Chen, Yingyan Celine Lin, Linh Ngo Van]
+links:
+  paper: https://arxiv.org/abs/2611.35712
+  code: https://github.com/ngocdaobao/A-Literature-Review-of-Looped-Transformers
+category: understanding
+focus: core
+facets:
+  placement: n/a
+  depth_train: n/a
+  kv: n/a
+tldr:
+  en: A unified survey and analysis of looped Transformers for language modeling and NLP across architecture, training, and inference; it synthesizes theoretical and empirical evidence on when parameter sharing helps, notes that reductions in recurrent computation do not necessarily translate into practical efficiency gains, and proposes a selection and evaluation framework illustrated on two deployment scenarios.
+  zh: 面向语言建模与 NLP 的循环 Transformer 统一综述与分析，围绕结构、训练和推理三条主线综合理论与实验证据，指出参数共享的收益取决于资源约束与评测指标、减少循环计算未必带来实际效率提升，并提出一套按应用场景选择与评测循环 Transformer 的框架。
+added: "2026-12-04"

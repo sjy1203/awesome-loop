@@ -1,0 +1,15 @@
+id: "2611.40037"
+tier: radar
+title: "Meet the Future Halfway: Foresight-Guided Speculative Decoding for Looped Transformers"
+date: "2026-11-29"
+venue: arXiv
+authors: [Ziyang Ma, Zihong Zhang, Tinghao Dong, Zuchao Li, Lefei Zhang]
+links:
+  paper: https://arxiv.org/abs/2611.40037
+  code: https://github.com/whucs21Mzy/loopahead
+category: systems
+focus: core
+tldr:
+  en: LoopAhead is a training-free self-speculative decoding framework for looped Transformers that uses early bonus logits via an online draft automaton (incorporating first-stage top-k predictions into compact draft trees) and advances shallow-verified token sequences together in a block wavefront pipeline overlapping drafting with verification; across six models and five benchmarks, it achieves average speedups of 3.75–7.97× over SGLang autoregressive decoding under greedy generation.
+  zh: LoopAhead 是面向循环 Transformer 的免训练自投机解码框架，通过在线起草自动机利用早期 bonus logits（将第一阶段 top-k 预测纳入紧凑起草树），并在块波前流水线中将浅层验证通过的 token 序列成块推进剩余循环，实现起草与验证重叠；在六个模型和五个基准的贪心生成下，相比 SGLang 自回归解码平均加速 3.75–7.97×。
+added: "2026-12-04"

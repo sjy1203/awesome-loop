@@ -1,0 +1,14 @@
+id: "2612.03418"
+tier: radar
+title: "LoopD: Diffusion Drafting for Looped Language Models"
+date: "2026-12-02"
+venue: arXiv
+authors: [Wanqi Yang, Shiwei Liu]
+links:
+  paper: https://arxiv.org/abs/2612.03418
+category: systems
+focus: core
+tldr:
+  en: LoopD adapts a single shallow loop of a looped LM with lightweight low-rank parameters to act as a diffusion drafter proposing a block of future tokens in parallel, embedded in a token-tree scheduler that drafts each block in the same forward step advancing earlier tokens at deeper depths and keeps shallow early-exit predictions as fallback branches; under greedy decoding on Ouro-1.4B across five reasoning and coding benchmarks, LoopD achieves up to 5.76× decoding speedup over autoregressive decoding with bitwise-identical outputs, outperforming LoopSpec and LoopAhead on every benchmark while reducing sequential recurrence steps per token by up to 8.7×.
+  zh: LoopD 用轻量级低秩参数适配循环 LM 的单遍浅层循环作为扩散起草器，并行提出一块未来 token，并嵌入 token 树调度器中，在推进先前 token 深层循环的同一前向步内完成起草且保留浅层早退预测作为回退分支；在 Ouro-1.4B 的五个推理与代码基准贪心解码下，LoopD 相比自回归解码取得最高 5.76× 加速且输出按位一致，在每个基准上均优于 LoopSpec 和 LoopAhead，并将每 token 顺序循环步数最多减少 8.7×。
+added: "2026-12-04"

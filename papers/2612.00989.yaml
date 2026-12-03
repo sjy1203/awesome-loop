@@ -1,0 +1,14 @@
+id: "2612.00989"
+tier: radar
+title: "Speculative Loop: An Empirical Analysis of Draft Depth for Loop Transformers"
+date: "2026-12-01"
+venue: arXiv
+authors: [Peihao Yang, Bo Gao, Teng Ma, Tinghe Zhu, Zheng Liu, Tao Ma]
+links:
+  paper: https://arxiv.org/abs/2612.00989
+category: systems
+focus: core
+tldr:
+  en: Speculative Loop empirically analyzes draft depth and draft window size in native self-speculation for looped Transformers, using fewer loop iterations to draft and full-depth verification to preserve the target distribution; across three checkpoints and four benchmarks with target depths from 4 to 32, full-recomputation verification yields mean vLLM speedups of 1.85× on Huginn, 1.93× on Parcae, and 1.83× on Ouro, while on Huginn's HumanEval and MT-Bench a trained EAGLE-1 drafter is faster than native drafting at depth 8 despite native drafting retaining longer prefixes without extra parameters or training.
+  zh: Speculative Loop 系统分析循环 Transformer 原生自投机解码中的起草深度与起草窗口大小，以更少循环迭代生成候选并用满深度验证保持目标分布；在目标深度 4 到 32 的三个开源权重和四个基准上，完全重算验证在 vLLM 上分别在 Huginn、Parcae 和 Ouro 上获得 1.85×、1.93× 和 1.83× 平均加速，而在 Huginn 的 HumanEval 与 MT-Bench 上，深度 8 的原生起草虽无需额外参数或训练且保留更长前缀，但速度仍慢于训练过的 EAGLE-1 起草器。
+added: "2026-12-04"
