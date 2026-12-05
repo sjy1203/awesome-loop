@@ -1,6 +1,91 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "candidates": [
+  {
+   "id": "2612.06316",
+   "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
+   "date": "2026-12-03",
+   "authors": [
+    "Haodi Weng",
+    "Bohan Li",
+    "Tong Zhao",
+    "Dongcheng Luo",
+    "Zhenxin Diao",
+    "Xiwu Chen"
+   ],
+   "url": "https://arxiv.org/abs/2612.06316",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whether looped Transformers, which reuse a small set of blocks across computation steps, can reduce model size and inference cost without sacrificing driving performance. Taking a strong Transformer-based driving architecture as our testbed, we systematically introduce looping into its perception, traje",
+   "cites_seeds": [
+    "Universal Transformers",
+    "Huginn",
+    "MoR"
+   ]
+  },
+  {
+   "id": "2612.06303",
+   "title": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages",
+   "date": "2026-12-03",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.06303",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers",
+    "Huginn"
+   ]
+  },
+  {
+   "id": "2612.05572",
+   "title": "LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs",
+   "date": "2026-12-03",
+   "authors": [
+    "Zhe Dong",
+    "Guanyu Cai",
+    "Jiliang Wang"
+   ],
+   "url": "https://arxiv.org/abs/2612.05572",
+   "terms": [
+    "looped language model",
+    "looped language models",
+    "looped model",
+    "looped models"
+   ],
+   "abstract": "Looped language models reuse weights across rounds, allowing deeper computation to improve reasoning within a fixed weight memory budget. This makes them attractive for smartphones. Sharing weights saves parameters, but generating each token still requires multiple sequential rounds of computation, slowing autoregressive decoding. We use self-speculative decoding on mobile NPUs to accelerate generation. Cross-round methods let a draft token start its first round while an earlier token advances t",
+   "cites_seeds": [
+    "Huginn",
+    "Ouro"
+   ]
+  },
+  {
+   "id": "2612.05410",
+   "title": "Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech",
+   "date": "2026-12-03",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.05410",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers",
+    "Huginn"
+   ]
+  },
+  {
+   "id": "2612.04990",
+   "title": "EvoReasoner: Geometry Guided Expert Specialization for Recursive Reasoning",
+   "date": "2026-12-03",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.04990",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers",
+    "MoR"
+   ]
+  },
   {
    "id": "2612.04683",
    "title": "Loop Deeper or Branch Wider? Final-Loop Mixtures for Looped Language Models",
