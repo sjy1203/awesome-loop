@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-07",
  "candidates": [
+  {
+   "id": "2612.07682",
+   "title": "Loop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers",
+   "date": "2026-12-04",
+   "authors": [
+    "Jakob Sturm",
+    "Altin Azizi",
+    "Andre Luckow",
+    "Georg Groh"
+   ],
+   "url": "https://arxiv.org/abs/2612.07682",
+   "terms": [
+    "looped llm",
+    "looped llms",
+    "depth-recurrent"
+   ],
+   "abstract": "LLM-based retrievers still struggle with reasoning-intensive retrieval. Recent embedders address this by generating a few continuous thinking tokens before forming the embedding, laying the reasoning out along the sequence. Depth-recurrent, or looped, LLMs add computation in depth: they apply a shared block of layers several times, refining the hidden state of every token with each pass. We ask whether this loop can serve as the reasoning computation of an embedding model. To answer it, we intro",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.07574",
+   "title": "Contradictions Live in Cohomology",
+   "date": "2026-12-04",
+   "authors": [
+    "Marcus Armstrong"
+   ],
+   "url": "https://arxiv.org/abs/2612.07574",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Autoregressive Transformers and message-passing graph networks reason by unrolling a fixed number of layers and projecting terminal states onto a probability simplex via softmax. This suffers from path-length decay on out-of-distribution (OOD) horizons and forces confident predictions even when premises contain cyclic contradictions. We introduce the \\textbf{Harmonic Sheaf Reasoner (HSR)}, which reformulates relational inference as boundary-value harmonic equilibrium on an induced 2-cell cellula",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.07005",
+   "title": "CED-Loop: Depth Looping for Memory-Bound Decoder Inference",
+   "date": "2026-12-04",
+   "authors": [
+    "Xinyu Nan",
+    "Zinan Wang",
+    "He Huang",
+    "Zhiyuan Lin",
+    "Zhenzhe Sun",
+    "Peng Geng"
+   ],
+   "url": "https://arxiv.org/abs/2612.07005",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Long-context agentic inference increasingly relies on prefill-decode (PD) disaggregation to separate compute-bound prefill from memory-bound decode. While the Causal Encoder-Decoder (CED) architecture halves prefill computation by splitting the model into an encoder and a decoder that reuses the encoder's global KV cache, it introduces a bandwidth-bound prefill tail where full model weights are read for very few tokens. Conversely, Looped Transformers compress parameter storage by a factor of r ",
+   "cites_seeds": []
+  },
   {
    "id": "2612.06316",
    "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
