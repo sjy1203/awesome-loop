@@ -1,6 +1,115 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "candidates": [
+  {
+   "id": "2612.11715",
+   "title": "LoopViM: Looped Visual Memory Transformer",
+   "date": "2026-12-07",
+   "authors": [
+    "Xingyu Chen",
+    "Yue Chen",
+    "Huachen Gao",
+    "Baorui Ma",
+    "Andreas Geiger",
+    "Anpei Chen"
+   ],
+   "url": "https://arxiv.org/abs/2612.11715",
+   "terms": [
+    "looped transformer",
+    "looped transformers",
+    "recurrent depth"
+   ],
+   "abstract": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaining dense features for fine-grained prediction. Initialized from sampled input features, the memory persists across recurrent iterations and is updated jointly with the dense features. At each iteratio",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.11533",
+   "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+   "date": "2026-12-07",
+   "authors": [
+    "Haiquan Lu",
+    "Zigeng Chen",
+    "Xinchao Wang"
+   ],
+   "url": "https://arxiv.org/abs/2612.11533",
+   "terms": [
+    "looped transformer",
+    "looped transformers",
+    "recurrent depth"
+   ],
+   "abstract": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, this recurrence incurs higher decoding latency than standard Transformer models of comparable parameter size. Speculative decoding can mitigate this bottleneck by using a fast draft model whose outputs are verified in parallel by the target LLM, but mismatches between draft predictions and the full-depth target can shorten the a",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.10105",
+   "title": "GALA: Global Amortized Latent Attention for KV Cache Compression",
+   "date": "2026-12-06",
+   "authors": [
+    "Guang Yang",
+    "Fengchen Liu"
+   ],
+   "url": "https://arxiv.org/abs/2612.10105",
+   "terms": [
+    "looped model",
+    "looped models"
+   ],
+   "abstract": "Key-value (KV) cache memory dominates long-context LLM inference, and looped models amplify this cost by caching separate states across recurrent passes. Independent per-layer compression ignores cross-visit redundancy and degrades sharply under tight budgets. We propose Global Amortized Latent Attention (GALA), encoding one shared global base at the first full-attention visit paired with compact, FP8 quantization-conditioned stage residuals across all visits. On a 26.40B looped MoE backbone wit",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.09152",
+   "title": "LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation",
+   "date": "2026-12-05",
+   "authors": [
+    "Chao Liu",
+    "Yinhan Zhang",
+    "Yi He",
+    "Yue Ma",
+    "Anyi Rao",
+    "Yeying Jin"
+   ],
+   "url": "https://arxiv.org/abs/2612.09152",
+   "terms": [
+    "looped transformer"
+   ],
+   "abstract": "High-resolution text-to-image generation aims to synthesize images far beyond the training resolution of a diffusion model from a text prompt alone. Existing training-free methods either run a large backbone on the whole canvas, which leaves its trained token grid and pays quadratic attention at the target size, or fuse predictions over native-resolution windows. The latter keeps every call native, yet suffers from layout inconsistency, because each window sees only its own crop, and content-bli",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.08874",
+   "title": "LoopTransX: Lossless Acceleration of Looped Transformer Decoding on Mobile NPUs",
+   "date": "2026-12-05",
+   "authors": [
+    "Taehwan Park",
+    "Joonha Park",
+    "Jaeyun Shim",
+    "Seonjin Na",
+    "Taesik Gong"
+   ],
+   "url": "https://arxiv.org/abs/2612.08874",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Looped Transformers reduce the memory required for model weights by repeatedly applying the same Transformer blocks, at the cost of increased decoding latency on mobile devices. Existing methods reduce this latency by drafting tokens for parallel verification, but sequential dependencies between draft tokens limit the parallel processing capacity of mobile neural processing units (NPUs). Moreover, executing these computations at different loop depths in a single NPU call incurs additional key-va",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.08401",
+   "title": "Unleashing the Intuition Potential of Looped Reasoning Models with Memory-Based Steering",
+   "date": "2026-12-04",
+   "authors": [
+    "Yourong Zang",
+    "Jean-Luc Thiffeault"
+   ],
+   "url": "https://arxiv.org/abs/2612.08401",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Looped reasoning models refine a full answer by applying one compact network repeatedly to a latent state, yet a failing attempt often stops refining. Its answer keeps showing the same wrong tokens while its latent state either wanders with local stretching or contracts onto a wrong state. Guided by the escape theory of open dynamical systems, we introduce the push, a training-free, label-free, memory-based steering method that moves each attempt away from its recent answers, thus repairing many",
+   "cites_seeds": []
+  },
   {
    "id": "2612.07682",
    "title": "Loop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers",
@@ -54,6 +163,42 @@
    ],
    "abstract": "Long-context agentic inference increasingly relies on prefill-decode (PD) disaggregation to separate compute-bound prefill from memory-bound decode. While the Causal Encoder-Decoder (CED) architecture halves prefill computation by splitting the model into an encoder and a decoder that reuses the encoder's global KV cache, it introduces a bandwidth-bound prefill tail where full model weights are read for very few tokens. Conversely, Looped Transformers compress parameter storage by a factor of r ",
    "cites_seeds": []
+  },
+  {
+   "id": "2612.06928",
+   "title": "Fast and Slow Thinking in AI",
+   "date": "2026-12-04",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.06928",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "MoR"
+   ]
+  },
+  {
+   "id": "2612.06822",
+   "title": "LoopMOF: Looped Diffusion for All-Atom Generation of Metal-Organic Frameworks",
+   "date": "2026-12-04",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.06822",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers"
+   ]
+  },
+  {
+   "id": "2612.06444",
+   "title": "When Continuous Latent Reasoning Fails: A Controlled Study of Representation Collapse",
+   "date": "2026-12-03",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.06444",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Huginn"
+   ]
   },
   {
    "id": "2612.06316",
