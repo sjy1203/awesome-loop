@@ -1,4 +1,38 @@
 {
  "updated": "2026-12-09",
- "candidates": []
+ "candidates": [
+  {
+   "id": "2612.13385",
+   "title": "Scaling Looped Language Models: Regularization and Efficiency in Depth",
+   "date": "2026-12-08",
+   "authors": [
+    "Boyi Zeng",
+    "Jianyu Wei",
+    "Bo Yang",
+    "Zekang Li",
+    "Shijie Cao",
+    "Zhouhan Lin"
+   ],
+   "url": "https://arxiv.org/abs/2612.13385",
+   "terms": [
+    "looped language model",
+    "looped language models",
+    "looped model"
+   ],
+   "abstract": "Looped language models execute a block of layers more than once with shared weights, which adds computational depth without adding parameters. Controlled studies have so far stopped at tens of billions of parameters. We scale looping to a 700B-parameter mixture-of-experts (MoE) language model built on the HySparse2 architecture: we add a second pass over a 22-layer block of its self-decoder, fine-tune on agentic trajectories, and compare three loops with the unlooped model and depth upcycling, w",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.12167",
+   "title": "Bicameral: Memory-Efficient Transformer via Latent Tensor Rematerialization",
+   "date": "2026-12-07",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.12167",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers"
+   ]
+  }
+ ]
 }
