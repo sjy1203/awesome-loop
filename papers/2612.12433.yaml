@@ -1,0 +1,18 @@
+id: "2612.12433"
+tier: radar
+title: "Expressivity Gains and Frozen-KV Bottlenecks in Looped Transformers"
+date: "2026-12-08"
+venue: arXiv
+authors: [Qizhuo Xie, Fang Niu, Jiaxuan He, Hui Qiu, Qi Zheng, Xiangyu Wu, Bin Chong, Tieke He]
+links:
+  paper: https://arxiv.org/abs/2612.12433
+category: theory
+focus: core
+facets:
+  placement: whole-stack
+  depth_train: fixed
+  kv: n/a
+tldr:
+  en: "Proves expressivity separations between standard looped Transformers (LT, refreshing all context KVs each loop at O(Tn^2) attention and T-fold KV memory) and frozen-KV looped Transformers (FLT, single cache and O(n) per-loop attention). LT simulates any unshared Transformer of equal depth without extra heads, folds arbitrarily many one-layer heads into two single-head loops, and solves parity in two loops with logarithmic positional encodings; under finite-precision tiled softmax, freezing an uncontextualized KV cache reduces T-loop FLT to a T-round two-party communication protocol, requiring at least k loops on k-hop layered pointer chasing (vs. ceil(log2(k+1)) for LT) and linearly many loops on set disjointness (vs. two for LT), while initial LT loops before freezing halve remaining sequential FLT loops per initial loop."
+  zh: "本文从理论上刻画标准循环 Transformer（LT，每遍刷新全部上下文 KV、注意力开销 O(Tn^2) 且 KV 显存增至 T 倍）与冻结 KV 循环 Transformer（FLT，单份缓存、每遍注意力关于 n 线性）的表达力边界。LT 无需增加注意力头即可模拟等深非共享 Transformer，能把任意多个单层注意力头折叠为两遍单头循环，并在对数位置编码下两遍解 parity；而在有限精度分块 softmax 下，冻结未语境化的输入 KV 会把 T 遍 FLT 归约为 T 轮双方通信协议，在 k 跳分层指针追踪上至少需要 k 遍（LT 仅需 ceil(log2(k+1)) 遍），在集合不相交问题上需线性遍数（LT 仅需两遍）；冻结前先运行若干遍 LT 可每遍将剩余串行 FLT 遍数减半。"
+added: "2026-12-09"

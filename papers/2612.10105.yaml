@@ -1,0 +1,18 @@
+id: "2612.10105"
+tier: radar
+title: "GALA: Global Amortized Latent Attention for KV Cache Compression"
+date: "2026-12-06"
+venue: arXiv
+authors: [Guang Yang, Fengchen Liu]
+links:
+  paper: https://arxiv.org/abs/2612.10105
+category: systems
+focus: core
+facets:
+  placement: prelude-core-coda
+  depth_train: fixed
+  kv: compressed
+tldr:
+  en: "GALA compresses looped-model KV caches by encoding one shared global base at the first full-attention visit together with compact FP8 quantization-conditioned stage residuals across visits. On a 26.40B looped MoE backbone (Inkling-2-Mini) with all 176 quantized expert tensors frozen, adding 0.060% bottleneck parameters (0.091% total trained) cuts full-attention FP8 KV payload 8.0x to 2.25 KiB/tok, beats a 6.0x loop-local baseline by +0.81 pp at 25% less KV, and retains 99.1% six-benchmark accuracy (-0.71 pp) after distillation and KL-anchored post-training."
+  zh: "GALA 在首次全注意力访问处编码共享全局基底，并跨遍配以紧凑的 FP8 量化条件阶段残差来压缩循环模型 KV cache。在冻结全部 176 个量化专家张量的 26.40B 循环 MoE 底座（Inkling-2-Mini）上，仅增加 0.060% 瓶颈参数（总训练参数 0.091%）即将全注意力 FP8 KV 载荷压缩 8.0 倍至 2.25 KiB/tok，以少 25% 的 KV 超出 6.0 倍局部循环基线 0.81 个百分点，并在蒸馏与 KL 锚定后训练后保留 99.1% 的六基准准确率（-0.71 pp）。"
+added: "2026-12-08"

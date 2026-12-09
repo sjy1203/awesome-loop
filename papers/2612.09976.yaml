@@ -1,0 +1,18 @@
+id: "2612.09976"
+tier: radar
+title: "Depth as a Unified Knob: Hidden-State Rotation Co-Governs Reasoning and Safety in Loop LMs"
+date: "2026-12-06"
+venue: arXiv
+authors: [Rui Wang]
+links:
+  paper: https://arxiv.org/abs/2612.09976
+category: safety
+focus: core
+facets:
+  placement: whole-stack
+  depth_train: fixed
+  kv: n/a
+tldr:
+  en: "Studies why reasoning accuracy and safety refusal covary with inference readout depth in 4-loop Ouro-2.6B-Thinking (and replicates offline analyses on Ouro-1.4B-Thinking). Across 1,050 prompts, the harm direction is linearly decodable at d=1 (AUC 0.781) and invariant across all four loops (all 16 cross-depth transfer AUCs >= 0.778) while the 2048D hidden state rotates around it; diff-of-diffs shows used depth carries a +71% higher refusal gradient in refused responses, orthogonal Procrustes fake-rotation monotonically raises refusal tendency, and on MATH-500 (n=500, 2048-token cap) raising readout depth from d=1 to d=4 lifts strict accuracy from 34.4% to 64.0% while cutting truncation from 70.0% to 44.8%."
+  zh: "本文研究 4 遍循环模型 Ouro-2.6B-Thinking 中推理准确率与安全拒答率随推理读取深度同步变化的机理（并在 Ouro-1.4B-Thinking 上复现离线分析）。在 1,050 条提示上，有害方向在第 1 遍即可线性解码（AUC 0.781）且跨四遍保持不变（全部 16 项跨深度迁移 AUC 均 >= 0.778），而 2048 维隐状态围绕该方向持续旋转；双重差分表明在拒答样本中实际使用的读取深度具有高 71% 的拒答梯度，正交 Procrustes 人工旋转可单调提高拒答倾向；在 MATH-500（500 题，2048 token 上限）上，将读取深度从 d=1 调至 d=4 使严格准确率由 34.4% 升至 64.0%，截断率由 70.0% 降至 44.8%。"
+added: "2026-12-09"

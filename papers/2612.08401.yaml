@@ -1,0 +1,18 @@
+id: "2612.08401"
+tier: radar
+title: "Unleashing the Intuition Potential of Looped Reasoning Models with Memory-Based Steering"
+date: "2026-12-04"
+venue: arXiv
+authors: [Yourong Zang, Jean-Luc Thiffeault]
+links:
+  paper: https://arxiv.org/abs/2612.08401
+category: applications
+focus: related
+facets:
+  placement: whole-stack
+  depth_train: fixed
+  kv: n/a
+tldr:
+  en: "Guided by open dynamical systems escape theory, this paper introduces the push, a training-free, label-free memory-based steering method that moves each failed looped reasoning attempt away from its recent answers, exploiting the larger logit margin on correct tokens (intuition potential) to flip wrong tokens first. Across 45 checkpoints of three looped architectures (EqR, EBR, FPRM) on Sudoku-Extreme and Maze-Unique, a single pushed attempt beats a random push on 42 checkpoints and RoFB on 33 of 36 applicable checkpoints (gaining up to 41 points early in training), and also improves vanilla looped transformers on English logic-grid puzzles."
+  zh: "受开放动力系统逃逸理论启发，本文提出免训练、无标签的记忆引导方法 push，将失败的循环推理尝试推离其近期答案，利用模型在正确 token 上更大的 logit 裕度（直觉势能）优先翻转错误 token。在 Sudoku-Extreme 与 Maze-Unique 上覆盖三种循环架构（EqR、EBR、FPRM）的 45 个检查点中，单次 push 在 42 个检查点上胜过随机推离、在 36 个适用检查点中的 33 个胜过 RoFB（训练早期最高提升 41 分），同时也能提升普通循环 Transformer 在英文逻辑网格谜题上的表现。"
+added: "2026-12-08"

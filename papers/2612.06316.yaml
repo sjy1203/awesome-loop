@@ -1,0 +1,20 @@
+id: "2612.06316"
+tier: radar
+title: "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers"
+date: "2026-12-03"
+venue: arXiv
+authors: [Haodi Weng, Bohan Li, Tong Zhao, Dongcheng Luo, Zhenxin Diao, Xiwu Chen, Feiyang Tan, Hangning Zhou, Hao Zhao]
+links:
+  paper: https://arxiv.org/abs/2612.06316
+  code: https://github.com/AFARI-Research/LoopDrive
+  project: https://victorvv-1024.github.io/LoopDrive/
+category: applications
+focus: related
+facets:
+  placement: partial
+  depth_train: sampled
+  kv: n/a
+tldr:
+  en: "LoopDrive selectively loops the perception encoder (distilling DINOv2 ViT-S into five blocks run for 10 total loops by default, then adapting with LoRA) and trajectory decoder (8 loops) of an end-to-end autonomous driving architecture while keeping the trajectory scorer untied. Across NAVSIM-v1, NAVSIM-v2, and HUGSIM, it stays competitive with or outperforms DrivoR with 48% fewer parameters (21M vs. 41M) and 16.5% fewer GFLOPs (292 vs. 350)."
+  zh: "LoopDrive 对端到端自动驾驶架构选择性引入循环：先将 DINOv2 ViT-S 蒸馏进 5 个感知编码器块（默认共执行 10 次块应用）再以 LoRA 适配驾驶任务，并对轨迹解码器循环 8 遍，而保持轨迹评分器非共享。在 NAVSIM-v1、NAVSIM-v2 与 HUGSIM 上，它在比 DrivoR 减少 48% 参数（21M 对 41M）和 16.5% GFLOPs（292 对 350）的情况下保持持平或更优的驾驶得分。"
+added: "2026-12-08"

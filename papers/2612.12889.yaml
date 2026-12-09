@@ -1,0 +1,18 @@
+id: "2612.12889"
+tier: radar
+title: "Depth Is Not Enough: Compositional Generalization in Looped Transformers"
+date: "2026-12-08"
+venue: arXiv
+authors: [Quentin Guilhot, Hugh Blayney, Xiaowen Dong]
+links:
+  paper: https://arxiv.org/abs/2612.12889
+category: understanding
+focus: core
+facets:
+  placement: whole-stack
+  depth_train: sampled
+  kv: n/a
+tldr:
+  en: "Introduces a compositional task ladder—from prefix XOR and ordered scans (with and without decoys) to serialized postfix arithmetic trees—to separate operand localization (syntax inference) from execution in looped Transformers. Looped models fit every task in-range but extrapolate only when operands lie at fixed offsets: larger models, alternative positional encodings, chain-of-thought, and LoRA-adapted Huginn-0125 (3.5B; 0.94 at depth 4, falling to 0.57 at depth 5 and 0.16 at depth 8) do not close the gap, and adding iterations plateaus or drops (from 0.55 at 16 iterations to 0.41 at 128 on decoy scans), whereas test-time attention masking to true operand positions repairs scan extrapolation and most tree extrapolation one depth beyond training."
+  zh: "本文构建从前缀异或、有序扫描（含与不含干扰项）到序列化后缀算术树的组合泛化阶梯任务，以分离循环 Transformer 中的操作数定位（语法推断）与计算执行。循环模型在训练范围内均可拟合，但仅当操作数位于固定偏移时才能外推：增大模型规模、更换位置编码、加入思维链以及 LoRA 适配的 Huginn-0125（3.5B，深度 4 准确率 0.94，深度 5 降至 0.57，深度 8 降至 0.16）均无法弥合差距，增加迭代步数亦会停滞甚至下降（带干扰项扫描从 16 步的 0.55 降至 128 步的 0.41）；相反，在测试时将冻结模型的注意力掩码限制到真实操作数位置，即可修复扫描任务外推并恢复超训练深度一层的多数算术树外推。"
+added: "2026-12-09"

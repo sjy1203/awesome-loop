@@ -190,3 +190,15 @@
 2611.36561 # Fresh, Not Full: closed-loop C-V2X cooperative perception, not looped transformer
 2611.36210 # Fast Weights Recurrent Transformer: sequence-level gated KV memory, not depth-looped
 2611.36048 # VASP: visual-anchored agent for scientific poster generation, not looped transformer
+2612.07574 # Contradictions Live in Cohomology: ODE/homology theory on residual networks, not looped transformer
+2612.06444 # Continuous latent reasoning representation collapse (Coconut-style GPT-2); no looped-transformer experiments (as 2606.10184)
+2612.06303 # What Extra Euler Steps: weight-tied ResNet/ConvNeXt ODE study, not looped transformer
+2612.05410 # Learning to Speak Before Learning to Read: TTS/speech domain, no depth loop
+2612.07853 # Energy Minimization Search (EMS): iterative energy-gradient search for reasoning/planning, not a looped transformer
+2612.07885 # ARC-AGI-2 & 3 coding-agent pipeline, not looped transformer
+2612.11563 # LLMs Hallucinate by Construction: two-hemisphere Kanerva memory and surround-gating architecture, no layer reuse across depth
+2612.10995 # TileWeaver: training-free weight-tile compression via nearest-neighbor tile pools, no layer reuse across depth
+2612.10208 # Wander: geometric trust-region regularizer for Coconut/CODI/SIM-CoT continuous latent-token reasoning; no looped transformer or layer reuse across depth
+2612.10110 # Equilibrium Flow Maps: autonomous flow-map generative distillation across NFE sampling steps; repeated full-model calls, no layer reuse within a forward pass
+2612.10086 # Sample-Efficient Self-Training and Self-Play for LLMs: RLVR rollout framework; cites Huginn/TRM only in related work, no looped architecture
+2612.09117 # Locality and redundancy: five local-learning studies without end-to-end backprop on vision/MLPs/FL; only one small negative sub-study on a weight-shared SSL encoder

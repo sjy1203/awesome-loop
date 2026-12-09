@@ -1,0 +1,20 @@
+id: "2612.12494"
+tier: radar
+title: "Looped Foundation Transformer for Video Geometry"
+date: "2026-12-08"
+venue: arXiv
+authors: [Zequn Chen, Zhengyu Zou, Xiangyu Sun, Liu Liu, Dingwen Zhang, Zhizhong Su]
+links:
+  paper: https://arxiv.org/abs/2612.12494
+  code: https://github.com/HorizonRobotics/LoFT
+  project: https://horizonrobotics.github.io/robot_lab/loft
+category: applications
+focus: related
+facets:
+  placement: hierarchical
+  depth_train: sampled
+  kv: n/a
+tldr:
+  en: "LoFT is a two-loop video geometry transformer trained on 80 public dataset sources: its first loop aggregates visual features over widening temporal windows alternating with full-clip attention, and its second loop predicts per-frame camera pose and field of view and feeds the updated camera state back into the next feature update, with each loop reusing its own weights across iterations under loop-depth sampling. Evaluated on SpatialBench, ClassicBench, and VRBench, scaling its initial local window radius with clip length at inference suppresses long-horizon trajectory drift, cutting ATE by 28.1% (0.9096 to 0.6544) on extended VRBench sequences up to 1,000 frames."
+  zh: "LoFT 是基于 80 个公开数据集训练的双循环视频几何 Transformer：第一重循环在逐步扩大的时间窗口上聚合视觉特征并与全片段注意力交替，第二重循环预测每帧相机位姿与视场角并将更新后的相机状态显式回注至下一轮特征更新，两重循环均跨迭代共享权重并配合循环深度采样训练。在 SpatialBench、ClassicBench 与 VRBench 上表现突出，推理时按片段长度自适应扩大初始局部窗口半径可抑制长程轨迹漂移，在最长 1,000 帧的扩展 VRBench 上将 ATE 降低 28.1%（由 0.9096 降至 0.6544）。"
+added: "2026-12-09"

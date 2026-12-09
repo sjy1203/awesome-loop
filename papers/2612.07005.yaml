@@ -1,0 +1,18 @@
+id: "2612.07005"
+tier: radar
+title: "CED-Loop: Depth Looping for Memory-Bound Decoder Inference"
+date: "2026-12-04"
+venue: arXiv
+authors: [Xinyu Nan, Zinan Wang, He Huang, Zhiyuan Lin, Zhenzhe Sun, Peng Geng]
+links:
+  paper: https://arxiv.org/abs/2612.07005
+category: architecture/placement
+focus: core
+facets:
+  placement: decoder
+  depth_train: fixed
+  kv: single-global
+tldr:
+  en: "CED-Loop combines a Causal Encoder-Decoder (CED) with decoder depth looping, consolidating independent decoder layers into fewer physical blocks executed r times in place with per-step normalizations, residual scalers, and a shared loop embedding. By reusing a single global KV projection from the encoder-decoder boundary across all blocks and iterations (plus bounded local windows), it cuts distinct decoder parameters by roughly r-fold and keeps KV memory invariant to r while maintaining on-par training and evaluation quality."
+  zh: "CED-Loop 将因果编码器-解码器（CED）与解码器深度循环结合，把独立解码层合并为更少物理块并在原地迭代执行 r 遍，同时为每遍配备独立归一化、残差缩放与共享循环嵌入。通过跨所有块与遍数复用编码器-解码器边界处的单一全局 KV 投影（配合有界局部窗口），它将解码器独立参数减少约 r 倍并使 KV 显存不随 r 增长，同时保持与非循环及稠密基线持平的训练与评测质量。"
+added: "2026-12-08"

@@ -1,0 +1,18 @@
+id: "2612.04683"
+tier: radar
+title: "Loop Deeper or Branch Wider? Final-Loop Mixtures for Looped Language Models"
+date: "2026-12-02"
+venue: arXiv
+authors: [Jonathan Williams, Wenhao Chai, Esin Türeci, Karthik R. Narasimhan]
+links:
+  paper: https://arxiv.org/abs/2612.04683
+category: architecture/placement
+focus: core
+facets:
+  placement: whole-stack
+  depth_train: fixed
+  kv: per-pass
+tldr:
+  en: "Final-loop mixtures run the last loop twice in parallel—from the usual hidden state and from a learned offset—and mix the two next-token predictions with a learned gate, matching an (L+1)-loop model's training compute and KV cache. Across 150M–500M whole-stack looped models trained on 10B FineWeb-Edu tokens (where going from two to three loops lowers perplexity by 4.9% at 150M vs. 1.1% at 500M), the mixture beats plain (L+1)-loop models in 5 of 6 in-distribution and all 6 out-of-distribution settings while cutting batch-size-one decode time by 14–29%."
+  zh: "Final-loop mixture 在最后一遍并行运行两条分支——分别从常规隐状态与学习到的偏移出发——并用门控融合两路下一 token 预测，训练算力与 KV cache 与 (L+1) 遍普通循环模型持平。在 10B FineWeb-Edu token 训练的 150M–500M 整栈循环模型上（两遍增至三遍在 150M 降 4.9% 困惑度、在 500M 仅降 1.1%），该方案在 6 项分布内设置中 5 项、全部 6 项分布外设置中胜出，且 batch size 为 1 时解码耗时减少 14–29%。"
+added: "2026-12-08"

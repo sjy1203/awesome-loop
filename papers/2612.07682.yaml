@@ -1,0 +1,18 @@
+id: "2612.07682"
+tier: radar
+title: "Loop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers"
+date: "2026-12-04"
+venue: arXiv
+authors: [Jakob Sturm, Altin Azizi, Andre Luckow, Georg Groh]
+links:
+  paper: https://arxiv.org/abs/2612.07682
+category: applications
+focus: related
+facets:
+  placement: n/a
+  depth_train: fixed
+  kv: n/a
+tldr:
+  en: "Loop2Vec converts depth-recurrent LLMs into reasoning retrievers via contrastive training and trace distillation into loop passes. Across four looped LLMs, the loop survives conversion on the three models pretrained to recur and drives a large share of retrieval quality; on BRIGHT, Loop2Vec-converted Ouro-1.4B performs on par with 4B and 8B LaSER baselines using 3.70–5.34x less GPU memory (at 8–33% lower throughput)."
+  zh: "Loop2Vec 通过对比训练及向循环遍次蒸馏推理轨迹，将深度循环 LLM 转换为推理检索器。在四个循环 LLM 上，三个预训练循环模型的循环机制在转换后均得以保留并贡献主要得分；在 BRIGHT 基准上，经 Loop2Vec 转换的 Ouro-1.4B 与 4B 和 8B LaSER 基线持平，GPU 显存减少 3.70–5.34 倍（吞吐低 8–33%）。"
+added: "2026-12-08"

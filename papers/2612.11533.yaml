@@ -1,0 +1,20 @@
+id: "2612.11533"
+tier: radar
+title: "LoopMax: Aggressive Speculative Decoding for Looped Transformers"
+date: "2026-12-07"
+venue: arXiv
+authors: [Haiquan Lu, Zigeng Chen, Xinchao Wang]
+links:
+  paper: https://arxiv.org/abs/2612.11533
+  code: https://github.com/haiquanlu/LoopMax
+  project: https://haiquanlu.github.io/LoopMax/
+  weights:
+    - https://huggingface.co/haiquanlu/Ouro-1.4B-LoopMax
+    - https://huggingface.co/haiquanlu/Ouro-2.6B-LoopMax
+    - https://huggingface.co/haiquanlu/Huginn-0125-LoopMax
+category: systems
+focus: core
+tldr:
+  en: "LoopMax reuses a looped Transformer's pretrained weights and final-loop prefix KV cache to draft token blocks in parallel at shallow depth, paired with speculative verification across recurrent depths so multiple blocks are verified in one full-depth pass. Across Ouro-1.4B, Ouro-2.6B, and Huginn-3.5B on seven benchmarks, it achieves 9.9x average speedup over autoregressive decoding (1.9x over DFlash and 2.8x over LoopSpec) with mean acceptance length exceeding 16 tokens."
+  zh: "LoopMax 复用循环 Transformer 的预训练权重与末遍前缀 KV cache 在浅层并行起草多 token 块，并结合跨循环深度的投机验证，使单次全深度前向可校验多个草稿块。在 Ouro-1.4B、Ouro-2.6B 与 Huginn-3.5B 的七项基准上，它相对标准自回归解码平均加速 9.9 倍（分别为 DFlash 的 1.9 倍、LoopSpec 的 2.8 倍），平均接受长度超过 16 个 token。"
+added: "2026-12-08"

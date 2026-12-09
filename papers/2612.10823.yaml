@@ -1,0 +1,20 @@
+id: "2612.10823"
+tier: radar
+title: "TinyLoop: Selective Block Looping Makes Parameter-Efficient DiTs"
+date: "2026-12-07"
+venue: arXiv
+authors: [Bochong Zhang, Peng-Tao Jiang, Chengcheng Liu, Bo Li, Bin Li, Xuhui Fan, Chi-Man Pun, Xiaodong Cun]
+links:
+  paper: https://arxiv.org/abs/2612.10823
+  code: https://github.com/GVCLab/TinyLoop
+  project: https://tiny-loop.github.io/
+category: applications
+focus: related
+facets:
+  placement: partial
+  depth_train: fixed
+  kv: n/a
+tldr:
+  en: "TinyLoop combines structured depth pruning of Diffusion Transformers with compute-aware selective weight-shared reuse of retained blocks to recover computational depth, followed by intermediate feature distillation from the pretrained teacher. Evaluated on DiT and JiT for class-conditional image generation and on Qwen-Image for text-to-image generation, TinyLoop reduces DiT-XL/2's parameter count by 49.6% while FID-50K on ImageNet 256x256 changes from 2.27 to 2.76."
+  zh: "TinyLoop 将 Diffusion Transformer 的结构化深度剪枝与保留块的算力感知选择性权重共享复用结合以恢复计算深度，并辅以预训练教师的中间特征蒸馏。在类条件图像生成（DiT、JiT）与文生图（Qwen-Image）评测中，TinyLoop 将 DiT-XL/2 参数量减少 49.6%，ImageNet 256x256 上的 FID-50K 从 2.27 变为 2.76。"
+added: "2026-12-09"

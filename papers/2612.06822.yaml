@@ -1,0 +1,21 @@
+id: "2612.06822"
+tier: radar
+title: "LoopMOF: Looped Diffusion for All-Atom Generation of Metal-Organic Frameworks"
+date: "2026-12-04"
+venue: arXiv
+authors: [Fengxu Yang, Jack D. Evans]
+links:
+  paper: https://arxiv.org/abs/2612.06822
+  code: https://github.com/fengxuyy/LoopMOF
+  weights:
+    - https://huggingface.co/fengxuyy/LoopMOF
+category: applications
+focus: related
+facets:
+  placement: whole-stack
+  depth_train: fixed
+  kv: n/a
+tldr:
+  en: "LoopMOF pairs a small causal transformer for composition and unit cell generation with a looped all-atom diffusion model whose weight-tied network loops four times per sampling step over atoms and an explicit bond graph to revise proposed bonds before committing. Across 300,000 unconditionally generated MOF structures, 73.4% pass 15 MOFChecker validity checks after relaxation, 50.3% retain their bond graph (47.4% for cells >150 atoms), 37.0% are chemically plausible, and three held-out experimental QMOF structures are rediscovered."
+  zh: "LoopMOF 结合小型因果 Transformer（生成组分与晶胞）与循环全原子扩散模型：每个采样步内权重共享网络在原子与显式键图上循环 4 遍，提交前迭代修正成键。在无条件生成的 300,000 个 MOF 结构中，弛豫后 73.4% 通过 15 项 MOFChecker 有效性检查，50.3% 保持键图（超 150 原子晶胞仍达 47.4%），37.0% 化学合理，并重新发现了 3 个留出的实验 QMOF 结构。"
+added: "2026-12-08"

@@ -1,0 +1,18 @@
+id: "2612.10918"
+tier: radar
+title: "Looped Conditioning for Generative Image Restoration"
+date: "2026-12-07"
+venue: arXiv
+authors: [Tongtong Cheng, Xiaoxu Chen, Kai Li, Chunwei Tian]
+links:
+  paper: https://arxiv.org/abs/2612.10918
+category: applications
+focus: related
+facets:
+  placement: partial
+  depth_train: fixed
+  kv: n/a
+tldr:
+  en: "Looped Conditioning learns an 11.60M-parameter task interface for a frozen multimodal diffusion generator by repeatedly updating compact slots over frozen vision-language observations through a shared block (K=2 with dual-exit anchored flow supervision) and writing residual features into native text-conditioning positions, decoupling conditioning depth from the generator's eight-step sampling schedule. Evaluated on 3,000 image pairs across FoundIR, GGT-100K, and CDD-11, it reaches 24.07 PSNR, 0.1756 LPIPS, and 0.0803 DISTS overall across 20 degradation categories on FoundIR (1,500 pairs)."
+  zh: "Looped Conditioning 为冻结的多模态扩散生成器学习一个 11.60M 参数的条件接口：通过共享块在冻结视觉语言表征上反复更新紧凑槽位（默认 K=2 并采用双出口锚定流监督），再将精炼状态以残差写入原生文本条件位置，从而将条件计算深度与生成器的 8 步采样调度解耦。在 FoundIR、GGT-100K 与 CDD-11 共 3,000 对图像上的评测中，其在 FoundIR（1,500 对、20 类退化）上整体达到 24.07 PSNR、0.1756 LPIPS 与 0.0803 DISTS。"
+added: "2026-12-09"

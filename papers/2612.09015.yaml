@@ -1,0 +1,20 @@
+id: "2612.09015"
+tier: radar
+title: "JELLO: Learning to Loop Diffusion Transformers for Reward Alignment"
+date: "2026-12-05"
+venue: arXiv
+authors: [Leo Zhu, Abhinav Shrivastava, Anirud Aggarwal]
+links:
+  paper: https://arxiv.org/abs/2612.09015
+  code: https://github.com/leo-lj-zhu/jello-code
+  project: https://jello-diffusion.github.io/
+category: applications
+focus: related
+facets:
+  placement: partial
+  depth_train: adaptive
+  kv: n/a
+tldr:
+  en: "JELLO (Jointly Evolving Loops via Lamarckian Optimization) learns which pretrained DiT blocks to repeat, when, and how often across denoising steps by coupling evolutionary loop-schedule search with lightweight adapter training whose offspring inherit parent adapter weights. Across five latent- and pixel-space backbones, it aligns pretrained DiTs with human preference proxies—outscoring Loop Guidance on DPG-Bench for Scale-RAE DiT-9.8B (83.85 vs. 82.55) with 75% less inference compute, beating every test-time scaling sampler on DPG-Bench with up to 5x less compute on four of five backbones, and transferring zero-shot to video generation on PixelUMM."
+  zh: "JELLO（基于拉马克优化的联合进化循环）将进化搜索循环调度与轻量适配器训练耦合，子代继承父代适配器权重，从而为预训练 DiT 自动学习在哪些去噪步、重复哪些块以及重复多少遍。在五款潜空间与像素空间底座上，它有效对齐人类偏好代理：在 Scale-RAE DiT-9.8B 的 DPG-Bench 上以少 75% 推理算力超过 Loop Guidance（83.85 对 82.55），在五个底座中的四个上以最高少 5 倍算力胜过全部测试时扩展采样器，并零样本迁移至 PixelUMM 视频生成。"
+added: "2026-12-09"

@@ -1,0 +1,14 @@
+id: "2612.08874"
+tier: radar
+title: "LoopTransX: Lossless Acceleration of Looped Transformer Decoding on Mobile NPUs"
+date: "2026-12-05"
+venue: arXiv
+authors: [Taehwan Park, Joonha Park, Jaeyun Shim, Seonjin Na, Taesik Gong]
+links:
+  paper: https://arxiv.org/abs/2612.08874
+category: systems
+focus: core
+tldr:
+  en: "LoopTransX losslessly accelerates looped Transformer decoding on mobile NPUs by retrieving previously generated tokens and intermediate-loop predictions to draft multiple tokens without sequential model steps, and adaptively deferring confident tokens' remaining loops so they execute later at the same loop depth. Evaluated with three models across four benchmarks on two commodity smartphones, it achieves 3.30–5.72x speedups over vanilla autoregressive decoding and 2.22–3.88x over the strongest self-speculative baselines with identical outputs."
+  zh: "LoopTransX 面向移动 NPU 无损加速循环 Transformer 解码：通过检索已生成 token 与中间循环预测并行起草多 token 以打破串行依赖，并自适应延后高置信度 token 的剩余循环以便在同一循环深度批量执行。在两款商用手机、三个模型和四个基准上，它相对标准自回归解码提速 3.30–5.72 倍，相对最强自投机基线提速 2.22–3.88 倍，且输出序列逐位一致。"
+added: "2026-12-08"

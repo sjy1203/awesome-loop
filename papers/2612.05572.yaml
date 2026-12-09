@@ -1,0 +1,14 @@
+id: "2612.05572"
+tier: radar
+title: "LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs"
+date: "2026-12-03"
+venue: arXiv
+authors: [Zhe Dong, Guanyu Cai, Jiliang Wang]
+links:
+  paper: https://arxiv.org/abs/2612.05572
+category: systems
+focus: core
+tldr:
+  en: "LOON is a training-free mobile NPU inference system for self-speculative decoding of looped language models, combining StepPack (step-batched projections pipelined with weight preparation), RoundKV (round-grouped queries with native attention-kernel KV layout), and TileCheck (reusing spare output-head rows for early draft checking). Across 27 combinations of three commercial phones, three looped models, and three benchmarks, LOON achieves 1.31–3.94x decode throughput over the fastest baseline with no statistically significant accuracy loss."
+  zh: "LOON 是面向移动 NPU 上循环语言模型自投机解码的免训练推理系统，通过 StepPack（按步批处理投影并与权重准备流水化）、RoundKV（按遍分组查询并按原生注意力核布局写入 KV）和 TileCheck（利用输出投影空闲行提前校验草稿）提升并行效率。在三款商用手机、三个循环模型与三个基准的 27 组配置上，LOON 实现比最快基线高 1.31–3.94 倍的解码吞吐，且无统计显著精度损失。"
+added: "2026-12-08"

@@ -1,0 +1,14 @@
+id: "2612.10513"
+tier: radar
+title: "LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models"
+date: "2026-12-07"
+venue: arXiv
+authors: [Muhan Xiao, Shijian Li]
+links:
+  paper: https://arxiv.org/abs/2612.10513
+category: systems
+focus: core
+tldr:
+  en: "LoopSeer is a lossless, training-free speculative decoding framework for Looped MoE language models that aligns drafter feature extraction layers to prelude, core, and coda stages across loop counts, locks a hardware-matched verification token budget (W=8) with global survival-score forest allocation across requests, and verifies passes synchronously using path-only causal ShortConv windows. Across Inkling 2 Mini and TML-varloop on 4 reasoning and coding benchmarks, it delivers up to 2.37x single-request speedup with an external drafter (DFlash-2), 1.78x-2.11x native speedup with zero external weights (built-in MTP), and 1.47x-2.22x batched speedup up to 1,837 tok/s."
+  zh: "LoopSeer 是面向循环 MoE 语言模型的无损免训练投机解码框架：跨循环遍数将草稿特征提取层对齐至 prelude、core 与 coda 阶段，在硬件匹配的验证 token 预算（W=8）下按存活分数跨请求全局分配草稿森林槽位，并用仅沿根到节点路径的因果 ShortConv 窗口同步校验各遍。在 Inkling 2 Mini 与 TML-varloop 两个检查点及 4 项推理与代码基准上，它配合外部草稿模型（DFlash-2）单请求提速最高 2.37 倍，零外部权重原生加速（内置 MTP）达 1.78-2.11 倍，批处理提速 1.47-2.22 倍、最高吞吐 1,837 tok/s。"
+added: "2026-12-09"

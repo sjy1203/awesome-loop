@@ -1,0 +1,18 @@
+id: "2612.09421"
+tier: radar
+title: "Beyond Encoder Tokens: Learning Query Prefixes for Autoregressive Editing"
+date: "2026-12-06"
+venue: arXiv
+authors: [Shawn Chen, Dongyang Jin, Yancheng Bai, Rui Lan, Qingfeng Shi, Mingzhe Zheng, Lei Sun, Xiangxiang Chu, Ryan Xu, Chuanfu Shen]
+links:
+  paper: https://arxiv.org/abs/2612.09421
+category: applications
+focus: related
+facets:
+  placement: partial
+  depth_train: adaptive
+  kv: n/a
+tldr:
+  en: "LePA learns causally ordered semantic query prefixes for autoregressive image editing and refines them via Loop Prefix Refinement—repeatedly passing the query prefix through shared Transformer blocks and aggregating intermediate query states with adaptive exit weights—without modifying the downstream next-token or next-set AR backbone. On ImageNet-256 controllable generation with LlamaGen-L, it improves all five condition-consistency metrics over SCAR (e.g., Canny F1 from 31.82 to 33.58, Depth RMSE from 32.82 to 31.83, and Normal RMSE from 26.05 to 24.85) and consistently improves conditional consistency across controllable generation and instruction editing benchmarks."
+  zh: "LePA 为自回归图像编辑构建按因果顺序排列的可学习查询前缀，并通过 Loop Prefix Refinement 将查询前缀反复送入共享 Transformer 块迭代精炼、再以自适应退出权重聚合各遍中间状态，无需改动下游 next-token 或 next-set 自回归底座。在基于 LlamaGen-L 的 ImageNet-256 可控生成上，它在全部五项条件一致性指标上超过 SCAR（如 Canny F1 由 31.82 升至 33.58，Depth RMSE 由 32.82 降至 31.83，Normal RMSE 由 26.05 降至 24.85），并在可控生成与指令编辑基准上持续提升条件一致性。"
+added: "2026-12-09"

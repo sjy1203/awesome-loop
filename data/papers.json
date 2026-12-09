@@ -18741,7 +18741,7 @@
     "Hanlin Xu",
     "Weizhe Lin",
     "Yonghan Dong",
-    "Yihang Luo",
+    "Yihang Lou",
     "Xianjie Wu",
     "Yaoyuan Wang",
     "Jie Hu",
@@ -18907,6 +18907,792 @@
     "zh": "Recurloop 通过门控 RMS 重缩放反馈、非对称双流复用和周期性多遍调度，将纵向深度循环与横向跨 token 状态反馈结合。在 113M-1.3B 规模下，它在等 token 与等 FLOPs 条件下超越标准和循环基线，最高实现 2.39 倍 FLOP 效率（无数据重复时为 2.0 倍）及 1.64-1.85 倍 H100 墙钟训练加速；1.3B 模型在十项任务均分及全部四项数学与代码基准上超过 Qwen3.5-2B-Base，全前缀 Parallel KV 解码带来 +7.6 分增益并保持单遍解码速度的 87%-93%。"
    },
    "added": "2026-12-04"
+  },
+  {
+   "id": "2612.04683",
+   "tier": "radar",
+   "title": "Loop Deeper or Branch Wider? Final-Loop Mixtures for Looped Language Models",
+   "date": "2026-12-02",
+   "venue": "arXiv",
+   "authors": [
+    "Jonathan Williams",
+    "Wenhao Chai",
+    "Esin Türeci",
+    "Karthik R. Narasimhan"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.04683"
+   },
+   "category": "architecture/placement",
+   "focus": "core",
+   "facets": {
+    "placement": "whole-stack",
+    "depth_train": "fixed",
+    "kv": "per-pass"
+   },
+   "tldr": {
+    "en": "Final-loop mixtures run the last loop twice in parallel—from the usual hidden state and from a learned offset—and mix the two next-token predictions with a learned gate, matching an (L+1)-loop model's training compute and KV cache. Across 150M–500M whole-stack looped models trained on 10B FineWeb-Edu tokens (where going from two to three loops lowers perplexity by 4.9% at 150M vs. 1.1% at 500M), the mixture beats plain (L+1)-loop models in 5 of 6 in-distribution and all 6 out-of-distribution settings while cutting batch-size-one decode time by 14–29%.",
+    "zh": "Final-loop mixture 在最后一遍并行运行两条分支——分别从常规隐状态与学习到的偏移出发——并用门控融合两路下一 token 预测，训练算力与 KV cache 与 (L+1) 遍普通循环模型持平。在 10B FineWeb-Edu token 训练的 150M–500M 整栈循环模型上（两遍增至三遍在 150M 降 4.9% 困惑度、在 500M 仅降 1.1%），该方案在 6 项分布内设置中 5 项、全部 6 项分布外设置中胜出，且 batch size 为 1 时解码耗时减少 14–29%。"
+   },
+   "added": "2026-12-08"
+  },
+  {
+   "id": "2612.04990",
+   "tier": "radar",
+   "title": "EvoReasoner: Geometry Guided Expert Specialization for Recursive Reasoning",
+   "date": "2026-12-03",
+   "venue": "arXiv",
+   "authors": [
+    "Haowen Chen",
+    "Han Li",
+    "Junyu Zhong",
+    "Guozhang Chen"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.04990"
+   },
+   "category": "applications",
+   "focus": "related",
+   "facets": {
+    "placement": "hierarchical",
+    "depth_train": "adaptive",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "EvoReasoner builds a geometry-guided cascade of Tiny Recursive Model (TRM) experts by partitioning intermediate CLS states with PCA and binary K-means into success- and failure-enriched regions; each successor inherits its parent's weights, doubles the recurrent step budget, and fine-tunes on failure-enriched instances with one-sided alignment. Across Sudoku Extreme, N-Queens, Nonogram, Maze Hard, and Graph Coloring, a three-expert cascade reaches 95.78% exact match on Sudoku Extreme at 28.76 mean steps, beating standalone TRM-64 by 9.45 percentage points with 55.06% fewer steps.",
+    "zh": "EvoReasoner 通过 PCA 与二元 K-means 将中间循环检查点的 CLS 状态划分为成功与失败富集区域，构建几何引导的 TRM 专家级联；后续专家继承父专家权重、翻倍最大循环步数，并在失败富集样本上配合单侧对齐目标微调。在 Sudoku Extreme、N-Queens、Nonogram、Maze Hard 与 Graph Coloring 上均超过独立 TRM 基线，其中在 Sudoku Extreme 上三专家级联以 28.76 平均步数达到 95.78% 精确匹配，比 TRM-64 高 9.45 个百分点且步数减少 55.06%。"
+   },
+   "added": "2026-12-08"
+  },
+  {
+   "id": "2612.05572",
+   "tier": "radar",
+   "title": "LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs",
+   "date": "2026-12-03",
+   "venue": "arXiv",
+   "authors": [
+    "Zhe Dong",
+    "Guanyu Cai",
+    "Jiliang Wang"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.05572"
+   },
+   "category": "systems",
+   "focus": "core",
+   "tldr": {
+    "en": "LOON is a training-free mobile NPU inference system for self-speculative decoding of looped language models, combining StepPack (step-batched projections pipelined with weight preparation), RoundKV (round-grouped queries with native attention-kernel KV layout), and TileCheck (reusing spare output-head rows for early draft checking). Across 27 combinations of three commercial phones, three looped models, and three benchmarks, LOON achieves 1.31–3.94x decode throughput over the fastest baseline with no statistically significant accuracy loss.",
+    "zh": "LOON 是面向移动 NPU 上循环语言模型自投机解码的免训练推理系统，通过 StepPack（按步批处理投影并与权重准备流水化）、RoundKV（按遍分组查询并按原生注意力核布局写入 KV）和 TileCheck（利用输出投影空闲行提前校验草稿）提升并行效率。在三款商用手机、三个循环模型与三个基准的 27 组配置上，LOON 实现比最快基线高 1.31–3.94 倍的解码吞吐，且无统计显著精度损失。"
+   },
+   "added": "2026-12-08"
+  },
+  {
+   "id": "2612.06316",
+   "tier": "radar",
+   "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
+   "date": "2026-12-03",
+   "venue": "arXiv",
+   "authors": [
+    "Haodi Weng",
+    "Bohan Li",
+    "Tong Zhao",
+    "Dongcheng Luo",
+    "Zhenxin Diao",
+    "Xiwu Chen",
+    "Feiyang Tan",
+    "Hangning Zhou",
+    "Hao Zhao"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.06316",
+    "code": "https://github.com/AFARI-Research/LoopDrive",
+    "project": "https://victorvv-1024.github.io/LoopDrive/"
+   },
+   "category": "applications",
+   "focus": "related",
+   "facets": {
+    "placement": "partial",
+    "depth_train": "sampled",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "LoopDrive selectively loops the perception encoder (distilling DINOv2 ViT-S into five blocks run for 10 total loops by default, then adapting with LoRA) and trajectory decoder (8 loops) of an end-to-end autonomous driving architecture while keeping the trajectory scorer untied. Across NAVSIM-v1, NAVSIM-v2, and HUGSIM, it stays competitive with or outperforms DrivoR with 48% fewer parameters (21M vs. 41M) and 16.5% fewer GFLOPs (292 vs. 350).",
+    "zh": "LoopDrive 对端到端自动驾驶架构选择性引入循环：先将 DINOv2 ViT-S 蒸馏进 5 个感知编码器块（默认共执行 10 次块应用）再以 LoRA 适配驾驶任务，并对轨迹解码器循环 8 遍，而保持轨迹评分器非共享。在 NAVSIM-v1、NAVSIM-v2 与 HUGSIM 上，它在比 DrivoR 减少 48% 参数（21M 对 41M）和 16.5% GFLOPs（292 对 350）的情况下保持持平或更优的驾驶得分。"
+   },
+   "added": "2026-12-08"
+  },
+  {
+   "id": "2612.06822",
+   "tier": "radar",
+   "title": "LoopMOF: Looped Diffusion for All-Atom Generation of Metal-Organic Frameworks",
+   "date": "2026-12-04",
+   "venue": "arXiv",
+   "authors": [
+    "Fengxu Yang",
+    "Jack D. Evans"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.06822",
+    "code": "https://github.com/fengxuyy/LoopMOF",
+    "weights": [
+     "https://huggingface.co/fengxuyy/LoopMOF"
+    ]
+   },
+   "category": "applications",
+   "focus": "related",
+   "facets": {
+    "placement": "whole-stack",
+    "depth_train": "fixed",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "LoopMOF pairs a small causal transformer for composition and unit cell generation with a looped all-atom diffusion model whose weight-tied network loops four times per sampling step over atoms and an explicit bond graph to revise proposed bonds before committing. Across 300,000 unconditionally generated MOF structures, 73.4% pass 15 MOFChecker validity checks after relaxation, 50.3% retain their bond graph (47.4% for cells >150 atoms), 37.0% are chemically plausible, and three held-out experimental QMOF structures are rediscovered.",
+    "zh": "LoopMOF 结合小型因果 Transformer（生成组分与晶胞）与循环全原子扩散模型：每个采样步内权重共享网络在原子与显式键图上循环 4 遍，提交前迭代修正成键。在无条件生成的 300,000 个 MOF 结构中，弛豫后 73.4% 通过 15 项 MOFChecker 有效性检查，50.3% 保持键图（超 150 原子晶胞仍达 47.4%），37.0% 化学合理，并重新发现了 3 个留出的实验 QMOF 结构。"
+   },
+   "added": "2026-12-08"
+  },
+  {
+   "id": "2612.06928",
+   "tier": "radar",
+   "title": "Fast and Slow Thinking in AI",
+   "date": "2026-12-04",
+   "venue": "arXiv",
+   "authors": [
+    "GuangYang Wu"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.06928",
+    "code": "https://github.com/JoeyMonki/Fast-and-Slow-Thinking-in-AI"
+   },
+   "category": "depth",
+   "focus": "core",
+   "facets": {
+    "placement": "whole-stack",
+    "depth_train": "adaptive",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "A parameter-matched study of 19 adaptive-compute MoE architectures across 50 runs (4.07B bilingual tokens; 12 models × 3 seeds at 12.97 PF) finds early-exit advantages reverse by 20M–30M tokens and whole-block early exit trails uniform Block-Loop MoE by 0.044 nats despite correlating compute with difficulty (Spearman ρ 0.17–0.29). Combining whole-block looping with zero-compute skip routing, Fast-Slow Loop-MoE converts ~18% per-token FFN savings into 22.4% more training tokens at fixed compute, beating all 11 rivals in validation loss (2.9916 ± 0.0010), multi-step reasoning (79.6 ± 3.0%), and peak VRAM (6,401 MB).",
+    "zh": "本文在等参数设定下跨 50 次训练（4.07B 双语 token；12.97 PF 下 12 个模型 × 3 种子）评测 19 种自适应算力 MoE 架构，发现动态重分配在 20M–30M token 后优势反转，整块早退虽与 token 难度正相关（Spearman ρ 0.17–0.29）但 NLL 仍劣于均匀 Block-Loop MoE 0.044 nats。作者提出的 Fast-Slow Loop-MoE 将整块循环与零算力跳过路由结合，把约 18% 的逐 token FFN 节省转化为等算力下多 22.4% 的训练 token 与更新步，在验证损失（2.9916 ± 0.0010）、多步推理（79.6 ± 3.0%）与峰值显存（6,401 MB）上均胜过其余 11 个对照。"
+   },
+   "added": "2026-12-08"
+  },
+  {
+   "id": "2612.07005",
+   "tier": "radar",
+   "title": "CED-Loop: Depth Looping for Memory-Bound Decoder Inference",
+   "date": "2026-12-04",
+   "venue": "arXiv",
+   "authors": [
+    "Xinyu Nan",
+    "Zinan Wang",
+    "He Huang",
+    "Zhiyuan Lin",
+    "Zhenzhe Sun",
+    "Peng Geng"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.07005"
+   },
+   "category": "architecture/placement",
+   "focus": "core",
+   "facets": {
+    "placement": "decoder",
+    "depth_train": "fixed",
+    "kv": "single-global"
+   },
+   "tldr": {
+    "en": "CED-Loop combines a Causal Encoder-Decoder (CED) with decoder depth looping, consolidating independent decoder layers into fewer physical blocks executed r times in place with per-step normalizations, residual scalers, and a shared loop embedding. By reusing a single global KV projection from the encoder-decoder boundary across all blocks and iterations (plus bounded local windows), it cuts distinct decoder parameters by roughly r-fold and keeps KV memory invariant to r while maintaining on-par training and evaluation quality.",
+    "zh": "CED-Loop 将因果编码器-解码器（CED）与解码器深度循环结合，把独立解码层合并为更少物理块并在原地迭代执行 r 遍，同时为每遍配备独立归一化、残差缩放与共享循环嵌入。通过跨所有块与遍数复用编码器-解码器边界处的单一全局 KV 投影（配合有界局部窗口），它将解码器独立参数减少约 r 倍并使 KV 显存不随 r 增长，同时保持与非循环及稠密基线持平的训练与评测质量。"
+   },
+   "added": "2026-12-08"
+  },
+  {
+   "id": "2612.07682",
+   "tier": "radar",
+   "title": "Loop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers",
+   "date": "2026-12-04",
+   "venue": "arXiv",
+   "authors": [
+    "Jakob Sturm",
+    "Altin Azizi",
+    "Andre Luckow",
+    "Georg Groh"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.07682"
+   },
+   "category": "applications",
+   "focus": "related",
+   "facets": {
+    "placement": "n/a",
+    "depth_train": "fixed",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "Loop2Vec converts depth-recurrent LLMs into reasoning retrievers via contrastive training and trace distillation into loop passes. Across four looped LLMs, the loop survives conversion on the three models pretrained to recur and drives a large share of retrieval quality; on BRIGHT, Loop2Vec-converted Ouro-1.4B performs on par with 4B and 8B LaSER baselines using 3.70–5.34x less GPU memory (at 8–33% lower throughput).",
+    "zh": "Loop2Vec 通过对比训练及向循环遍次蒸馏推理轨迹，将深度循环 LLM 转换为推理检索器。在四个循环 LLM 上，三个预训练循环模型的循环机制在转换后均得以保留并贡献主要得分；在 BRIGHT 基准上，经 Loop2Vec 转换的 Ouro-1.4B 与 4B 和 8B LaSER 基线持平，GPU 显存减少 3.70–5.34 倍（吞吐低 8–33%）。"
+   },
+   "added": "2026-12-08"
+  },
+  {
+   "id": "2612.08401",
+   "tier": "radar",
+   "title": "Unleashing the Intuition Potential of Looped Reasoning Models with Memory-Based Steering",
+   "date": "2026-12-04",
+   "venue": "arXiv",
+   "authors": [
+    "Yourong Zang",
+    "Jean-Luc Thiffeault"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.08401"
+   },
+   "category": "applications",
+   "focus": "related",
+   "facets": {
+    "placement": "whole-stack",
+    "depth_train": "fixed",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "Guided by open dynamical systems escape theory, this paper introduces the push, a training-free, label-free memory-based steering method that moves each failed looped reasoning attempt away from its recent answers, exploiting the larger logit margin on correct tokens (intuition potential) to flip wrong tokens first. Across 45 checkpoints of three looped architectures (EqR, EBR, FPRM) on Sudoku-Extreme and Maze-Unique, a single pushed attempt beats a random push on 42 checkpoints and RoFB on 33 of 36 applicable checkpoints (gaining up to 41 points early in training), and also improves vanilla looped transformers on English logic-grid puzzles.",
+    "zh": "受开放动力系统逃逸理论启发，本文提出免训练、无标签的记忆引导方法 push，将失败的循环推理尝试推离其近期答案，利用模型在正确 token 上更大的 logit 裕度（直觉势能）优先翻转错误 token。在 Sudoku-Extreme 与 Maze-Unique 上覆盖三种循环架构（EqR、EBR、FPRM）的 45 个检查点中，单次 push 在 42 个检查点上胜过随机推离、在 36 个适用检查点中的 33 个胜过 RoFB（训练早期最高提升 41 分），同时也能提升普通循环 Transformer 在英文逻辑网格谜题上的表现。"
+   },
+   "added": "2026-12-08"
+  },
+  {
+   "id": "2612.08874",
+   "tier": "radar",
+   "title": "LoopTransX: Lossless Acceleration of Looped Transformer Decoding on Mobile NPUs",
+   "date": "2026-12-05",
+   "venue": "arXiv",
+   "authors": [
+    "Taehwan Park",
+    "Joonha Park",
+    "Jaeyun Shim",
+    "Seonjin Na",
+    "Taesik Gong"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.08874"
+   },
+   "category": "systems",
+   "focus": "core",
+   "tldr": {
+    "en": "LoopTransX losslessly accelerates looped Transformer decoding on mobile NPUs by retrieving previously generated tokens and intermediate-loop predictions to draft multiple tokens without sequential model steps, and adaptively deferring confident tokens' remaining loops so they execute later at the same loop depth. Evaluated with three models across four benchmarks on two commodity smartphones, it achieves 3.30–5.72x speedups over vanilla autoregressive decoding and 2.22–3.88x over the strongest self-speculative baselines with identical outputs.",
+    "zh": "LoopTransX 面向移动 NPU 无损加速循环 Transformer 解码：通过检索已生成 token 与中间循环预测并行起草多 token 以打破串行依赖，并自适应延后高置信度 token 的剩余循环以便在同一循环深度批量执行。在两款商用手机、三个模型和四个基准上，它相对标准自回归解码提速 3.30–5.72 倍，相对最强自投机基线提速 2.22–3.88 倍，且输出序列逐位一致。"
+   },
+   "added": "2026-12-08"
+  },
+  {
+   "id": "2612.09015",
+   "tier": "radar",
+   "title": "JELLO: Learning to Loop Diffusion Transformers for Reward Alignment",
+   "date": "2026-12-05",
+   "venue": "arXiv",
+   "authors": [
+    "Leo Zhu",
+    "Abhinav Shrivastava",
+    "Anirud Aggarwal"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.09015",
+    "code": "https://github.com/leo-lj-zhu/jello-code",
+    "project": "https://jello-diffusion.github.io/"
+   },
+   "category": "applications",
+   "focus": "related",
+   "facets": {
+    "placement": "partial",
+    "depth_train": "adaptive",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "JELLO (Jointly Evolving Loops via Lamarckian Optimization) learns which pretrained DiT blocks to repeat, when, and how often across denoising steps by coupling evolutionary loop-schedule search with lightweight adapter training whose offspring inherit parent adapter weights. Across five latent- and pixel-space backbones, it aligns pretrained DiTs with human preference proxies—outscoring Loop Guidance on DPG-Bench for Scale-RAE DiT-9.8B (83.85 vs. 82.55) with 75% less inference compute, beating every test-time scaling sampler on DPG-Bench with up to 5x less compute on four of five backbones, and transferring zero-shot to video generation on PixelUMM.",
+    "zh": "JELLO（基于拉马克优化的联合进化循环）将进化搜索循环调度与轻量适配器训练耦合，子代继承父代适配器权重，从而为预训练 DiT 自动学习在哪些去噪步、重复哪些块以及重复多少遍。在五款潜空间与像素空间底座上，它有效对齐人类偏好代理：在 Scale-RAE DiT-9.8B 的 DPG-Bench 上以少 75% 推理算力超过 Loop Guidance（83.85 对 82.55），在五个底座中的四个上以最高少 5 倍算力胜过全部测试时扩展采样器，并零样本迁移至 PixelUMM 视频生成。"
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "id": "2612.09152",
+   "tier": "radar",
+   "title": "LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation",
+   "date": "2026-12-05",
+   "venue": "arXiv",
+   "authors": [
+    "Chao Liu",
+    "Yinhan Zhang",
+    "Yi He",
+    "Yue Ma",
+    "Anyi Rao",
+    "Yeying Jin"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.09152"
+   },
+   "category": "applications",
+   "focus": "related",
+   "facets": {
+    "placement": "n/a",
+    "depth_train": "adaptive",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "LoopHR is a training-free high-resolution sampler for a frozen Looped-DiT that keeps every call at native resolution, pairing a time-aligned reference trajectory and decaying low-pass guidance for global layout consistency with detail-aware loop allocation that gives full loop depth only to unconverged high-detail windows. On Aesthetic-4K, it reaches lower 4K Patch-FID than training-free methods built on FLUX and SDXL backbones over 10x larger, with faster runtime and lower memory.",
+    "zh": "LoopHR 是面向冻结 Looped-DiT 的免训练高分辨率采样器，所有网络调用均保持原生分辨率：通过时间对齐参考轨迹与衰减低通引导保证全局构图一致，并按细节感知分配循环深度，仅对尚未收敛的高细节窗口跑满深度。在 Aesthetic-4K 上，其 4K Patch-FID 低于基于体积大十倍以上 FLUX 和 SDXL 底座的免训练方法，且速度更快、显存更低。"
+   },
+   "added": "2026-12-08"
+  },
+  {
+   "id": "2612.09421",
+   "tier": "radar",
+   "title": "Beyond Encoder Tokens: Learning Query Prefixes for Autoregressive Editing",
+   "date": "2026-12-06",
+   "venue": "arXiv",
+   "authors": [
+    "Shawn Chen",
+    "Dongyang Jin",
+    "Yancheng Bai",
+    "Rui Lan",
+    "Qingfeng Shi",
+    "Mingzhe Zheng",
+    "Lei Sun",
+    "Xiangxiang Chu",
+    "Ryan Xu",
+    "Chuanfu Shen"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.09421"
+   },
+   "category": "applications",
+   "focus": "related",
+   "facets": {
+    "placement": "partial",
+    "depth_train": "adaptive",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "LePA learns causally ordered semantic query prefixes for autoregressive image editing and refines them via Loop Prefix Refinement—repeatedly passing the query prefix through shared Transformer blocks and aggregating intermediate query states with adaptive exit weights—without modifying the downstream next-token or next-set AR backbone. On ImageNet-256 controllable generation with LlamaGen-L, it improves all five condition-consistency metrics over SCAR (e.g., Canny F1 from 31.82 to 33.58, Depth RMSE from 32.82 to 31.83, and Normal RMSE from 26.05 to 24.85) and consistently improves conditional consistency across controllable generation and instruction editing benchmarks.",
+    "zh": "LePA 为自回归图像编辑构建按因果顺序排列的可学习查询前缀，并通过 Loop Prefix Refinement 将查询前缀反复送入共享 Transformer 块迭代精炼、再以自适应退出权重聚合各遍中间状态，无需改动下游 next-token 或 next-set 自回归底座。在基于 LlamaGen-L 的 ImageNet-256 可控生成上，它在全部五项条件一致性指标上超过 SCAR（如 Canny F1 由 31.82 升至 33.58，Depth RMSE 由 32.82 降至 31.83，Normal RMSE 由 26.05 降至 24.85），并在可控生成与指令编辑基准上持续提升条件一致性。"
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "id": "2612.09976",
+   "tier": "radar",
+   "title": "Depth as a Unified Knob: Hidden-State Rotation Co-Governs Reasoning and Safety in Loop LMs",
+   "date": "2026-12-06",
+   "venue": "arXiv",
+   "authors": [
+    "Rui Wang"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.09976"
+   },
+   "category": "safety",
+   "focus": "core",
+   "facets": {
+    "placement": "whole-stack",
+    "depth_train": "fixed",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "Studies why reasoning accuracy and safety refusal covary with inference readout depth in 4-loop Ouro-2.6B-Thinking (and replicates offline analyses on Ouro-1.4B-Thinking). Across 1,050 prompts, the harm direction is linearly decodable at d=1 (AUC 0.781) and invariant across all four loops (all 16 cross-depth transfer AUCs >= 0.778) while the 2048D hidden state rotates around it; diff-of-diffs shows used depth carries a +71% higher refusal gradient in refused responses, orthogonal Procrustes fake-rotation monotonically raises refusal tendency, and on MATH-500 (n=500, 2048-token cap) raising readout depth from d=1 to d=4 lifts strict accuracy from 34.4% to 64.0% while cutting truncation from 70.0% to 44.8%.",
+    "zh": "本文研究 4 遍循环模型 Ouro-2.6B-Thinking 中推理准确率与安全拒答率随推理读取深度同步变化的机理（并在 Ouro-1.4B-Thinking 上复现离线分析）。在 1,050 条提示上，有害方向在第 1 遍即可线性解码（AUC 0.781）且跨四遍保持不变（全部 16 项跨深度迁移 AUC 均 >= 0.778），而 2048 维隐状态围绕该方向持续旋转；双重差分表明在拒答样本中实际使用的读取深度具有高 71% 的拒答梯度，正交 Procrustes 人工旋转可单调提高拒答倾向；在 MATH-500（500 题，2048 token 上限）上，将读取深度从 d=1 调至 d=4 使严格准确率由 34.4% 升至 64.0%，截断率由 70.0% 降至 44.8%。"
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "id": "2612.10105",
+   "tier": "radar",
+   "title": "GALA: Global Amortized Latent Attention for KV Cache Compression",
+   "date": "2026-12-06",
+   "venue": "arXiv",
+   "authors": [
+    "Guang Yang",
+    "Fengchen Liu"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.10105"
+   },
+   "category": "systems",
+   "focus": "core",
+   "facets": {
+    "placement": "prelude-core-coda",
+    "depth_train": "fixed",
+    "kv": "compressed"
+   },
+   "tldr": {
+    "en": "GALA compresses looped-model KV caches by encoding one shared global base at the first full-attention visit together with compact FP8 quantization-conditioned stage residuals across visits. On a 26.40B looped MoE backbone (Inkling-2-Mini) with all 176 quantized expert tensors frozen, adding 0.060% bottleneck parameters (0.091% total trained) cuts full-attention FP8 KV payload 8.0x to 2.25 KiB/tok, beats a 6.0x loop-local baseline by +0.81 pp at 25% less KV, and retains 99.1% six-benchmark accuracy (-0.71 pp) after distillation and KL-anchored post-training.",
+    "zh": "GALA 在首次全注意力访问处编码共享全局基底，并跨遍配以紧凑的 FP8 量化条件阶段残差来压缩循环模型 KV cache。在冻结全部 176 个量化专家张量的 26.40B 循环 MoE 底座（Inkling-2-Mini）上，仅增加 0.060% 瓶颈参数（总训练参数 0.091%）即将全注意力 FP8 KV 载荷压缩 8.0 倍至 2.25 KiB/tok，以少 25% 的 KV 超出 6.0 倍局部循环基线 0.81 个百分点，并在蒸馏与 KL 锚定后训练后保留 99.1% 的六基准准确率（-0.71 pp）。"
+   },
+   "added": "2026-12-08"
+  },
+  {
+   "id": "2612.10513",
+   "tier": "radar",
+   "title": "LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models",
+   "date": "2026-12-07",
+   "venue": "arXiv",
+   "authors": [
+    "Muhan Xiao",
+    "Shijian Li"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.10513"
+   },
+   "category": "systems",
+   "focus": "core",
+   "tldr": {
+    "en": "LoopSeer is a lossless, training-free speculative decoding framework for Looped MoE language models that aligns drafter feature extraction layers to prelude, core, and coda stages across loop counts, locks a hardware-matched verification token budget (W=8) with global survival-score forest allocation across requests, and verifies passes synchronously using path-only causal ShortConv windows. Across Inkling 2 Mini and TML-varloop on 4 reasoning and coding benchmarks, it delivers up to 2.37x single-request speedup with an external drafter (DFlash-2), 1.78x-2.11x native speedup with zero external weights (built-in MTP), and 1.47x-2.22x batched speedup up to 1,837 tok/s.",
+    "zh": "LoopSeer 是面向循环 MoE 语言模型的无损免训练投机解码框架：跨循环遍数将草稿特征提取层对齐至 prelude、core 与 coda 阶段，在硬件匹配的验证 token 预算（W=8）下按存活分数跨请求全局分配草稿森林槽位，并用仅沿根到节点路径的因果 ShortConv 窗口同步校验各遍。在 Inkling 2 Mini 与 TML-varloop 两个检查点及 4 项推理与代码基准上，它配合外部草稿模型（DFlash-2）单请求提速最高 2.37 倍，零外部权重原生加速（内置 MTP）达 1.78-2.11 倍，批处理提速 1.47-2.22 倍、最高吞吐 1,837 tok/s。"
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "id": "2612.10823",
+   "tier": "radar",
+   "title": "TinyLoop: Selective Block Looping Makes Parameter-Efficient DiTs",
+   "date": "2026-12-07",
+   "venue": "arXiv",
+   "authors": [
+    "Bochong Zhang",
+    "Peng-Tao Jiang",
+    "Chengcheng Liu",
+    "Bo Li",
+    "Bin Li",
+    "Xuhui Fan",
+    "Chi-Man Pun",
+    "Xiaodong Cun"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.10823",
+    "code": "https://github.com/GVCLab/TinyLoop",
+    "project": "https://tiny-loop.github.io/"
+   },
+   "category": "applications",
+   "focus": "related",
+   "facets": {
+    "placement": "partial",
+    "depth_train": "fixed",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "TinyLoop combines structured depth pruning of Diffusion Transformers with compute-aware selective weight-shared reuse of retained blocks to recover computational depth, followed by intermediate feature distillation from the pretrained teacher. Evaluated on DiT and JiT for class-conditional image generation and on Qwen-Image for text-to-image generation, TinyLoop reduces DiT-XL/2's parameter count by 49.6% while FID-50K on ImageNet 256x256 changes from 2.27 to 2.76.",
+    "zh": "TinyLoop 将 Diffusion Transformer 的结构化深度剪枝与保留块的算力感知选择性权重共享复用结合以恢复计算深度，并辅以预训练教师的中间特征蒸馏。在类条件图像生成（DiT、JiT）与文生图（Qwen-Image）评测中，TinyLoop 将 DiT-XL/2 参数量减少 49.6%，ImageNet 256x256 上的 FID-50K 从 2.27 变为 2.76。"
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "id": "2612.10865",
+   "tier": "radar",
+   "title": "Structure-from-Motion by Looping a Feedforward Transformer",
+   "date": "2026-12-07",
+   "venue": "arXiv",
+   "authors": [
+    "Linfei Pan",
+    "Samuel Rota Bulò",
+    "Nikhil Keetha",
+    "Duncan Zauss",
+    "Yuchen Zhang",
+    "Manuel Lopez-Antequera",
+    "Peter Hedman",
+    "Peter Kontschieder",
+    "Johannes Schönberger"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.10865",
+    "code": "https://github.com/facebookresearch/loopmap",
+    "project": "https://facebookresearch.github.io/loopmap/",
+    "weights": [
+     "https://huggingface.co/facebook/loopmap"
+    ]
+   },
+   "category": "applications",
+   "focus": "related",
+   "facets": {
+    "placement": "whole-stack",
+    "depth_train": "sampled",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "LoopMap retrofits a pretrained feedforward 3D reconstruction backbone (VGGT-Omega) into a looped Transformer that reuses its multi-view aggregator weights while re-injecting image encodings at every iteration, trained at uniformly sampled random depths with detached gradients so training memory matches a single pass and test-time depth adapts to each input. Trained on at most 128 views, it outperforms all feedforward and optimization-based baselines in camera and geometry accuracy across 23 datasets on average, ranks in the top two on all 9 SLAM benchmarks without SLAM-specific training, and scales to scenes with thousands of frames.",
+    "zh": "LoopMap 将预训练前馈 3D 重建底座（VGGT-Omega）改造为循环 Transformer，在每遍迭代中复用多视角聚合器权重并重新注入图像编码，训练时均匀随机采样循环深度并对前序迭代截断梯度，使显存开销等同单遍并支持测试期按输入自适应迭代。尽管训练最多仅用 128 视角，它在 23 个数据集上的平均相机位姿与几何精度超过全部前馈及优化类基线，无需 SLAM 专项训练即在全部 9 个 SLAM 基准上排名前二，并可扩展至数千帧场景。"
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "id": "2612.10918",
+   "tier": "radar",
+   "title": "Looped Conditioning for Generative Image Restoration",
+   "date": "2026-12-07",
+   "venue": "arXiv",
+   "authors": [
+    "Tongtong Cheng",
+    "Xiaoxu Chen",
+    "Kai Li",
+    "Chunwei Tian"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.10918"
+   },
+   "category": "applications",
+   "focus": "related",
+   "facets": {
+    "placement": "partial",
+    "depth_train": "fixed",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "Looped Conditioning learns an 11.60M-parameter task interface for a frozen multimodal diffusion generator by repeatedly updating compact slots over frozen vision-language observations through a shared block (K=2 with dual-exit anchored flow supervision) and writing residual features into native text-conditioning positions, decoupling conditioning depth from the generator's eight-step sampling schedule. Evaluated on 3,000 image pairs across FoundIR, GGT-100K, and CDD-11, it reaches 24.07 PSNR, 0.1756 LPIPS, and 0.0803 DISTS overall across 20 degradation categories on FoundIR (1,500 pairs).",
+    "zh": "Looped Conditioning 为冻结的多模态扩散生成器学习一个 11.60M 参数的条件接口：通过共享块在冻结视觉语言表征上反复更新紧凑槽位（默认 K=2 并采用双出口锚定流监督），再将精炼状态以残差写入原生文本条件位置，从而将条件计算深度与生成器的 8 步采样调度解耦。在 FoundIR、GGT-100K 与 CDD-11 共 3,000 对图像上的评测中，其在 FoundIR（1,500 对、20 类退化）上整体达到 24.07 PSNR、0.1756 LPIPS 与 0.0803 DISTS。"
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "id": "2612.11435",
+   "tier": "radar",
+   "title": "Latent Depth Recursion Reveals Post-Training Dynamics in Multimodal LLMs",
+   "date": "2026-12-07",
+   "venue": "arXiv",
+   "authors": [
+    "Sanghwan Kim",
+    "Kristiyan Sakalyan",
+    "Leo Schwinn",
+    "Quentin Bouniot",
+    "Zeynep Akata"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.11435"
+   },
+   "category": "understanding",
+   "focus": "core",
+   "facets": {
+    "placement": "partial",
+    "depth_train": "fixed",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "Measures the recursion budget—the fraction of default-pass errors fixed by re-executing a contiguous layer block in a closed route family—across 21 LLM and MLLM checkpoints, finding +23.5 to +60.2 point instance-level oracle gains on MMStar while the budget shrinks along the Qwen3-to-InternVL3.5 post-training pipeline because post-training partly internalizes recursion into the default pass, leaving test-time routers (TFLT, Dr.LLM, POLAR) with little or no post-training gain. Proposes recursion-aware post-training (Rec. GSPO), inserting a fixed per-category recursion route during RL to outperform standard GSPO across reasoning and perception categories at matched parameters (e.g., STEM 40.89 vs. 39.01 on InternVL3.5-2B) at the cost of one model per category.",
+    "zh": "本文在 21 个 LLM 与 MLLM 检查点上穷举评测封闭路由族内重复执行连续层块所能修正的错误比例（递归预算），发现 MMStar 上样本级 oracle 增益达 +23.5 至 +60.2 分，但在 Qwen3 到 InternVL3.5 的后训练流程中该预算持续收缩，原因在于后训练已将部分递归结构内化至默认前向，从而使测试时路由方法（TFLT、Dr.LLM、POLAR）在后训练后几乎无增益。作者进一步提出递归感知后训练（Rec. GSPO），在训练前向中固定加入按类别选定的递归路由，在等参数条件下于推理与感知类别上超过标准 GSPO（如 InternVL3.5-2B 在 STEM 上 40.89 对 39.01），代价是每类需单独模型。"
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "id": "2612.11533",
+   "tier": "radar",
+   "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+   "date": "2026-12-07",
+   "venue": "arXiv",
+   "authors": [
+    "Haiquan Lu",
+    "Zigeng Chen",
+    "Xinchao Wang"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.11533",
+    "code": "https://github.com/haiquanlu/LoopMax",
+    "project": "https://haiquanlu.github.io/LoopMax/",
+    "weights": [
+     "https://huggingface.co/haiquanlu/Ouro-1.4B-LoopMax",
+     "https://huggingface.co/haiquanlu/Ouro-2.6B-LoopMax",
+     "https://huggingface.co/haiquanlu/Huginn-0125-LoopMax"
+    ]
+   },
+   "category": "systems",
+   "focus": "core",
+   "tldr": {
+    "en": "LoopMax reuses a looped Transformer's pretrained weights and final-loop prefix KV cache to draft token blocks in parallel at shallow depth, paired with speculative verification across recurrent depths so multiple blocks are verified in one full-depth pass. Across Ouro-1.4B, Ouro-2.6B, and Huginn-3.5B on seven benchmarks, it achieves 9.9x average speedup over autoregressive decoding (1.9x over DFlash and 2.8x over LoopSpec) with mean acceptance length exceeding 16 tokens.",
+    "zh": "LoopMax 复用循环 Transformer 的预训练权重与末遍前缀 KV cache 在浅层并行起草多 token 块，并结合跨循环深度的投机验证，使单次全深度前向可校验多个草稿块。在 Ouro-1.4B、Ouro-2.6B 与 Huginn-3.5B 的七项基准上，它相对标准自回归解码平均加速 9.9 倍（分别为 DFlash 的 1.9 倍、LoopSpec 的 2.8 倍），平均接受长度超过 16 个 token。"
+   },
+   "added": "2026-12-08"
+  },
+  {
+   "id": "2612.11715",
+   "tier": "radar",
+   "title": "LoopViM: Looped Visual Memory Transformer",
+   "date": "2026-12-07",
+   "venue": "arXiv",
+   "authors": [
+    "Xingyu Chen",
+    "Yue Chen",
+    "Huachen Gao",
+    "Baorui Ma",
+    "Andreas Geiger",
+    "Anpei Chen"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.11715",
+    "code": "https://github.com/Inception3D/LoopViM",
+    "project": "https://rover-xingyu.github.io/LoopViM"
+   },
+   "category": "applications",
+   "focus": "related",
+   "facets": {
+    "placement": "whole-stack",
+    "depth_train": "sampled",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "LoopViM equips looped visual Transformers with a compact persistent working memory that exchanges evidence with dense features across recurrent iterations, trained jointly across memory capacities and recurrent depths for flexible test-time compute. On multi-view 3D reconstruction, it matches the full-attention recurrent baseline (DVLT) with 4.7x less computation or achieves a 37.8% higher mean task score at comparable compute, with 3x–12x speedups at 1,000 views.",
+    "zh": "LoopViM 为循环视觉 Transformer 引入紧凑的持久工作记忆，在循环迭代中与稠密特征双向交互，并在训练时联合覆盖多种记忆容量与循环深度以支持推理期弹性算力分配。在多视角 3D 重建上，它以少 4.7 倍的计算量达到全注意力循环基线（DVLT）相近质量，或在同等算力下将平均任务分提升 37.8%，在 1,000 视角下获得 3–12 倍加速。"
+   },
+   "added": "2026-12-08"
+  },
+  {
+   "id": "2612.12107",
+   "tier": "radar",
+   "title": "RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation",
+   "date": "2026-12-07",
+   "venue": "arXiv",
+   "authors": [
+    "Yuqing Liu",
+    "Huiyuan Chen",
+    "Jingru Cheng",
+    "Geo Zhang",
+    "Philip S. Yu"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.12107",
+    "code": "https://github.com/KevinC2015/RecScale"
+   },
+   "category": "applications",
+   "focus": "related",
+   "facets": {
+    "placement": "whole-stack",
+    "depth_train": "fixed",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "RecScale decouples computational depth from unique encoder blocks in sequential recommendation by combining recursive weight sharing (model-loop and layer-loop) with depth-specific low-rank adapters, instantiated on attention-based HSTU and state-space Mamba-2 encoders. Across four Amazon datasets at effective depth 16, sharing two blocks across eight loops cuts encoder parameters by ~87.5% with 3-4% relative performance loss, while adding depth-specific specialization narrows HSTU's average NDCG@10 loss to 0.94% and yields a 1.50% gain for Mamba-2 while retaining at least 57.7% and 59.0% encoder parameter reductions, respectively.",
+    "zh": "RecScale 将递归权重共享（支持 model-loop 与 layer-loop）与深度专属低秩适配器结合，在序列推荐的 HSTU 注意力编码器与 Mamba-2 状态空间编码器上将计算深度与独立块数解耦。在四个 Amazon 数据集、有效深度 16 的设置下，将两个块循环 8 遍即可减少约 87.5% 编码器参数（相对性能损失约 3-4%）；加入深度专属低秩特化后，HSTU 的平均 NDCG@10 损失收窄至 0.94%、Mamba-2 反升 1.50%，同时仍分别保持至少 57.7% 与 59.0% 的编码器参数缩减。"
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "id": "2612.12385",
+   "tier": "radar",
+   "title": "LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models",
+   "date": "2026-12-08",
+   "venue": "arXiv",
+   "authors": [
+    "Yucheng Zhang",
+    "Yuhang Zhou",
+    "Bo Peng",
+    "Yifan Wu",
+    "Zhuokai Zhao",
+    "Serena Li",
+    "Bruno Ribeiro",
+    "Lizhu Zhang",
+    "Mingyi Wang"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.12385"
+   },
+   "category": "training",
+   "focus": "core",
+   "facets": {
+    "placement": "whole-stack",
+    "depth_train": "fixed",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "LoopDistill adapts knowledge distillation to looped language models by generating student rollouts at selected recurrent depths, rewriting them into depth-specific supervision targets matched to each loop's reasoning behavior, and using final-loop-anchored gradient alignment to prevent cross-depth interference. Distilling into Ouro-2.6B-Base across AIME24, AIME25, AIME26, OlympiadBench, and LiveCodeBench v5, it achieves the highest five-benchmark average with both Qwen3-30B-A3B and gpt-oss-20B teachers—beating the strongest baseline by 12.7 and 3.5 percentage points, respectively (whereas direct KD with gpt-oss-20B drops the student average from 42.3% to 30.6%).",
+    "zh": "LoopDistill 针对循环语言模型定制知识蒸馏：先在选定循环深度采集学生轨迹并改写为贴合各遍推理形态的深度专属监督目标，再以末遍锚定的梯度对齐缓解多遍优化冲突。以 Ouro-2.6B-Base 为学生，在 AIME24、AIME25、AIME26、OlympiadBench 与 LiveCodeBench v5 五项基准上，LoopDistill 在 Qwen3-30B-A3B 与 gpt-oss-20B 两种教师下均取得最高均分，分别领先最强基线 12.7 与 3.5 个百分点（而直接蒸馏 gpt-oss-20B 会使学生均分由 42.3% 降至 30.6%）。"
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "id": "2612.12433",
+   "tier": "radar",
+   "title": "Expressivity Gains and Frozen-KV Bottlenecks in Looped Transformers",
+   "date": "2026-12-08",
+   "venue": "arXiv",
+   "authors": [
+    "Qizhuo Xie",
+    "Fang Niu",
+    "Jiaxuan He",
+    "Hui Qiu",
+    "Qi Zheng",
+    "Xiangyu Wu",
+    "Bin Chong",
+    "Tieke He"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.12433"
+   },
+   "category": "theory",
+   "focus": "core",
+   "facets": {
+    "placement": "whole-stack",
+    "depth_train": "fixed",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "Proves expressivity separations between standard looped Transformers (LT, refreshing all context KVs each loop at O(Tn^2) attention and T-fold KV memory) and frozen-KV looped Transformers (FLT, single cache and O(n) per-loop attention). LT simulates any unshared Transformer of equal depth without extra heads, folds arbitrarily many one-layer heads into two single-head loops, and solves parity in two loops with logarithmic positional encodings; under finite-precision tiled softmax, freezing an uncontextualized KV cache reduces T-loop FLT to a T-round two-party communication protocol, requiring at least k loops on k-hop layered pointer chasing (vs. ceil(log2(k+1)) for LT) and linearly many loops on set disjointness (vs. two for LT), while initial LT loops before freezing halve remaining sequential FLT loops per initial loop.",
+    "zh": "本文从理论上刻画标准循环 Transformer（LT，每遍刷新全部上下文 KV、注意力开销 O(Tn^2) 且 KV 显存增至 T 倍）与冻结 KV 循环 Transformer（FLT，单份缓存、每遍注意力关于 n 线性）的表达力边界。LT 无需增加注意力头即可模拟等深非共享 Transformer，能把任意多个单层注意力头折叠为两遍单头循环，并在对数位置编码下两遍解 parity；而在有限精度分块 softmax 下，冻结未语境化的输入 KV 会把 T 遍 FLT 归约为 T 轮双方通信协议，在 k 跳分层指针追踪上至少需要 k 遍（LT 仅需 ceil(log2(k+1)) 遍），在集合不相交问题上需线性遍数（LT 仅需两遍）；冻结前先运行若干遍 LT 可每遍将剩余串行 FLT 遍数减半。"
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "id": "2612.12494",
+   "tier": "radar",
+   "title": "Looped Foundation Transformer for Video Geometry",
+   "date": "2026-12-08",
+   "venue": "arXiv",
+   "authors": [
+    "Zequn Chen",
+    "Zhengyu Zou",
+    "Xiangyu Sun",
+    "Liu Liu",
+    "Dingwen Zhang",
+    "Zhizhong Su"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.12494",
+    "code": "https://github.com/HorizonRobotics/LoFT",
+    "project": "https://horizonrobotics.github.io/robot_lab/loft"
+   },
+   "category": "applications",
+   "focus": "related",
+   "facets": {
+    "placement": "hierarchical",
+    "depth_train": "sampled",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "LoFT is a two-loop video geometry transformer trained on 80 public dataset sources: its first loop aggregates visual features over widening temporal windows alternating with full-clip attention, and its second loop predicts per-frame camera pose and field of view and feeds the updated camera state back into the next feature update, with each loop reusing its own weights across iterations under loop-depth sampling. Evaluated on SpatialBench, ClassicBench, and VRBench, scaling its initial local window radius with clip length at inference suppresses long-horizon trajectory drift, cutting ATE by 28.1% (0.9096 to 0.6544) on extended VRBench sequences up to 1,000 frames.",
+    "zh": "LoFT 是基于 80 个公开数据集训练的双循环视频几何 Transformer：第一重循环在逐步扩大的时间窗口上聚合视觉特征并与全片段注意力交替，第二重循环预测每帧相机位姿与视场角并将更新后的相机状态显式回注至下一轮特征更新，两重循环均跨迭代共享权重并配合循环深度采样训练。在 SpatialBench、ClassicBench 与 VRBench 上表现突出，推理时按片段长度自适应扩大初始局部窗口半径可抑制长程轨迹漂移，在最长 1,000 帧的扩展 VRBench 上将 ATE 降低 28.1%（由 0.9096 降至 0.6544）。"
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "id": "2612.12889",
+   "tier": "radar",
+   "title": "Depth Is Not Enough: Compositional Generalization in Looped Transformers",
+   "date": "2026-12-08",
+   "venue": "arXiv",
+   "authors": [
+    "Quentin Guilhot",
+    "Hugh Blayney",
+    "Xiaowen Dong"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.12889"
+   },
+   "category": "understanding",
+   "focus": "core",
+   "facets": {
+    "placement": "whole-stack",
+    "depth_train": "sampled",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "Introduces a compositional task ladder—from prefix XOR and ordered scans (with and without decoys) to serialized postfix arithmetic trees—to separate operand localization (syntax inference) from execution in looped Transformers. Looped models fit every task in-range but extrapolate only when operands lie at fixed offsets: larger models, alternative positional encodings, chain-of-thought, and LoRA-adapted Huginn-0125 (3.5B; 0.94 at depth 4, falling to 0.57 at depth 5 and 0.16 at depth 8) do not close the gap, and adding iterations plateaus or drops (from 0.55 at 16 iterations to 0.41 at 128 on decoy scans), whereas test-time attention masking to true operand positions repairs scan extrapolation and most tree extrapolation one depth beyond training.",
+    "zh": "本文构建从前缀异或、有序扫描（含与不含干扰项）到序列化后缀算术树的组合泛化阶梯任务，以分离循环 Transformer 中的操作数定位（语法推断）与计算执行。循环模型在训练范围内均可拟合，但仅当操作数位于固定偏移时才能外推：增大模型规模、更换位置编码、加入思维链以及 LoRA 适配的 Huginn-0125（3.5B，深度 4 准确率 0.94，深度 5 降至 0.57，深度 8 降至 0.16）均无法弥合差距，增加迭代步数亦会停滞甚至下降（带干扰项扫描从 16 步的 0.55 降至 128 步的 0.41）；相反，在测试时将冻结模型的注意力掩码限制到真实操作数位置，即可修复扫描任务外推并恢复超训练深度一层的多数算术树外推。"
+   },
+   "added": "2026-12-09"
   },
   {
    "id": "sensenova-loop-9b",

@@ -1,0 +1,18 @@
+id: "2612.11435"
+tier: radar
+title: "Latent Depth Recursion Reveals Post-Training Dynamics in Multimodal LLMs"
+date: "2026-12-07"
+venue: arXiv
+authors: [Sanghwan Kim, Kristiyan Sakalyan, Leo Schwinn, Quentin Bouniot, Zeynep Akata]
+links:
+  paper: https://arxiv.org/abs/2612.11435
+category: understanding
+focus: core
+facets:
+  placement: partial
+  depth_train: fixed
+  kv: n/a
+tldr:
+  en: "Measures the recursion budget—the fraction of default-pass errors fixed by re-executing a contiguous layer block in a closed route family—across 21 LLM and MLLM checkpoints, finding +23.5 to +60.2 point instance-level oracle gains on MMStar while the budget shrinks along the Qwen3-to-InternVL3.5 post-training pipeline because post-training partly internalizes recursion into the default pass, leaving test-time routers (TFLT, Dr.LLM, POLAR) with little or no post-training gain. Proposes recursion-aware post-training (Rec. GSPO), inserting a fixed per-category recursion route during RL to outperform standard GSPO across reasoning and perception categories at matched parameters (e.g., STEM 40.89 vs. 39.01 on InternVL3.5-2B) at the cost of one model per category."
+  zh: "本文在 21 个 LLM 与 MLLM 检查点上穷举评测封闭路由族内重复执行连续层块所能修正的错误比例（递归预算），发现 MMStar 上样本级 oracle 增益达 +23.5 至 +60.2 分，但在 Qwen3 到 InternVL3.5 的后训练流程中该预算持续收缩，原因在于后训练已将部分递归结构内化至默认前向，从而使测试时路由方法（TFLT、Dr.LLM、POLAR）在后训练后几乎无增益。作者进一步提出递归感知后训练（Rec. GSPO），在训练前向中固定加入按类别选定的递归路由，在等参数条件下于推理与感知类别上超过标准 GSPO（如 InternVL3.5-2B 在 STEM 上 40.89 对 39.01），代价是每类需单独模型。"
+added: "2026-12-09"

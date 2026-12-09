@@ -3,7 +3,7 @@ tier: radar
 title: "DLA: Decomposed Latent Attention for Looped Language Models"
 date: "2026-12-02"
 venue: arXiv
-authors: [Zhenhe Wu, Weihua He, Xinlai Kang, Yaping Jin, Haoyu Wang, Hanlin Xu, Weizhe Lin, Yonghan Dong, Yihang Luo, Xianjie Wu, Yaoyuan Wang, Jie Hu, Hanting Chen]
+authors: [Zhenhe Wu, Weihua He, Xinlai Kang, Yaping Jin, Haoyu Wang, Hanlin Xu, Weizhe Lin, Yonghan Dong, Yihang Lou, Xianjie Wu, Yaoyuan Wang, Jie Hu, Hanting Chen]
 links:
   paper: https://arxiv.org/abs/2612.02990
 category: systems

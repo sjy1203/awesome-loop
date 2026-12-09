@@ -1,0 +1,20 @@
+id: "2612.11715"
+tier: radar
+title: "LoopViM: Looped Visual Memory Transformer"
+date: "2026-12-07"
+venue: arXiv
+authors: [Xingyu Chen, Yue Chen, Huachen Gao, Baorui Ma, Andreas Geiger, Anpei Chen]
+links:
+  paper: https://arxiv.org/abs/2612.11715
+  code: https://github.com/Inception3D/LoopViM
+  project: https://rover-xingyu.github.io/LoopViM
+category: applications
+focus: related
+facets:
+  placement: whole-stack
+  depth_train: sampled
+  kv: n/a
+tldr:
+  en: "LoopViM equips looped visual Transformers with a compact persistent working memory that exchanges evidence with dense features across recurrent iterations, trained jointly across memory capacities and recurrent depths for flexible test-time compute. On multi-view 3D reconstruction, it matches the full-attention recurrent baseline (DVLT) with 4.7x less computation or achieves a 37.8% higher mean task score at comparable compute, with 3x–12x speedups at 1,000 views."
+  zh: "LoopViM 为循环视觉 Transformer 引入紧凑的持久工作记忆，在循环迭代中与稠密特征双向交互，并在训练时联合覆盖多种记忆容量与循环深度以支持推理期弹性算力分配。在多视角 3D 重建上，它以少 4.7 倍的计算量达到全注意力循环基线（DVLT）相近质量，或在同等算力下将平均任务分提升 37.8%，在 1,000 视角下获得 3–12 倍加速。"
+added: "2026-12-08"

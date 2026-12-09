@@ -1,0 +1,18 @@
+id: "2612.09152"
+tier: radar
+title: "LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation"
+date: "2026-12-05"
+venue: arXiv
+authors: [Chao Liu, Yinhan Zhang, Yi He, Yue Ma, Anyi Rao, Yeying Jin]
+links:
+  paper: https://arxiv.org/abs/2612.09152
+category: applications
+focus: related
+facets:
+  placement: n/a
+  depth_train: adaptive
+  kv: n/a
+tldr:
+  en: "LoopHR is a training-free high-resolution sampler for a frozen Looped-DiT that keeps every call at native resolution, pairing a time-aligned reference trajectory and decaying low-pass guidance for global layout consistency with detail-aware loop allocation that gives full loop depth only to unconverged high-detail windows. On Aesthetic-4K, it reaches lower 4K Patch-FID than training-free methods built on FLUX and SDXL backbones over 10x larger, with faster runtime and lower memory."
+  zh: "LoopHR 是面向冻结 Looped-DiT 的免训练高分辨率采样器，所有网络调用均保持原生分辨率：通过时间对齐参考轨迹与衰减低通引导保证全局构图一致，并按细节感知分配循环深度，仅对尚未收敛的高细节窗口跑满深度。在 Aesthetic-4K 上，其 4K Patch-FID 低于基于体积大十倍以上 FLUX 和 SDXL 底座的免训练方法，且速度更快、显存更低。"
+added: "2026-12-08"

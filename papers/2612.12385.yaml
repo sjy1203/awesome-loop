@@ -1,0 +1,18 @@
+id: "2612.12385"
+tier: radar
+title: "LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models"
+date: "2026-12-08"
+venue: arXiv
+authors: [Yucheng Zhang, Yuhang Zhou, Bo Peng, Yifan Wu, Zhuokai Zhao, Serena Li, Bruno Ribeiro, Lizhu Zhang, Mingyi Wang]
+links:
+  paper: https://arxiv.org/abs/2612.12385
+category: training
+focus: core
+facets:
+  placement: whole-stack
+  depth_train: fixed
+  kv: n/a
+tldr:
+  en: "LoopDistill adapts knowledge distillation to looped language models by generating student rollouts at selected recurrent depths, rewriting them into depth-specific supervision targets matched to each loop's reasoning behavior, and using final-loop-anchored gradient alignment to prevent cross-depth interference. Distilling into Ouro-2.6B-Base across AIME24, AIME25, AIME26, OlympiadBench, and LiveCodeBench v5, it achieves the highest five-benchmark average with both Qwen3-30B-A3B and gpt-oss-20B teachers—beating the strongest baseline by 12.7 and 3.5 percentage points, respectively (whereas direct KD with gpt-oss-20B drops the student average from 42.3% to 30.6%)."
+  zh: "LoopDistill 针对循环语言模型定制知识蒸馏：先在选定循环深度采集学生轨迹并改写为贴合各遍推理形态的深度专属监督目标，再以末遍锚定的梯度对齐缓解多遍优化冲突。以 Ouro-2.6B-Base 为学生，在 AIME24、AIME25、AIME26、OlympiadBench 与 LiveCodeBench v5 五项基准上，LoopDistill 在 Qwen3-30B-A3B 与 gpt-oss-20B 两种教师下均取得最高均分，分别领先最强基线 12.7 与 3.5 个百分点（而直接蒸馏 gpt-oss-20B 会使学生均分由 42.3% 降至 30.6%）。"
+added: "2026-12-09"

@@ -1,0 +1,18 @@
+id: "2612.04990"
+tier: radar
+title: "EvoReasoner: Geometry Guided Expert Specialization for Recursive Reasoning"
+date: "2026-12-03"
+venue: arXiv
+authors: [Haowen Chen, Han Li, Junyu Zhong, Guozhang Chen]
+links:
+  paper: https://arxiv.org/abs/2612.04990
+category: applications
+focus: related
+facets:
+  placement: hierarchical
+  depth_train: adaptive
+  kv: n/a
+tldr:
+  en: "EvoReasoner builds a geometry-guided cascade of Tiny Recursive Model (TRM) experts by partitioning intermediate CLS states with PCA and binary K-means into success- and failure-enriched regions; each successor inherits its parent's weights, doubles the recurrent step budget, and fine-tunes on failure-enriched instances with one-sided alignment. Across Sudoku Extreme, N-Queens, Nonogram, Maze Hard, and Graph Coloring, a three-expert cascade reaches 95.78% exact match on Sudoku Extreme at 28.76 mean steps, beating standalone TRM-64 by 9.45 percentage points with 55.06% fewer steps."
+  zh: "EvoReasoner 通过 PCA 与二元 K-means 将中间循环检查点的 CLS 状态划分为成功与失败富集区域，构建几何引导的 TRM 专家级联；后续专家继承父专家权重、翻倍最大循环步数，并在失败富集样本上配合单侧对齐目标微调。在 Sudoku Extreme、N-Queens、Nonogram、Maze Hard 与 Graph Coloring 上均超过独立 TRM 基线，其中在 Sudoku Extreme 上三专家级联以 28.76 平均步数达到 95.78% 精确匹配，比 TRM-64 高 9.45 个百分点且步数减少 55.06%。"
+added: "2026-12-08"

@@ -1,0 +1,22 @@
+id: "2612.10865"
+tier: radar
+title: "Structure-from-Motion by Looping a Feedforward Transformer"
+date: "2026-12-07"
+venue: arXiv
+authors: [Linfei Pan, Samuel Rota Bulò, Nikhil Keetha, Duncan Zauss, Yuchen Zhang, Manuel Lopez-Antequera, Peter Hedman, Peter Kontschieder, Johannes Schönberger]
+links:
+  paper: https://arxiv.org/abs/2612.10865
+  code: https://github.com/facebookresearch/loopmap
+  project: https://facebookresearch.github.io/loopmap/
+  weights:
+    - https://huggingface.co/facebook/loopmap
+category: applications
+focus: related
+facets:
+  placement: whole-stack
+  depth_train: sampled
+  kv: n/a
+tldr:
+  en: "LoopMap retrofits a pretrained feedforward 3D reconstruction backbone (VGGT-Omega) into a looped Transformer that reuses its multi-view aggregator weights while re-injecting image encodings at every iteration, trained at uniformly sampled random depths with detached gradients so training memory matches a single pass and test-time depth adapts to each input. Trained on at most 128 views, it outperforms all feedforward and optimization-based baselines in camera and geometry accuracy across 23 datasets on average, ranks in the top two on all 9 SLAM benchmarks without SLAM-specific training, and scales to scenes with thousands of frames."
+  zh: "LoopMap 将预训练前馈 3D 重建底座（VGGT-Omega）改造为循环 Transformer，在每遍迭代中复用多视角聚合器权重并重新注入图像编码，训练时均匀随机采样循环深度并对前序迭代截断梯度，使显存开销等同单遍并支持测试期按输入自适应迭代。尽管训练最多仅用 128 视角，它在 23 个数据集上的平均相机位姿与几何精度超过全部前馈及优化类基线，无需 SLAM 专项训练即在全部 9 个 SLAM 基准上排名前二，并可扩展至数千帧场景。"
+added: "2026-12-09"

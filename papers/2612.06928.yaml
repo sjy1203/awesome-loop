@@ -1,0 +1,19 @@
+id: "2612.06928"
+tier: radar
+title: "Fast and Slow Thinking in AI"
+date: "2026-12-04"
+venue: arXiv
+authors: [GuangYang Wu]
+links:
+  paper: https://arxiv.org/abs/2612.06928
+  code: https://github.com/JoeyMonki/Fast-and-Slow-Thinking-in-AI
+category: depth
+focus: core
+facets:
+  placement: whole-stack
+  depth_train: adaptive
+  kv: n/a
+tldr:
+  en: "A parameter-matched study of 19 adaptive-compute MoE architectures across 50 runs (4.07B bilingual tokens; 12 models × 3 seeds at 12.97 PF) finds early-exit advantages reverse by 20M–30M tokens and whole-block early exit trails uniform Block-Loop MoE by 0.044 nats despite correlating compute with difficulty (Spearman ρ 0.17–0.29). Combining whole-block looping with zero-compute skip routing, Fast-Slow Loop-MoE converts ~18% per-token FFN savings into 22.4% more training tokens at fixed compute, beating all 11 rivals in validation loss (2.9916 ± 0.0010), multi-step reasoning (79.6 ± 3.0%), and peak VRAM (6,401 MB)."
+  zh: "本文在等参数设定下跨 50 次训练（4.07B 双语 token；12.97 PF 下 12 个模型 × 3 种子）评测 19 种自适应算力 MoE 架构，发现动态重分配在 20M–30M token 后优势反转，整块早退虽与 token 难度正相关（Spearman ρ 0.17–0.29）但 NLL 仍劣于均匀 Block-Loop MoE 0.044 nats。作者提出的 Fast-Slow Loop-MoE 将整块循环与零算力跳过路由结合，把约 18% 的逐 token FFN 节省转化为等算力下多 22.4% 的训练 token 与更新步，在验证损失（2.9916 ± 0.0010）、多步推理（79.6 ± 3.0%）与峰值显存（6,401 MB）上均胜过其余 11 个对照。"
+added: "2026-12-08"

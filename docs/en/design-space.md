@@ -6,8 +6,12 @@ English · [简体中文](../zh/design-space.md) · [Back to the list](../../REA
 
 Every core paper with a stated loop placement and training depth, grouped by cell.
 
-## <a id="whole-stack--fixed"></a>whole stack × fixed (82)
+## <a id="whole-stack--fixed"></a>whole stack × fixed (86)
 
+- 2026-12-08 · [LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models](https://arxiv.org/abs/2612.12385)
+- 2026-12-08 · [Expressivity Gains and Frozen-KV Bottlenecks in Looped Transformers](https://arxiv.org/abs/2612.12433)
+- 2026-12-06 · [Depth as a Unified Knob: Hidden-State Rotation Co-Governs Reasoning and Safety in Loop LMs](https://arxiv.org/abs/2612.09976)
+- 2026-12-02 · [Loop Deeper or Branch Wider? Final-Loop Mixtures for Looped Language Models](https://arxiv.org/abs/2612.04683)
 - 2026-11-30 · [What Survives a Loop? A Shared Decision Model for Encoders and Decoders](https://arxiv.org/abs/2611.40948)
 - 2026-11-24 · [Beyond the Last Loop: Reinforcement Learning with a Teacher Extrapolated from the Model Itself](https://arxiv.org/abs/2611.31939)
 - 2026-11-24 · [The Teacher Is Already Inside: Self-Distilling Looped Language Models Beyond Their Last Loop](https://arxiv.org/abs/2611.32452)
@@ -91,8 +95,9 @@ Every core paper with a stated loop placement and training depth, grouped by cel
 - 2021-10-14 · [The Neural Data Router: Adaptive Control Flow in Transformers Improves Systematic Generalization](https://arxiv.org/abs/2110.07732)
 - 2021-08-26 · [The Devil is in the Detail: Simple Tricks Improve Systematic Generalization of Transformers](https://arxiv.org/abs/2108.12284)
 
-## <a id="whole-stack--sampled"></a>whole stack × sampled (8)
+## <a id="whole-stack--sampled"></a>whole stack × sampled (9)
 
+- 2026-12-08 · [Depth Is Not Enough: Compositional Generalization in Looped Transformers](https://arxiv.org/abs/2612.12889)
 - 2026-11-30 · [Mixture of Looped Modalities](https://arxiv.org/abs/2611.41582)
 - 2026-11-22 · [Loop-Count Schedules in Looped Transformers: An Empirical Study](https://arxiv.org/abs/2611.29704)
 - 2026-10-16 · [ReLaDrift: Recurrent Language Generation via Drifting for Test-Time Scaling](https://arxiv.org/abs/2610.23225)
@@ -111,8 +116,9 @@ Every core paper with a stated loop placement and training depth, grouped by cel
 - 2025-10-11 · [What Makes Looped Transformers Perform Better Than Non-Recursive Ones](https://arxiv.org/abs/2510.10089)
 - 2023-11-21 · [Looped Transformers are Better at Learning Learning Algorithms](https://arxiv.org/abs/2311.12424)
 
-## <a id="whole-stack--adaptive"></a>whole stack × learned / adaptive (32)
+## <a id="whole-stack--adaptive"></a>whole stack × learned / adaptive (33)
 
+- 2026-12-04 · [Fast and Slow Thinking in AI](https://arxiv.org/abs/2612.06928)
 - 2026-11-18 · [Late Entry in Looped Language Models](https://arxiv.org/abs/2611.24576)
 - 2026-11-14 · [LoopFill: Pipelined Multi-Token Speculative Decoding for Looped Transformers](https://arxiv.org/abs/2611.19649)
 - 2026-11-05 · [AlterNet: Adaptive-Depth Mixture-of-Experts with Learned Halting for Elastic Inference](https://arxiv.org/abs/2611.08741)
@@ -146,8 +152,9 @@ Every core paper with a stated loop placement and training depth, grouped by cel
 - 2018-12-05 · [Attending to Mathematical Language with Transformers](https://arxiv.org/abs/1812.02825)
 - 2018-07-10 · [Universal Transformers](https://arxiv.org/abs/1807.03819)
 
-## <a id="prelude-core-coda--fixed"></a>middle core (prelude-core-coda) × fixed (38)
+## <a id="prelude-core-coda--fixed"></a>middle core (prelude-core-coda) × fixed (39)
 
+- 2026-12-06 · [GALA: Global Amortized Latent Attention for KV Cache Compression](https://arxiv.org/abs/2612.10105)
 - 2026-12-02 · [Recurloop Transformer: Superposition Across Depth and Tokens](https://arxiv.org/abs/2612.03907)
 - 2026-11-26 · [Loo-P beyond Language: Scaling Looped Transformers with Structured Residuals](https://arxiv.org/abs/2611.36567)
 - 2026-11-25 · [Scaling Looped MoE Language Models under Matched Budgets: Information Flow and Parameter Allocation](https://arxiv.org/abs/2611.34276)
@@ -243,16 +250,18 @@ Every core paper with a stated loop placement and training depth, grouped by cel
 
 - 2026-11-09 · [Looping Deeper Without Growing the KV Cache: Recurrent Depth for Causal Encoder-Decoders](https://arxiv.org/abs/2611.13378) · **[deep card](2611.13378.md)**
 
-## <a id="decoder--fixed"></a>KV-reading half (CED decoder / YOCO cross-decoder) × fixed (1)
+## <a id="decoder--fixed"></a>KV-reading half (CED decoder / YOCO cross-decoder) × fixed (2)
 
+- 2026-12-04 · [CED-Loop: Depth Looping for Memory-Bound Decoder Inference](https://arxiv.org/abs/2612.07005)
 - 2026-10-20 · [Asymmetric Looped Transformers: Fixed Global Representations for an Iterative Decoder](https://arxiv.org/abs/2610.28489)
 
 ## <a id="decoder--sampled"></a>KV-reading half (CED decoder / YOCO cross-decoder) × sampled (1)
 
 - 2026-11-04 · [LooM: Loop-Invariant Memory for Causal Encoder-Decoder Language Models](https://arxiv.org/abs/2611.06835)
 
-## <a id="partial--fixed"></a>partial (one early/late block or sub-module) × fixed (14)
+## <a id="partial--fixed"></a>partial (one early/late block or sub-module) × fixed (15)
 
+- 2026-12-07 · [Latent Depth Recursion Reveals Post-Training Dynamics in Multimodal LLMs](https://arxiv.org/abs/2612.11435)
 - 2026-11-26 · [Same-Expert Iteration Improves a Translation MoE Where Expert Communication Does Not](https://arxiv.org/abs/2611.36726)
 - 2026-11-25 · [DuoMI: Dual Mutual Information Regularization for Expert Reuse in Looped Transformers](https://arxiv.org/abs/2611.33952)
 - 2026-10-30 · [There Is No Free Loop: When Does Looping a Trained Model Pay for Its Inference Compute?](https://arxiv.org/abs/2610.42030)

@@ -1,0 +1,19 @@
+id: "2612.12107"
+tier: radar
+title: "RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation"
+date: "2026-12-07"
+venue: arXiv
+authors: [Yuqing Liu, Huiyuan Chen, Jingru Cheng, Geo Zhang, Philip S. Yu]
+links:
+  paper: https://arxiv.org/abs/2612.12107
+  code: https://github.com/KevinC2015/RecScale
+category: applications
+focus: related
+facets:
+  placement: whole-stack
+  depth_train: fixed
+  kv: n/a
+tldr:
+  en: "RecScale decouples computational depth from unique encoder blocks in sequential recommendation by combining recursive weight sharing (model-loop and layer-loop) with depth-specific low-rank adapters, instantiated on attention-based HSTU and state-space Mamba-2 encoders. Across four Amazon datasets at effective depth 16, sharing two blocks across eight loops cuts encoder parameters by ~87.5% with 3-4% relative performance loss, while adding depth-specific specialization narrows HSTU's average NDCG@10 loss to 0.94% and yields a 1.50% gain for Mamba-2 while retaining at least 57.7% and 59.0% encoder parameter reductions, respectively."
+  zh: "RecScale 将递归权重共享（支持 model-loop 与 layer-loop）与深度专属低秩适配器结合，在序列推荐的 HSTU 注意力编码器与 Mamba-2 状态空间编码器上将计算深度与独立块数解耦。在四个 Amazon 数据集、有效深度 16 的设置下，将两个块循环 8 遍即可减少约 87.5% 编码器参数（相对性能损失约 3-4%）；加入深度专属低秩特化后，HSTU 的平均 NDCG@10 损失收窄至 0.94%、Mamba-2 反升 1.50%，同时仍分别保持至少 57.7% 与 59.0% 的编码器参数缩减。"
+added: "2026-12-09"
