@@ -6,7 +6,7 @@
 
 <p align="center">Looped and recurrent-depth language models: papers, open models, and the evidence behind their claims, recorded the same way for every paper so that results can be compared.</p>
 
-<p align="center"><img alt="papers: 381" src="https://img.shields.io/badge/papers-381-4f7cff?style=flat-square&labelColor=0b1020"> <img alt="deep cards: 13" src="https://img.shields.io/badge/deep%20cards-13-4f7cff?style=flat-square&labelColor=0b1020"> <img alt="open models: 41" src="https://img.shields.io/badge/open%20models-41-4f7cff?style=flat-square&labelColor=0b1020"> <img alt="updated: 2026-12-09" src="https://img.shields.io/badge/updated-2026--12--09-4f7cff?style=flat-square&labelColor=0b1020"> <a href="LICENSE"><img alt="License: CC BY 4.0" src="https://img.shields.io/badge/license-CC%20BY%204.0-8b5cf6?style=flat-square&labelColor=0b1020"></a> <a href="https://github.com/sjy1203/awesome-loop/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/sjy1203/awesome-loop/actions/workflows/ci.yml/badge.svg"></a></p>
+<p align="center"><img alt="papers: 592" src="https://img.shields.io/badge/papers-592-4f7cff?style=flat-square&labelColor=0b1020"> <img alt="core: 381" src="https://img.shields.io/badge/core-381-4f7cff?style=flat-square&labelColor=0b1020"> <img alt="deep cards: 13" src="https://img.shields.io/badge/deep%20cards-13-4f7cff?style=flat-square&labelColor=0b1020"> <img alt="open models: 41" src="https://img.shields.io/badge/open%20models-41-4f7cff?style=flat-square&labelColor=0b1020"> <img alt="updated: 2026-12-09" src="https://img.shields.io/badge/updated-2026--12--09-4f7cff?style=flat-square&labelColor=0b1020"> <a href="LICENSE"><img alt="License: CC BY 4.0" src="https://img.shields.io/badge/license-CC%20BY%204.0-8b5cf6?style=flat-square&labelColor=0b1020"></a> <a href="https://github.com/sjy1203/awesome-loop/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/sjy1203/awesome-loop/actions/workflows/ci.yml/badge.svg"></a></p>
 
 <p align="center"><b>English</b> · <a href="README.zh-CN.md">简体中文</a></p>
 
@@ -112,7 +112,7 @@ Held fixed: **N** unique parameters · **A** active parameters · **F** training
 
 ## All papers
 
-Every core paper, deep cards included, grouped by category and newest first; click a category to expand it. Another 211 related papers (loops outside language models, puzzle reasoners such as HRM and TRM, earlier precursors and adjacent work) are listed in [docs/en/related.md](docs/en/related.md). New arXiv candidates are queued in [data/candidates.json](data/candidates.json) and added after a scope check.
+Every core paper (381 total, deep cards included), grouped by category and newest first; click a category to expand it. Another 211 related papers (loops outside language models, puzzle reasoners such as HRM and TRM, earlier precursors and adjacent work) are listed in [docs/en/related.md](docs/en/related.md) (592 papers in total). New arXiv candidates are queued in [data/candidates.json](data/candidates.json) and added after a scope check.
 
 <details><summary><b>Theory and capability (38)</b></summary>
 

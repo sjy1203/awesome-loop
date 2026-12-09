@@ -6,7 +6,7 @@
 
 <p align="center">循环（looped / recurrent-depth）语言模型的论文、开源模型，以及结论背后的证据。每篇论文按同一套字段记录，方便跨论文比较。</p>
 
-<p align="center"><img alt="论文: 381" src="https://img.shields.io/badge/%E8%AE%BA%E6%96%87-381-4f7cff?style=flat-square&labelColor=0b1020"> <img alt="精读卡: 13" src="https://img.shields.io/badge/%E7%B2%BE%E8%AF%BB%E5%8D%A1-13-4f7cff?style=flat-square&labelColor=0b1020"> <img alt="开源模型: 41" src="https://img.shields.io/badge/%E5%BC%80%E6%BA%90%E6%A8%A1%E5%9E%8B-41-4f7cff?style=flat-square&labelColor=0b1020"> <img alt="更新于: 2026-12-09" src="https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E4%BA%8E-2026--12--09-4f7cff?style=flat-square&labelColor=0b1020"> <a href="LICENSE"><img alt="License: CC BY 4.0" src="https://img.shields.io/badge/license-CC%20BY%204.0-8b5cf6?style=flat-square&labelColor=0b1020"></a> <a href="https://github.com/sjy1203/awesome-loop/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/sjy1203/awesome-loop/actions/workflows/ci.yml/badge.svg"></a></p>
+<p align="center"><img alt="论文: 592" src="https://img.shields.io/badge/%E8%AE%BA%E6%96%87-592-4f7cff?style=flat-square&labelColor=0b1020"> <img alt="核心: 381" src="https://img.shields.io/badge/%E6%A0%B8%E5%BF%83-381-4f7cff?style=flat-square&labelColor=0b1020"> <img alt="精读卡: 13" src="https://img.shields.io/badge/%E7%B2%BE%E8%AF%BB%E5%8D%A1-13-4f7cff?style=flat-square&labelColor=0b1020"> <img alt="开源模型: 41" src="https://img.shields.io/badge/%E5%BC%80%E6%BA%90%E6%A8%A1%E5%9E%8B-41-4f7cff?style=flat-square&labelColor=0b1020"> <img alt="更新于: 2026-12-09" src="https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E4%BA%8E-2026--12--09-4f7cff?style=flat-square&labelColor=0b1020"> <a href="LICENSE"><img alt="License: CC BY 4.0" src="https://img.shields.io/badge/license-CC%20BY%204.0-8b5cf6?style=flat-square&labelColor=0b1020"></a> <a href="https://github.com/sjy1203/awesome-loop/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/sjy1203/awesome-loop/actions/workflows/ci.yml/badge.svg"></a></p>
 
 <p align="center"><b>简体中文</b> · <a href="README.md">English</a></p>
 
@@ -112,7 +112,7 @@
 
 ## 全部论文
 
-收录的全部核心论文（含精读卡），按类别分组，组内从新到旧，点击类别名展开。另有 211 篇相关论文（语言模型以外的循环、HRM 和 TRM 这类谜题推理模型、早期的前身工作和相关方向）单独列在 [docs/zh/related.md](docs/zh/related.md)。每天从 arXiv 检索到的候选先放进 [data/candidates.json](data/candidates.json)，确认属于循环模型后再收录。
+收录的全部 381 篇核心论文（含精读卡），按类别分组，组内从新到旧，点击类别名展开。另有 211 篇相关论文（语言模型以外的循环、HRM 和 TRM 这类谜题推理模型、早期的前身工作和相关方向）单独列在 [docs/zh/related.md](docs/zh/related.md)（全库共 592 篇）。每天从 arXiv 检索到的候选先放进 [data/candidates.json](data/candidates.json)，确认属于循环模型后再收录。
 
 <details><summary><b>理论与能力 (38)</b></summary>
 

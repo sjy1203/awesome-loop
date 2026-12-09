@@ -59,26 +59,33 @@ def trend_svg(trend, title, subtitle, milestones):
                        f'font-size="12" fill="#8b9bc0">{b["period"][:4]}</text>')
     out += [f'<path d="{area}" fill="url(#fill)"/>',
             f'<path d="{line}" fill="none" stroke="url(#stroke)" stroke-width="2.6" stroke-linejoin="round"/>']
-    if last_full < n - 1:  # partial quarter: dashed segment and hollow marker
+    placed = []
+    if last_full < n - 1:  # partial quarter: dashed segment, hollow marker, and count label
         i = n - 1
         out.append(f'<path d="M{xs[last_full]:.1f},{ys[last_full]:.1f} L{xs[i]:.1f},{ys[i]:.1f}" fill="none" '
                    f'stroke="#c084fc" stroke-width="2" stroke-dasharray="4 4"/>')
         out.append(f'<circle cx="{xs[i]:.1f}" cy="{ys[i]:.1f}" r="4" fill="#0b1020" stroke="#c084fc" '
                    f'stroke-width="2"/>')
+        py = ys[i] - 12
+        out.append(f'<text x="{xs[i] - 10:.1f}" y="{py:.1f}" text-anchor="end" font-family="{SANS}" '
+                   f'font-size="13" font-weight="600" fill="#d8b4fe">{bins[i]["period"][:4]} Q{bins[i]["period"][-1]}: '
+                   f'{bins[i]["count"]}*</text>')
+        placed.append((xs[i], py))
     j = last_full  # label the latest complete quarter
     out.append(f'<circle cx="{xs[j]:.1f}" cy="{ys[j]:.1f}" r="4.5" fill="#c084fc"/>')
-    out.append(f'<text x="{xs[j] - 10:.1f}" y="{ys[j] - 12:.1f}" text-anchor="end" font-family="{SANS}" '
+    fy = ys[j] - 12
+    out.append(f'<text x="{xs[j] - 10:.1f}" y="{fy:.1f}" text-anchor="end" font-family="{SANS}" '
                f'font-size="13" font-weight="600" fill="#e9d5ff">{bins[j]["period"][:4]} Q{bins[j]["period"][-1]}: '
                f'{bins[j]["count"]}</text>')
+    placed.append((xs[j], fy))
     index = {b["period"]: i for i, b in enumerate(bins)}
-    placed = []
     for period, label in milestones:
         i = index.get(period)
         if i is None:
             continue
         x, y = xs[i], ys[i]
         ly = min(y - 26, Y_BASE - 40)
-        while any(abs(x - px) < 150 and abs(ly - py) < 18 for px, py in placed):
+        while any(abs(x - px) < 150 and abs(ly - py) < 20 for px, py in placed):
             ly -= 20
         placed.append((x, ly))
         anchor = "end" if x > X1 - 200 else "start"

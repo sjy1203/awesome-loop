@@ -64,7 +64,7 @@ UI = {
         "trend_head": "Loop papers over time",
         "trend_title": "Loop papers on arXiv per quarter",
         "trend_sub": ("Title or abstract matches \u201clooped transformer\u201d, \u201crecurrent depth\u201d and "
-                      "related phrases \u00b7 last quarter partial"),
+                      "related phrases \u00b7 last quarter partial (*)"),
         "trend_caption": ("Quarterly count of arXiv papers whose title or abstract contains a loop phrase (phrases and "
                           "counts in [data/trend.json](data/trend.json)); the last quarter is partial. Keyword "
                           "matches are a proxy for activity in the field, not a curated count."),
@@ -101,10 +101,10 @@ UI = {
                    "License", "Runs on", "Downloads · likes"],
         "m_empty": "No open models yet.",
         "all_head": "All papers",
-        "all_note": ("Every core paper, deep cards included, grouped by category and newest first; click a category to "
+        "all_note": ("Every core paper ({core} total, deep cards included), grouped by category and newest first; click a category to "
                      "expand it. Another {n} related "
                      "papers (loops outside language models, puzzle reasoners such as HRM and TRM, earlier precursors "
-                     "and adjacent work) are listed in [docs/en/related.md](docs/en/related.md). New arXiv candidates "
+                     "and adjacent work) are listed in [docs/en/related.md](docs/en/related.md) ({total} papers in total). New arXiv candidates "
                      "are queued in [data/candidates.json](data/candidates.json) and added after a scope check."),
         "rel_title": "Related papers",
         "rel_note": ("Papers in the collection that fall outside its focus on looped language models: loops in other "
@@ -126,7 +126,7 @@ UI = {
         "contrib_head": "Contributing",
         "contrib": "See [CONTRIBUTING.md](CONTRIBUTING.md). Agents should follow [AGENTS.md](AGENTS.md).",
         "banner": "assets/banner.svg",
-        "badge": {"papers": "papers", "deep": "deep cards", "models": "open models", "updated": "updated"},
+        "badge": {"papers": "papers", "core": "core", "deep": "deep cards", "models": "open models", "updated": "updated"},
         "related_head": "Related collections",
         "related_note": "Broader catalogs of loop-model papers, useful for coverage:",
         "license_head": "License",
@@ -177,7 +177,7 @@ UI = {
         "cols_hot": ["#", "论文", "发布", "日均", "点赞", "Star"],
         "trend_head": "论文数量趋势",
         "trend_title": "arXiv 上的 Loop 论文数（按季度）",
-        "trend_sub": "标题或摘要含 looped transformer、recurrent depth 等关键词 · 最后一个季度未满",
+        "trend_sub": "标题或摘要含 looped transformer、recurrent depth 等关键词 · 最后一个季度未满（*）",
         "trend_caption": ("每季度标题或摘要含 Loop 关键词的 arXiv 论文数（关键词和数据见 [data/trend.json](data/trend.json)），"
                           "最后一个季度未满。关键词匹配反映领域热度，不是人工筛选后的数量。"),
         "ds_more": "{n} 篇", "ds_more_1": "1 篇",
@@ -208,8 +208,8 @@ UI = {
                    "下载 · 点赞"],
         "m_empty": "暂无开源模型。",
         "all_head": "全部论文",
-        "all_note": ("收录的全部核心论文（含精读卡），按类别分组，组内从新到旧，点击类别名展开。另有 {n} 篇相关论文（语言模型以外的循环、"
-                     "HRM 和 TRM 这类谜题推理模型、早期的前身工作和相关方向）单独列在 [docs/zh/related.md](docs/zh/related.md)。"
+        "all_note": ("收录的全部 {core} 篇核心论文（含精读卡），按类别分组，组内从新到旧，点击类别名展开。另有 {n} 篇相关论文（语言模型以外的循环、"
+                     "HRM 和 TRM 这类谜题推理模型、早期的前身工作和相关方向）单独列在 [docs/zh/related.md](docs/zh/related.md)（全库共 {total} 篇）。"
                      "每天从 arXiv 检索到的候选先放进 "
                      "[data/candidates.json](data/candidates.json)，确认属于循环模型后再收录。"),
         "rel_title": "相关论文",
@@ -230,7 +230,7 @@ UI = {
         "contrib_head": "参与贡献",
         "contrib": "见 [CONTRIBUTING.md](CONTRIBUTING.md)。Agent 请按 [AGENTS.md](AGENTS.md) 操作。",
         "banner": "assets/banner.zh-CN.svg",
-        "badge": {"papers": "论文", "deep": "精读卡", "models": "开源模型", "updated": "更新于"},
+        "badge": {"papers": "论文", "core": "核心", "deep": "精读卡", "models": "开源模型", "updated": "更新于"},
         "related_head": "相关清单",
         "related_note": "覆盖面更广的循环模型论文目录：",
         "license_head": "许可证",
@@ -548,8 +548,8 @@ def header(ctx, lang):
     ui = UI[lang]
     updated = max([p["added"] for p in ctx.papers] + ([ctx.metrics["date"]] if ctx.metrics.get("date") else []))
     b = ui["badge"]
-    badges = [(b["papers"], len(ctx.core)), (b["deep"], len(ctx.deep)), (b["models"], len(ctx.models)),
-              (b["updated"], updated)]
+    badges = [(b["papers"], len(ctx.papers)), (b["core"], len(ctx.core)), (b["deep"], len(ctx.deep)),
+              (b["models"], len(ctx.models)), (b["updated"], updated)]
     imgs = " ".join(f'<img alt="{esc(k)}: {esc(v)}" src="{shield(k, v)}">' for k, v in badges)
     imgs += f' <a href="LICENSE"><img alt="License: CC BY 4.0" src="{shield("license", "CC BY 4.0", "8b5cf6")}"></a>'
     imgs += (f' <a href="{REPO}/actions/workflows/ci.yml"><img alt="CI" '
@@ -768,7 +768,7 @@ def paper_groups(ctx, lang, papers, level="###", fold=False):
 def all_papers(ctx, lang):
     """Every core paper (deep and radar) grouped by category, newest first."""
     ui = UI[lang]
-    note = ui["all_note"].format(n=len(ctx.papers) - len(ctx.core))
+    note = ui["all_note"].format(core=len(ctx.core), n=len(ctx.papers) - len(ctx.core), total=len(ctx.papers))
     return [f"## {ui['all_head']}", "", note, ""] + paper_groups(ctx, lang, ctx.core, fold=True)
 
 
