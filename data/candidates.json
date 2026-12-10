@@ -1,6 +1,121 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "candidates": [
+  {
+   "id": "2612.15467",
+   "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+   "date": "2026-12-09",
+   "authors": [
+    "Yongjun He",
+    "Boran Han",
+    "Annan Yu",
+    "Yu Huang",
+    "Xiyuan Zhang",
+    "Bernie Wang"
+   ],
+   "url": "https://arxiv.org/abs/2612.15467",
+   "terms": [
+    "looped language model",
+    "looped language models"
+   ],
+   "abstract": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, decoupling the amount of computation from the number of parameters. We observe that varying recurrence depth offers a range of accuracy-latency trade-offs, creating an opportunity to accommodate requests with diverse comput",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.15110",
+   "title": "JevPTS: Prefill Time Scaling for System-1 Decision Models",
+   "date": "2026-12-09",
+   "authors": [
+    "Yuheng Lu",
+    "Zeming Liu",
+    "Zeyang Lei",
+    "Yunhong Wang",
+    "Haifeng Wang"
+   ],
+   "url": "https://arxiv.org/abs/2612.15110",
+   "terms": [
+    "layer looping"
+   ],
+   "abstract": "Jev represents an emerging class of System-1 decision models that produce probability distributions over a fixed set of options in a single forward pass, with test-time scaling a promising avenue for improving decision quality. However, existing test-time scaling methods typically rely on layer looping, explicit reasoning token generation, or repeated calls, thereby compromising the single-pass and fixed-depth inference paradigm. In this paper, we identify prefill-time scaling (PTS) as an effect",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.15005",
+   "title": "LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models",
+   "date": "2026-12-09",
+   "authors": [
+    "Zhaoxu Ding",
+    "Yuan Hua",
+    "Zhijie Jian",
+    "Ziyi Cheng",
+    "Jilin Zhang",
+    "Hong Chen"
+   ],
+   "url": "https://arxiv.org/abs/2612.15005",
+   "terms": [
+    "looped language model",
+    "looped language models",
+    "recurrent depth"
+   ],
+   "abstract": "Looped language models increase their effective computational depth by repeatedly applying a shared Transformer block. Increasing recurrent depth requires multiple passes through the same linear projections for each token, which increases decoding latency. By selecting a subset of input channels for each projection, activation sparsity offers a promising way to improve inference efficiency in looped language models. However, existing training-free methods select channels independently at each st",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.14915",
+   "title": "Scaling Latent Width: Dynamic-Width Looped Transformers for Non-Monotonic Constraint Satisfaction",
+   "date": "2026-12-09",
+   "authors": [
+    "Yixin Wu",
+    "Haipeng Li",
+    "Jin Ning"
+   ],
+   "url": "https://arxiv.org/abs/2612.14915",
+   "terms": [
+    "looped transformer",
+    "looped transformers",
+    "latent recurrence"
+   ],
+   "abstract": "Scaling test-time computation in Transformers has focused on two primary axes: lengthening explicit textual Chain-of-Thought (CoT) trajectories and deepening single-track latent recurrence in Looped Transformers. We investigate an orthogonal third axis - latent width - via the Dynamic-Width Looped Block (DWLB), an architecture that evolves K spatially isolated parallel hypothesis slots [B,K,L,D] under shared weights, coordinates them through a lightweight cross-slot attention workspace, and coll",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.14712",
+   "title": "Direct Mixture Optimization: Your Looped Language Model is Secretly a Finite Mixture Model",
+   "date": "2026-12-09",
+   "authors": [
+    "Ziqi Wei",
+    "Kexin Huang",
+    "Leheng Sheng",
+    "Junkang Wu",
+    "Jiancan Wu",
+    "Xiang Wang"
+   ],
+   "url": "https://arxiv.org/abs/2612.14712",
+   "terms": [
+    "looped language model",
+    "looped language models"
+   ],
+   "abstract": "Looped language models offer a natural way to allocate computation across tokens: one token can exit after a few recurrent steps while another continues looping. A learned exit head implicitly defines a distribution over depths, and each depth provides its own next-token distribution; together, they define the model's next-token distribution as a finite mixture. However, the commonly used expected-CE objectives under the exit distribution can be misaligned with this mixture's negative log-likeli",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.14519",
+   "title": "LoopChem: Addressing Representation Alignment and Derivation-State Decay across Loops in Molecular String Generation",
+   "date": "2026-12-09",
+   "authors": [
+    "Farshad Noravesh",
+    "Gholamreza Haffari",
+    "Mohammad Sajjad Ghaemi",
+    "Lay-Ki Soon",
+    "Arghya Pal"
+   ],
+   "url": "https://arxiv.org/abs/2612.14519",
+   "terms": [
+    "looped transformer"
+   ],
+   "abstract": "Weight-tied recursive (looped) transformers offer strong parameter efficiency for sequential modeling by reusing a single shared block across recurrent passes, yet applying them to molecular string generation (SMILES) often causes representation alignment drift and derivation-state decay across deep loops. We introduce \\textbf{LoopChem}, a parameter-efficient looped transformer for de novo molecular generation evaluated on \\textbf{QM9}, \\textbf{ZINC250k}, \\textbf{ChEMBL}, and \\textbf{COCONUT}. L",
+   "cites_seeds": []
+  },
   {
    "id": "2612.13385",
    "title": "Scaling Looped Language Models: Regularization and Efficiency in Depth",
