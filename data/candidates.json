@@ -1,6 +1,82 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "candidates": [
+  {
+   "id": "2612.17080",
+   "title": "LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers",
+   "date": "2026-12-10",
+   "authors": [
+    "Jiayu Qin",
+    "Shipeng Bai",
+    "You Wu",
+    "Hong Liu",
+    "Xili Wang",
+    "Pingwei Sun"
+   ],
+   "url": "https://arxiv.org/abs/2612.17080",
+   "terms": [
+    "looped transformer",
+    "looped transformers",
+    "looped model",
+    "looped models"
+   ],
+   "abstract": "Looped Transformers deepen computation without adding parameters by iterating a shared block of layers across $R$ rounds, yet running every prompt token through all $R$ rounds inflates time to first token while per-round KV caches limit multi-turn concurrency. Existing remedies either share KV without accelerating prefill or rely on two-stage causal encoder-decoder rewrites rather than the standard Prelude-Core-Coda structure of looped models. We introduce LoopExit, which cuts prefill compute an",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.16395",
+   "title": "Thinking is Talking: Looped Transformers Natively Support Latent Communication",
+   "date": "2026-12-10",
+   "authors": [
+    "Jiaheng Chen"
+   ],
+   "url": "https://arxiv.org/abs/2612.16395",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Latent communication enables language models to exchange internal representations without natural language as an intermediary. In looped Transformers, the output of a computational module can serve as its own input in the next iteration. Since this output can be processed by the module itself, it should likewise be consumable by another instance of the same module. This observation motivates Native Latent Communication, which repurposes recurrent computation interfaces for direct state exchange ",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.15928",
+   "title": "LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine",
+   "date": "2026-12-10",
+   "authors": [
+    "Guanxiong Luo",
+    "Qianjun Zheng",
+    "Tianchi Yu",
+    "Junqing Ma"
+   ],
+   "url": "https://arxiv.org/abs/2612.15928",
+   "terms": [
+    "looped llm",
+    "looped llms",
+    "looped model",
+    "looped models"
+   ],
+   "abstract": "Below two bits per weight, distilled language models keep most of their knowledge but lose long-chain reasoning: a $1.30$ GB ternary Qwen3.5-4B retains $86\\%$ of the bf16 core score but only $29\\%$ of its AIME score. Looping layers adds computation without adding bits, yet strong looped models are pretrained as loops from scratch. We present LoopBit, which converts a dense checkpoint into a low-bit looped model by distillation, with no looped pretraining. Every pass reuses one shared ternary cor",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.15632",
+   "title": "When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers",
+   "date": "2026-12-09",
+   "authors": [
+    "Ru Wang",
+    "Gouki Minegishi",
+    "Yivan Zhang",
+    "Qi Cao",
+    "Yutaka Matsuo"
+   ],
+   "url": "https://arxiv.org/abs/2612.15632",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Systematic reasoning requires chaining learned atomic operations far beyond the depths seen in training. Weight-shared looped Transformers offer a natural substrate by applying one shared block per step, yet under shallow ($\\le 2$-hop) supervision they collapse immediately past the training horizon. Through causal interventions, we trace this collapse to a representation-interface failure rather than missing atomic competence: semantic decodability does not guarantee continuous composability. Ev",
+   "cites_seeds": []
+  },
   {
    "id": "2612.15467",
    "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
@@ -115,6 +191,18 @@
    ],
    "abstract": "Weight-tied recursive (looped) transformers offer strong parameter efficiency for sequential modeling by reusing a single shared block across recurrent passes, yet applying them to molecular string generation (SMILES) often causes representation alignment drift and derivation-state decay across deep loops. We introduce \\textbf{LoopChem}, a parameter-efficient looped transformer for de novo molecular generation evaluated on \\textbf{QM9}, \\textbf{ZINC250k}, \\textbf{ChEMBL}, and \\textbf{COCONUT}. L",
    "cites_seeds": []
+  },
+  {
+   "id": "2612.14270",
+   "title": "RMAngle: Physics-Informed Learning for Angular Radio Map Construction and Beam Management",
+   "date": "2026-12-09",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.14270",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers"
+   ]
   },
   {
    "id": "2612.13385",
