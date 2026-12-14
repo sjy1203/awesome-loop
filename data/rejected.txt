@@ -202,3 +202,4 @@
 2612.10110 # Equilibrium Flow Maps: autonomous flow-map generative distillation across NFE sampling steps; repeated full-model calls, no layer reuse within a forward pass
 2612.10086 # Sample-Efficient Self-Training and Self-Play for LLMs: RLVR rollout framework; cites Huginn/TRM only in related work, no looped architecture
 2612.09117 # Locality and redundancy: five local-learning studies without end-to-end backprop on vision/MLPs/FL; only one small negative sub-study on a weight-shared SSL encoder
+2612.15110  # Repeats input fields at fixed depth without reusing layers.

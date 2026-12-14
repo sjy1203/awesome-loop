@@ -1,0 +1,19 @@
+id: '2612.14519'
+tier: radar
+title: 'LoopChem: Addressing Representation Alignment and Derivation-State Decay across Loops in Molecular String Generation'
+date: '2026-12-09'
+authors:
+- Farshad Noravesh
+- Gholamreza Haffari
+- Mohammad Sajjad Ghaemi
+- Lay-Ki Soon
+- Arghya Pal
+links:
+  paper: https://arxiv.org/abs/2612.14519
+category: applications
+focus: related
+short: LoopChem
+tldr:
+  en: Studies how repeated blocks preserve representation alignment and molecular derivation state when generating molecular strings.
+  zh: 研究生成分子字符串时，重复执行的模块如何维持表征对齐与分子推导状态。
+added: '2026-12-14'

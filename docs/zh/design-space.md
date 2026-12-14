@@ -116,8 +116,9 @@
 - 2025-10-11 · [What Makes Looped Transformers Perform Better Than Non-Recursive Ones](https://arxiv.org/abs/2510.10089)
 - 2023-11-21 · [Looped Transformers are Better at Learning Learning Algorithms](https://arxiv.org/abs/2311.12424)
 
-## <a id="whole-stack--adaptive"></a>整栈循环 × 学习或自适应 (33)
+## <a id="whole-stack--adaptive"></a>整栈循环 × 学习或自适应 (34)
 
+- 2026-12-09 · [Direct Mixture Optimization: Your Looped Language Model is Secretly a Finite Mixture Model](https://arxiv.org/abs/2612.14712)
 - 2026-12-04 · [Fast and Slow Thinking in AI](https://arxiv.org/abs/2612.06928)
 - 2026-11-18 · [Late Entry in Looped Language Models](https://arxiv.org/abs/2611.24576)
 - 2026-11-14 · [LoopFill: Pipelined Multi-Token Speculative Decoding for Looped Transformers](https://arxiv.org/abs/2611.19649)
@@ -152,8 +153,9 @@
 - 2018-12-05 · [Attending to Mathematical Language with Transformers](https://arxiv.org/abs/1812.02825)
 - 2018-07-10 · [Universal Transformers](https://arxiv.org/abs/1807.03819)
 
-## <a id="prelude-core-coda--fixed"></a>中段循环（prelude-core-coda） × 固定 (39)
+## <a id="prelude-core-coda--fixed"></a>中段循环（prelude-core-coda） × 固定 (40)
 
+- 2026-12-10 · [LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers](https://arxiv.org/abs/2612.17080)
 - 2026-12-06 · [GALA: Global Amortized Latent Attention for KV Cache Compression](https://arxiv.org/abs/2612.10105)
 - 2026-12-02 · [Recurloop Transformer: Superposition Across Depth and Tokens](https://arxiv.org/abs/2612.03907)
 - 2026-11-26 · [Loo-P beyond Language: Scaling Looped Transformers with Structured Residuals](https://arxiv.org/abs/2611.36567)
@@ -259,8 +261,9 @@
 
 - 2026-11-04 · [LooM: Loop-Invariant Memory for Causal Encoder-Decoder Language Models](https://arxiv.org/abs/2611.06835)
 
-## <a id="partial--fixed"></a>局部（前段、后段或子模块） × 固定 (15)
+## <a id="partial--fixed"></a>局部（前段、后段或子模块） × 固定 (16)
 
+- 2026-12-08 · [Scaling Looped Language Models: Regularization and Efficiency in Depth](https://arxiv.org/abs/2612.13385)
 - 2026-12-07 · [Latent Depth Recursion Reveals Post-Training Dynamics in Multimodal LLMs](https://arxiv.org/abs/2612.11435)
 - 2026-11-26 · [Same-Expert Iteration Improves a Translation MoE Where Expert Communication Does Not](https://arxiv.org/abs/2611.36726)
 - 2026-11-25 · [DuoMI: Dual Mutual Information Regularization for Expert Reuse in Looped Transformers](https://arxiv.org/abs/2611.33952)

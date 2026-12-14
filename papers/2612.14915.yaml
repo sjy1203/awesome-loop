@@ -1,0 +1,17 @@
+id: '2612.14915'
+tier: radar
+title: 'Scaling Latent Width: Dynamic-Width Looped Transformers for Non-Monotonic Constraint Satisfaction'
+date: '2026-12-09'
+authors:
+- Yixin Wu
+- Haipeng Li
+- Jin Ning
+links:
+  paper: https://arxiv.org/abs/2612.14915
+category: applications
+focus: related
+short: DWLB
+tldr:
+  en: Evolves parallel hypothesis slots with shared weights, exchanges information through cross-slot attention and combines local predictions on constraint satisfaction tasks.
+  zh: 在约束满足任务中，用共享权重迭代多个并行假设槽，经跨槽注意力交换信息，再聚合局部预测。
+added: '2026-12-14'

@@ -1,0 +1,24 @@
+id: '2612.15005'
+tier: radar
+title: 'LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models'
+date: '2026-12-09'
+authors:
+- Zhaoxu Ding
+- Yuan Hua
+- Zhijie Jian
+- Ziyi Cheng
+- Jilin Zhang
+- Hong Chen
+links:
+  paper: https://arxiv.org/abs/2612.15005
+category: systems
+focus: core
+short: LoopDAS
+facets:
+  placement: n/a
+  depth_train: n/a
+  kv: n/a
+tldr:
+  en: Reuses projection results across loops and selects channels to update from activation changes, exploiting shared weights without retraining the backbone.
+  zh: 利用共享权重跨轮复用投影结果，根据激活变化选择需要更新的通道，无需重训主干。
+added: '2026-12-14'

@@ -1,0 +1,24 @@
+id: '2612.14712'
+tier: radar
+title: 'Direct Mixture Optimization: Your Looped Language Model is Secretly a Finite Mixture Model'
+date: '2026-12-09'
+authors:
+- Ziqi Wei
+- Kexin Huang
+- Leheng Sheng
+- Junkang Wu
+- Jiancan Wu
+- Xiang Wang
+links:
+  paper: https://arxiv.org/abs/2612.14712
+category: depth
+focus: core
+short: DMO
+facets:
+  placement: whole-stack
+  depth_train: adaptive
+  kv: n/a
+tldr:
+  en: Optimizes the likelihood of the predictive mixture induced by the exit head. This lets different depths contribute jointly to a token prediction and changes how compute is allocated across tokens.
+  zh: 直接优化退出头定义的混合预测分布的似然，让多个深度共同贡献单个 token 的预测，改变不同 token 间的算力分配。
+added: '2026-12-14'

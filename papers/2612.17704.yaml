@@ -1,0 +1,19 @@
+id: '2612.17704'
+tier: radar
+title: 'Depth Without Composition: Why Pretrained Looped Language Models Fail Latent Two-Hop Reasoning'
+date: '2026-12-10'
+authors:
+- Ramraj Chandradevan
+- Sayontan Ghosh
+links:
+  paper: https://arxiv.org/abs/2612.17704
+category: understanding
+focus: core
+facets:
+  placement: n/a
+  depth_train: n/a
+  kv: n/a
+tldr:
+  en: Tests pretrained Ouro and Huginn on paired factual queries. Extra loops improve individual fact recall but leave a gap in composing facts the models already know.
+  zh: 用配对事实问题测试预训练的 Ouro 与 Huginn。增加循环有助于单条事实召回，但模型组合已知事实时仍有缺口。
+added: '2026-12-14'

@@ -1,0 +1,32 @@
+id: '2612.17080'
+tier: radar
+title: 'LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers'
+date: '2026-12-10'
+authors:
+- Jiayu Qin
+- Shipeng Bai
+- You Wu
+- Hong Liu
+- Xili Wang
+- Pingwei Sun
+- Jianchao Tan
+- Jiacheng Li
+- He Zhang
+- Yifan Lu
+- Jiaqi Zhang
+- Kefeng Zhang
+- Yuchen Xie
+- Xunliang Cai
+links:
+  paper: https://arxiv.org/abs/2612.17080
+category: systems
+focus: core
+short: LoopExit
+facets:
+  placement: prelude-core-coda
+  depth_train: fixed
+  kv: compressed
+tldr:
+  en: Stops most prompt tokens halfway through the Core. Later rounds reuse midpoint KV plus a local window, while decoding still traverses every round.
+  zh: 大部分提示 token 在 Core 中途退出，后续轮次复用中点 KV 并保留局部窗口，解码仍运行全部轮次。
+added: '2026-12-14'

@@ -19695,6 +19695,355 @@
    "added": "2026-12-09"
   },
   {
+   "id": "2612.13385",
+   "tier": "radar",
+   "title": "Scaling Looped Language Models: Regularization and Efficiency in Depth",
+   "date": "2026-12-08",
+   "authors": [
+    "Boyi Zeng",
+    "Jianyu Wei",
+    "Bo Yang",
+    "Zekang Li",
+    "Shijie Cao",
+    "Zhouhan Lin",
+    "Fuli Luo"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.13385"
+   },
+   "category": "scaling",
+   "focus": "core",
+   "short": "MiMiMo",
+   "facets": {
+    "placement": "partial",
+    "depth_train": "fixed",
+    "kv": "per-pass",
+    "sharing": "relaxed",
+    "origin": "retrofit",
+    "ffn": "moe",
+    "attention": "hybrid"
+   },
+   "tldr": {
+    "en": "Revisits a self-decoder block in HySparse2. Sharing only the routed experts gives the lowest held-out loss among the tested variants, with larger validation gains as agent trajectories repeat.",
+    "zh": "在 HySparse2 中重复执行自解码器的一段模块。仅共享路由专家的方案在所测变体中留出集损失最低，智能体轨迹重复越多，验证收益越明显。"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "2612.14519",
+   "tier": "radar",
+   "title": "LoopChem: Addressing Representation Alignment and Derivation-State Decay across Loops in Molecular String Generation",
+   "date": "2026-12-09",
+   "authors": [
+    "Farshad Noravesh",
+    "Gholamreza Haffari",
+    "Mohammad Sajjad Ghaemi",
+    "Lay-Ki Soon",
+    "Arghya Pal"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.14519"
+   },
+   "category": "applications",
+   "focus": "related",
+   "short": "LoopChem",
+   "tldr": {
+    "en": "Studies how repeated blocks preserve representation alignment and molecular derivation state when generating molecular strings.",
+    "zh": "研究生成分子字符串时，重复执行的模块如何维持表征对齐与分子推导状态。"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "2612.14712",
+   "tier": "radar",
+   "title": "Direct Mixture Optimization: Your Looped Language Model is Secretly a Finite Mixture Model",
+   "date": "2026-12-09",
+   "authors": [
+    "Ziqi Wei",
+    "Kexin Huang",
+    "Leheng Sheng",
+    "Junkang Wu",
+    "Jiancan Wu",
+    "Xiang Wang"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.14712"
+   },
+   "category": "depth",
+   "focus": "core",
+   "short": "DMO",
+   "facets": {
+    "placement": "whole-stack",
+    "depth_train": "adaptive",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "Optimizes the likelihood of the predictive mixture induced by the exit head. This lets different depths contribute jointly to a token prediction and changes how compute is allocated across tokens.",
+    "zh": "直接优化退出头定义的混合预测分布的似然，让多个深度共同贡献单个 token 的预测，改变不同 token 间的算力分配。"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "2612.14915",
+   "tier": "radar",
+   "title": "Scaling Latent Width: Dynamic-Width Looped Transformers for Non-Monotonic Constraint Satisfaction",
+   "date": "2026-12-09",
+   "authors": [
+    "Yixin Wu",
+    "Haipeng Li",
+    "Jin Ning"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.14915"
+   },
+   "category": "applications",
+   "focus": "related",
+   "short": "DWLB",
+   "tldr": {
+    "en": "Evolves parallel hypothesis slots with shared weights, exchanges information through cross-slot attention and combines local predictions on constraint satisfaction tasks.",
+    "zh": "在约束满足任务中，用共享权重迭代多个并行假设槽，经跨槽注意力交换信息，再聚合局部预测。"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "2612.15005",
+   "tier": "radar",
+   "title": "LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models",
+   "date": "2026-12-09",
+   "authors": [
+    "Zhaoxu Ding",
+    "Yuan Hua",
+    "Zhijie Jian",
+    "Ziyi Cheng",
+    "Jilin Zhang",
+    "Hong Chen"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.15005"
+   },
+   "category": "systems",
+   "focus": "core",
+   "short": "LoopDAS",
+   "facets": {
+    "placement": "n/a",
+    "depth_train": "n/a",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "Reuses projection results across loops and selects channels to update from activation changes, exploiting shared weights without retraining the backbone.",
+    "zh": "利用共享权重跨轮复用投影结果，根据激活变化选择需要更新的通道，无需重训主干。"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "2612.15467",
+   "tier": "radar",
+   "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+   "date": "2026-12-09",
+   "authors": [
+    "Yongjun He",
+    "Boran Han",
+    "Annan Yu",
+    "Yu Huang",
+    "Xiyuan Zhang",
+    "Bernie Wang",
+    "Shuai Zhang"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.15467"
+   },
+   "category": "systems",
+   "focus": "core",
+   "short": "MixLoop",
+   "facets": {
+    "placement": "n/a",
+    "depth_train": "fixed",
+    "kv": "per-pass"
+   },
+   "tldr": {
+    "en": "Trains separate low-rank adapters for each target recurrence depth and schedules requests by loop with depth-aware memory allocation to serve mixed compute budgets.",
+    "zh": "按目标循环深度分别训练低秩适配器，逐轮调度请求并按深度分配内存，以服务计算预算各异的请求。"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "2612.15632",
+   "tier": "radar",
+   "title": "When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers",
+   "date": "2026-12-09",
+   "authors": [
+    "Ru Wang",
+    "Gouki Minegishi",
+    "Yivan Zhang",
+    "Qi Cao",
+    "Yutaka Matsuo"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.15632"
+   },
+   "category": "understanding",
+   "focus": "core",
+   "short": "Wait-CS",
+   "facets": {
+    "placement": "whole-stack",
+    "depth_train": "n/a",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "Traces failures of deep synthetic composition to drift in operations waiting for inputs. Training waiting states to remain consistent lets a shared block compose far beyond its supervised depth.",
+    "zh": "将合成任务的深层组合失败追溯到等待输入的操作状态发生漂移。约束等待状态的一致性，使共享块能远超监督深度进行组合。"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "2612.15928",
+   "tier": "radar",
+   "title": "LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine",
+   "date": "2026-12-10",
+   "authors": [
+    "Guanxiong Luo",
+    "Qianjun Zheng",
+    "Tianchi Yu",
+    "Junqing Ma"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.15928"
+   },
+   "category": "training",
+   "focus": "core",
+   "short": "LoopBit",
+   "facets": {
+    "placement": "n/a",
+    "depth_train": "fixed",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "Distills a dense checkpoint into a shared ternary core with pass-specific low-rank corrections initialized from the preceding quantization error. Reinforcement learning can then update only the refinements.",
+    "zh": "把稠密检查点蒸馏为共享三值核心，用上一轮量化误差初始化各轮专属低秩修正，随后可仅针对修正部分进行强化学习。"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "2612.16395",
+   "tier": "radar",
+   "title": "Thinking is Talking: Looped Transformers Natively Support Latent Communication",
+   "date": "2026-12-10",
+   "authors": [
+    "Jiaheng Chen"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.16395"
+   },
+   "category": "applications",
+   "focus": "core",
+   "facets": {
+    "placement": "n/a",
+    "depth_train": "n/a",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "Passes hidden states between instances of the same looped model through their existing recurrence interface, enabling latent communication without learning a translator.",
+    "zh": "利用同一循环模型不同实例已有的递归接口传递隐状态，无需另训转换器即可实现潜在空间通信。"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "2612.17080",
+   "tier": "radar",
+   "title": "LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers",
+   "date": "2026-12-10",
+   "authors": [
+    "Jiayu Qin",
+    "Shipeng Bai",
+    "You Wu",
+    "Hong Liu",
+    "Xili Wang",
+    "Pingwei Sun",
+    "Jianchao Tan",
+    "Jiacheng Li",
+    "He Zhang",
+    "Yifan Lu",
+    "Jiaqi Zhang",
+    "Kefeng Zhang",
+    "Yuchen Xie",
+    "Xunliang Cai"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.17080"
+   },
+   "category": "systems",
+   "focus": "core",
+   "short": "LoopExit",
+   "facets": {
+    "placement": "prelude-core-coda",
+    "depth_train": "fixed",
+    "kv": "compressed"
+   },
+   "tldr": {
+    "en": "Stops most prompt tokens halfway through the Core. Later rounds reuse midpoint KV plus a local window, while decoding still traverses every round.",
+    "zh": "大部分提示 token 在 Core 中途退出，后续轮次复用中点 KV 并保留局部窗口，解码仍运行全部轮次。"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "2612.17704",
+   "tier": "radar",
+   "title": "Depth Without Composition: Why Pretrained Looped Language Models Fail Latent Two-Hop Reasoning",
+   "date": "2026-12-10",
+   "authors": [
+    "Ramraj Chandradevan",
+    "Sayontan Ghosh"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.17704"
+   },
+   "category": "understanding",
+   "focus": "core",
+   "facets": {
+    "placement": "n/a",
+    "depth_train": "n/a",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "Tests pretrained Ouro and Huginn on paired factual queries. Extra loops improve individual fact recall but leave a gap in composing facts the models already know.",
+    "zh": "用配对事实问题测试预训练的 Ouro 与 Huginn。增加循环有助于单条事实召回，但模型组合已知事实时仍有缺口。"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "2612.18672",
+   "tier": "radar",
+   "title": "Refusal Beyond Training Depth: Representation-Behavior Dissociation in Looped Language Models",
+   "date": "2026-12-11",
+   "authors": [
+    "Mohan Wang",
+    "Yanran Li",
+    "Fengxiang He",
+    "Fengshuo Liu",
+    "Jing Wang",
+    "Atsushi Suzuki",
+    "Xiaosong Yang",
+    "Jian Jun Zhang",
+    "Lu Yin"
+   ],
+   "links": {
+    "paper": "https://arxiv.org/abs/2612.18672"
+   },
+   "category": "safety",
+   "focus": "core",
+   "short": "SafeLoop",
+   "facets": {
+    "placement": "n/a",
+    "depth_train": "n/a",
+    "kv": "n/a"
+   },
+   "tldr": {
+    "en": "Finds that refusal remains decodable after generation deteriorates beyond training depth. SafeLoop intervenes on the refusal direction during recurrence without additional training.",
+    "zh": "发现超出训练深度后，即使生成质量退化，拒答信息仍可解码。SafeLoop 在循环中干预拒答方向，无需额外训练。"
+   },
+   "added": "2026-12-14"
+  },
+  {
    "id": "sensenova-loop-9b",
    "tier": "radar",
    "title": "SenseNova-Loop-9B: Deeper Computation with Fewer Parameters",

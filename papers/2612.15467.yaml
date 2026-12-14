@@ -1,0 +1,25 @@
+id: '2612.15467'
+tier: radar
+title: 'MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design'
+date: '2026-12-09'
+authors:
+- Yongjun He
+- Boran Han
+- Annan Yu
+- Yu Huang
+- Xiyuan Zhang
+- Bernie Wang
+- Shuai Zhang
+links:
+  paper: https://arxiv.org/abs/2612.15467
+category: systems
+focus: core
+short: MixLoop
+facets:
+  placement: n/a
+  depth_train: fixed
+  kv: per-pass
+tldr:
+  en: Trains separate low-rank adapters for each target recurrence depth and schedules requests by loop with depth-aware memory allocation to serve mixed compute budgets.
+  zh: 按目标循环深度分别训练低秩适配器，逐轮调度请求并按深度分配内存，以服务计算预算各异的请求。
+added: '2026-12-14'

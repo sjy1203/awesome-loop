@@ -1,0 +1,23 @@
+id: '2612.15632'
+tier: radar
+title: When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers
+date: '2026-12-09'
+authors:
+- Ru Wang
+- Gouki Minegishi
+- Yivan Zhang
+- Qi Cao
+- Yutaka Matsuo
+links:
+  paper: https://arxiv.org/abs/2612.15632
+category: understanding
+focus: core
+short: Wait-CS
+facets:
+  placement: whole-stack
+  depth_train: n/a
+  kv: n/a
+tldr:
+  en: Traces failures of deep synthetic composition to drift in operations waiting for inputs. Training waiting states to remain consistent lets a shared block compose far beyond its supervised depth.
+  zh: 将合成任务的深层组合失败追溯到等待输入的操作状态发生漂移。约束等待状态的一致性，使共享块能远超监督深度进行组合。
+added: '2026-12-14'

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "models": {
   "Amr-Hegazy/grt-large-isoflop": {
    "downloads": 18,
@@ -111,7 +111,7 @@
   },
   "Nanbeige/Nanbeige4.2-3B": {
    "downloads": 11238,
-   "likes": 863
+   "likes": 864
   },
   "Nanbeige/Nanbeige4.2-3B-Base": {
    "downloads": 2261,
@@ -259,7 +259,7 @@
   },
   "facebook/loopmap": {
    "downloads": 2715,
-   "likes": 217
+   "likes": 254
   },
   "fengxuyy/LoopMOF": {
    "downloads": 0,
@@ -371,7 +371,7 @@
   },
   "sensenova/SenseNova-Loop-9B": {
    "downloads": 9828,
-   "likes": 660
+   "likes": 661
   },
   "sensenova/SenseNova-Loop-9B-AWQ": {
    "downloads": 1832,
@@ -475,14 +475,14 @@
   },
   "thinkingmachines/Inkling-2-Mini": {
    "downloads": 468384,
-   "likes": 4332
+   "likes": 4395
   },
   "thinkingmachines/TML-d24-varloop-research": {
    "downloads": 16918,
    "likes": 130
   },
   "tomg-group-umd/huginn-0125": {
-   "downloads": 21087,
+   "downloads": 20240,
    "likes": 320
   },
   "tomg-group-umd/huginn_swa_100_10_avg_0.9_merge": {
@@ -490,39 +490,39 @@
    "likes": 0
   },
   "tomg-group-umd/huginn_swa_75_7_ema_0.9_merge": {
-   "downloads": 50,
+   "downloads": 49,
    "likes": 1
   },
   "tomg-group-umd/step-00006144-recurrence_full_512_0": {
-   "downloads": 55,
+   "downloads": 58,
    "likes": 0
   },
   "tomg-group-umd/step-00010752-recurrence_full_512_0": {
-   "downloads": 50,
+   "downloads": 54,
    "likes": 0
   },
   "tomg-group-umd/step-00011904-recurrence_full_512_0": {
-   "downloads": 28,
+   "downloads": 30,
    "likes": 0
   },
   "tomg-group-umd/step-00017920-recurrence_full_512_0": {
-   "downloads": 38,
+   "downloads": 39,
    "likes": 0
   },
   "tomg-group-umd/step-00023808-recurrence_full_512_0": {
-   "downloads": 29,
+   "downloads": 30,
    "likes": 0
   },
   "tomg-group-umd/step-00029824-recurrence_full_512_0": {
-   "downloads": 33,
+   "downloads": 34,
    "likes": 0
   },
   "tomg-group-umd/step-00035840-recurrence_full_512_0": {
-   "downloads": 28,
+   "downloads": 29,
    "likes": 0
   },
   "tomg-group-umd/step-00041728-recurrence_full_512_0": {
-   "downloads": 39,
+   "downloads": 42,
    "likes": 0
   },
   "yhx12/LatentLoop": {
@@ -542,7 +542,7 @@
    "likes": 1
   },
   "zeng123/PonderingPythia-2.8B": {
-   "downloads": 24,
+   "downloads": 23,
    "likes": 1
   },
   "zgcagi/Recurloop-1.3B": {
@@ -550,7 +550,7 @@
    "likes": 3
   },
   "zgcagi/Recurloop-113M": {
-   "downloads": 872,
+   "downloads": 700,
    "likes": 2
   },
   "zgcagi/Recurloop-400M": {
@@ -594,12 +594,12 @@
    "s2_citations": 419
   },
   "1603.08983": {
-   "citations": 1152,
+   "citations": 1153,
    "citations_source": "openalex",
    "hf_upvotes": 2,
    "hn_points": 2,
    "influential": 102,
-   "openalex_citations": 1152,
+   "openalex_citations": 1153,
    "s2_citations": 1058
   },
   "1708.04116": {
@@ -623,7 +623,7 @@
     "University of Toronto",
     "Vector Institute"
    ],
-   "openalex_citations": 8629,
+   "openalex_citations": 8643,
    "s2_citations": 8720
   },
   "1807.03819": {
@@ -702,11 +702,11 @@
     "Carnegie Mellon University",
     "Intel (United States)"
    ],
-   "openalex_citations": 425,
+   "openalex_citations": 426,
    "s2_citations": 1154
   },
   "1909.11942": {
-   "citations": 9135,
+   "citations": 9140,
    "citations_source": "openalex",
    "hf_upvotes": 4,
    "hn_points": 4,
@@ -716,7 +716,7 @@
     "Toyota Technological Institute at Chicago",
     "New York University"
    ],
-   "openalex_citations": 9135,
+   "openalex_citations": 9140,
    "s2_citations": 8088
   },
   "1910.10593": {
@@ -734,7 +734,7 @@
    "s2_citations": 217
   },
   "2002.09402": {
-   "citations": 129,
+   "citations": 130,
    "citations_source": "openalex",
    "hf_upvotes": 0,
    "hn_points": 0,
@@ -743,11 +743,11 @@
     "Meta (United States)",
     "Laboratoire Lorrain de Recherche en Informatique et ses Applications"
    ],
-   "openalex_citations": 129,
+   "openalex_citations": 130,
    "s2_citations": 10
   },
   "2003.12039": {
-   "citations": 5220,
+   "citations": 5237,
    "citations_source": "openalex",
    "hf_upvotes": 1,
    "hn_points": 0,
@@ -755,7 +755,7 @@
    "institutions": [
     "Princeton University"
    ],
-   "openalex_citations": 5220,
+   "openalex_citations": 5237,
    "s2_citations": 4746
   },
   "2006.08591": {
@@ -830,7 +830,7 @@
    "s2_citations": 52
   },
   "2103.03206": {
-   "citations": 2052,
+   "citations": 2057,
    "citations_source": "openalex",
    "hf_upvotes": 2,
    "hn_points": 1,
@@ -839,7 +839,7 @@
     "Google DeepMind (United Kingdom)",
     "University of Oxford"
    ],
-   "openalex_citations": 2052,
+   "openalex_citations": 2057,
    "s2_citations": 1881
   },
   "2103.12803": {
@@ -5590,7 +5590,7 @@
    "hn_points": 0,
    "influential": 0,
    "institutions": [
-    "A. Alikhanyan National Laboratory"
+    "Russian Academy of Sciences"
    ],
    "openalex_citations": 0,
    "s2_citations": 0
@@ -5768,6 +5768,7 @@
   "2610.40325": {
    "citations": 6,
    "citations_source": "semanticscholar",
+   "hf_upvotes": 0,
    "hn_points": 0,
    "influential": 0,
    "institutions": [
@@ -6620,7 +6621,7 @@
   "2611.30844": {
    "citations": 0,
    "citations_source": "semanticscholar",
-   "hf_upvotes": 90,
+   "hf_upvotes": 87,
    "hn_points": 0,
    "influential": 0,
    "openalex_citations": 0,
@@ -6641,7 +6642,7 @@
   "2611.31154": {
    "citations": 0,
    "citations_source": "semanticscholar",
-   "hf_upvotes": 11,
+   "hf_upvotes": 10,
    "hn_points": 0,
    "influential": 0,
    "institutions": [
@@ -6654,6 +6655,7 @@
   "2611.31481": {
    "citations": 0,
    "citations_source": "semanticscholar",
+   "hf_upvotes": 0,
    "hn_points": 0,
    "influential": 0,
    "institutions": [
@@ -7256,7 +7258,7 @@
   "2612.03907": {
    "citations": 0,
    "citations_source": "semanticscholar",
-   "hf_upvotes": 147,
+   "hf_upvotes": 150,
    "hn_points": 4,
    "influential": 0,
    "institutions": [
@@ -7508,7 +7510,7 @@
   "2612.11533": {
    "citations": 0,
    "citations_source": "semanticscholar",
-   "hf_upvotes": 54,
+   "hf_upvotes": 64,
    "hn_points": 0,
    "influential": 0,
    "openalex_citations": 0,
@@ -7517,7 +7519,7 @@
   "2612.11715": {
    "citations": 0,
    "citations_source": "semanticscholar",
-   "hf_upvotes": 3,
+   "hf_upvotes": 4,
    "hn_points": 0,
    "influential": 0,
    "institutions": [
@@ -7591,6 +7593,120 @@
    "openalex_citations": 0,
    "s2_citations": 0
   },
+  "2612.13385": {
+   "citations": 0,
+   "citations_source": "semanticscholar",
+   "hf_upvotes": 7,
+   "hn_points": 0,
+   "influential": 0,
+   "institutions": [
+    "Shanghai Jiao Tong University"
+   ],
+   "openalex_citations": 0,
+   "s2_citations": 0
+  },
+  "2612.14519": {
+   "citations": 0,
+   "citations_source": "semanticscholar",
+   "hn_points": 0,
+   "influential": 0,
+   "institutions": [
+    "Monash University Malaysia",
+    "Monash University",
+    "National Research Council Canada"
+   ],
+   "openalex_citations": 0,
+   "s2_citations": 0
+  },
+  "2612.14712": {
+   "citations": 0,
+   "citations_source": "semanticscholar",
+   "hf_upvotes": 0,
+   "hn_points": 0,
+   "influential": 0,
+   "institutions": [
+    "University of Science and Technology of China",
+    "National University of Singapore"
+   ],
+   "openalex_citations": 0,
+   "s2_citations": 0
+  },
+  "2612.14915": {
+   "citations": 0,
+   "citations_source": "semanticscholar",
+   "hn_points": 0,
+   "influential": 0,
+   "institutions": [
+    "Chengdu University of Technology"
+   ],
+   "openalex_citations": 0,
+   "s2_citations": 0
+  },
+  "2612.15005": {
+   "citations": 0,
+   "citations_source": "semanticscholar",
+   "hn_points": 0,
+   "influential": 0,
+   "institutions": [
+    "Tsinghua University",
+    "Peng Cheng Laboratory"
+   ],
+   "openalex_citations": 0,
+   "s2_citations": 0
+  },
+  "2612.15467": {
+   "citations": 0,
+   "citations_source": "semanticscholar",
+   "hf_upvotes": 5,
+   "hn_points": 0,
+   "influential": 0,
+   "institutions": [
+    "University of Pennsylvania"
+   ],
+   "openalex_citations": 0,
+   "s2_citations": 0
+  },
+  "2612.15632": {
+   "citations": 0,
+   "citations_source": "semanticscholar",
+   "hn_points": 0,
+   "influential": 0,
+   "institutions": [
+    "The University of Tokyo"
+   ],
+   "openalex_citations": 0,
+   "s2_citations": 0
+  },
+  "2612.15928": {
+   "citations": 0,
+   "citations_source": "semanticscholar",
+   "hn_points": 0,
+   "influential": 0,
+   "openalex_citations": 0,
+   "s2_citations": 0
+  },
+  "2612.16395": {
+   "citations": 0,
+   "citations_source": "semanticscholar",
+   "hn_points": 0,
+   "influential": 0,
+   "openalex_citations": 0,
+   "s2_citations": 0
+  },
+  "2612.17080": {
+   "citations": 0,
+   "citations_source": "semanticscholar",
+   "hn_points": 0,
+   "influential": 0,
+   "openalex_citations": 0,
+   "s2_citations": 0
+  },
+  "2612.17704": {
+   "hn_points": 0
+  },
+  "2612.18672": {
+   "hn_points": 0
+  },
   "sensenova-loop-9b": {
    "hn_points": 6
   },
@@ -7603,607 +7719,757 @@
  },
  "repos": {
   "AFARI-Research/LoopDrive": {
+   "created_at": "2026-12-02",
    "pushed_at": "2026-12-07T13:13:34Z",
-   "stars": 61
+   "stars": 63
   },
   "Amartya-Roy/Amartya-Roy-Executing-Causal-Structure-Learning-with-Linear-Attention-Transformers": {
+   "created_at": "2026-10-04",
    "pushed_at": "2026-10-04T13:40:56Z",
    "stars": 0
   },
   "Aur-Shalev-Merin/lost-gradient-looped-transformers": {
+   "created_at": "2026-10-20",
    "pushed_at": "2026-11-17T04:18:10Z",
    "stars": 0
   },
   "Aur-Shalev-Merin/present-but-hard-to-read": {
+   "created_at": "2026-10-20",
    "pushed_at": "2026-11-16T19:26:10Z",
    "stars": 0
   },
   "Batorskq/MACRO": {
+   "created_at": "2026-08-06",
    "pushed_at": "2026-08-06T09:46:05Z",
    "stars": 4
   },
   "COMP6258-Reproducibility-Challenge/CoTFormer": {
+   "created_at": "2026-02-26",
    "pushed_at": "2026-07-09T16:24:13Z",
    "stars": 1
   },
   "COMPiLELab/SubDEQ": {
+   "created_at": "2024-05-29",
    "pushed_at": "2026-09-27T19:35:36Z",
    "stars": 2
   },
   "CognacS/tag-cat": {
+   "created_at": "2022-05-09",
    "pushed_at": "2022-08-19T07:02:28Z",
    "stars": 0
   },
   "DATEXIS/RE-PoLar": {
+   "created_at": "2026-09-21",
    "pushed_at": "2026-11-19T15:37:21Z",
    "stars": 9
   },
   "DocZbs/ShallowTraining": {
+   "created_at": "2026-11-30",
    "pushed_at": "2026-12-13T12:43:23Z",
    "stars": 4
   },
   "Elpmis117/LoopRec": {
+   "created_at": "2026-10-04",
    "pushed_at": "2026-10-04T08:49:58Z",
    "stars": 2
   },
   "EricQiu6/MoRE": {
+   "created_at": "2026-07-30",
    "pushed_at": "2026-09-24T19:17:55Z",
    "stars": 1
   },
   "GVCLab/TinyLoop": {
+   "created_at": "2026-11-30",
    "pushed_at": "2026-12-08T08:32:10Z",
    "stars": 8
   },
   "HorizonRobotics/LoFT": {
-   "pushed_at": "2026-12-09T09:32:53Z",
-   "stars": 7
+   "created_at": "2026-11-19",
+   "pushed_at": "2026-12-14T03:20:46Z",
+   "stars": 9
   },
   "IQuestLab/IQuest-Coder-V1": {
+   "created_at": "2025-12-31",
    "pushed_at": "2026-03-02T11:58:44Z",
    "stars": 1392
   },
   "IVIPLab/LBNet": {
+   "created_at": "2022-05-12",
    "pushed_at": "2022-07-26T15:20:48Z",
    "stars": 24
   },
   "Inception3D/LoopViM": {
+   "created_at": "2026-12-07",
    "pushed_at": "2026-12-08T08:37:17Z",
-   "stars": 96
+   "stars": 98
   },
   "IndigoPurple/DEQSCI": {
+   "created_at": "2022-12-01",
    "pushed_at": "2023-07-09T06:37:45Z",
    "stars": 43
   },
   "Intellindust-AI-Lab/LoopDVR": {
+   "created_at": "2026-11-19",
    "pushed_at": "2026-12-12T05:24:30Z",
    "stars": 69
   },
   "JRC1995/InvestigatingRecurrentTransformers": {
+   "created_at": "2024-09-03",
    "pushed_at": "2024-09-03T02:19:01Z",
    "stars": 2
   },
   "JinLi711/3DProteinPrediction": {
+   "created_at": "2019-06-20",
    "pushed_at": "2020-07-28T23:02:18Z",
    "stars": 8
   },
   "JoeyMonki/Fast-and-Slow-Thinking-in-AI": {
+   "created_at": "2026-12-02",
    "pushed_at": "2026-12-02T09:40:07Z",
    "stars": 0
   },
   "KevinC2015/RecScale": {
+   "created_at": "2026-10-21",
    "pushed_at": "2026-10-26T17:43:50Z",
    "stars": 0
   },
   "Kishon-zzx/LoopQuant": {
+   "created_at": "2026-09-24",
    "pushed_at": "2026-10-21T07:42:09Z",
    "stars": 4
   },
   "LUMIA-Group/Dual-Slot": {},
   "LUMIA-Group/P2N": {
+   "created_at": "2026-10-05",
    "pushed_at": "2026-10-05T04:16:42Z",
    "stars": 4
   },
   "LUMIA-Group/PonderLM-2": {
+   "created_at": "2025-10-16",
    "pushed_at": "2026-05-06T10:56:18Z",
    "stars": 19
   },
   "LUMIA-Group/PonderingLM": {
+   "created_at": "2025-05-28",
    "pushed_at": "2025-07-21T08:16:31Z",
    "stars": 29
   },
   "LivingFutureLab/MeSH": {
+   "created_at": "2026-02-09",
    "pushed_at": "2026-02-09T07:49:41Z",
    "stars": 8
   },
   "Looped-WAM/Looped-WAM": {
+   "created_at": "2026-11-25",
    "pushed_at": "2026-12-03T12:41:26Z",
    "stars": 0
   },
   "MFHChehade/loop-opf": {
+   "created_at": "2026-11-17",
    "pushed_at": "2026-11-18T01:34:21Z",
    "stars": 0
   },
   "Machine-learning-and-complex-systems/Towards-One-Loop-Inference-for-Looped-Language-Models": {},
   "MaximeILL/GAR": {
+   "created_at": "2026-10-26",
    "pushed_at": "2026-11-05T03:35:27Z",
    "stars": 0
   },
   "MisakiTaro0414/floodgates": {
+   "created_at": "2026-11-25",
    "pushed_at": "2026-11-26T08:33:03Z",
-   "stars": 46
+   "stars": 47
   },
   "Muuzzziiy/cql-handoff": {
+   "created_at": "2026-10-25",
    "pushed_at": "2026-10-28T22:50:38Z",
    "stars": 2
   },
   "NUS-HPC-AI-Lab/LoopRes": {
+   "created_at": "2026-11-23",
    "pushed_at": "2026-12-08T05:52:37Z",
    "stars": 120
   },
   "NUS-HPC-AI-Lab/loop-dropout": {
+   "created_at": "2026-10-02",
    "pushed_at": "2026-10-02T14:06:39Z",
    "stars": 15
   },
   "OneBoxCream/DyLoMo-DiT": {
+   "created_at": "2026-11-18",
    "pushed_at": "2026-11-29T02:42:57Z",
-   "stars": 249
+   "stars": 262
   },
   "OoDBag/Latent_recurrent_transformer": {
+   "created_at": "2026-07-17",
    "pushed_at": "2026-09-19T06:36:23Z",
    "stars": 59
   },
   "OpenLAIR/lev": {
+   "created_at": "2026-10-14",
    "pushed_at": "2026-12-10T00:49:15Z",
    "stars": 30
   },
   "OpenSenseNova/Looped-DiT": {
+   "created_at": "2026-09-29",
    "pushed_at": "2026-10-30T04:33:41Z",
    "stars": 127
   },
   "OpenSenseNova/SenseNova-Loop": {
+   "created_at": "2026-10-29",
    "pushed_at": "2026-12-02T11:03:13Z",
    "stars": 372
   },
   "Prefrontal-AI/CRAM": {
+   "created_at": "2026-11-12",
    "pushed_at": "2026-11-13T17:54:06Z",
-   "stars": 67
+   "stars": 68
   },
   "RightNow-AI/Memoir": {
+   "created_at": "2026-07-22",
    "pushed_at": "2026-09-18T00:06:28Z",
    "stars": 16
   },
   "RightNow-AI/ouroboros": {
+   "created_at": "2026-04-02",
    "pushed_at": "2026-04-02T13:43:46Z",
    "stars": 37
   },
   "Rituraj003/readout-blind-spot": {
+   "created_at": "2026-05-18",
    "pushed_at": "2026-09-15T05:29:42Z",
    "stars": 0
   },
   "RodkinIvan/associative-recurrent-memory-transformer": {
+   "created_at": "2023-08-20",
    "pushed_at": "2026-08-14T23:45:28Z",
    "stars": 67
   },
   "SR-A-W/how-to-loop-moe": {
+   "created_at": "2026-09-28",
    "pushed_at": "2026-10-03T16:22:02Z",
    "stars": 6
   },
   "SakanaAI/DiffusionBlocks": {
+   "created_at": "2025-09-17",
    "pushed_at": "2026-02-18T04:51:27Z",
    "stars": 327
   },
   "SamsungSAILMontreal/TinyRecursiveModels": {
+   "created_at": "2025-10-07",
    "pushed_at": "2026-04-01T00:50:39Z",
-   "stars": 6538
+   "stars": 6537
   },
   "Shameless0817/Loopy-review": {},
   "Survivor613/BabyLM-2026": {
+   "created_at": "2026-05-27",
    "pushed_at": "2026-05-27T10:35:11Z",
    "stars": 2
   },
   "Thrillcrazyer/LoopUS": {
+   "created_at": "2026-05-06",
    "pushed_at": "2026-10-13T07:27:42Z",
    "stars": 19
   },
   "Tier-Flow/LoopVL": {
+   "created_at": "2026-10-01",
    "pushed_at": "2026-10-12T04:27:40Z",
    "stars": 256
   },
   "UW-Madison-Lee-Lab/looped-tf": {
+   "created_at": "2024-07-30",
    "pushed_at": "2025-04-30T00:37:56Z",
    "stars": 15
   },
   "UbiquantAI/URM": {
+   "created_at": "2025-12-16",
    "pushed_at": "2026-01-15T14:48:52Z",
    "stars": 140
   },
   "Visionary-Laboratory/LoopVGGT": {
+   "created_at": "2026-11-22",
    "pushed_at": "2026-12-02T10:01:09Z",
-   "stars": 48
+   "stars": 52
   },
   "VykosMolt/Branching-Looped-Transformer": {
+   "created_at": "2026-06-05",
    "pushed_at": "2026-11-08T20:11:01Z",
    "stars": 3
   },
   "VykosMolt/Hidden-State-Evaluator": {
+   "created_at": "2026-03-22",
    "pushed_at": "2026-11-10T21:56:01Z",
    "stars": 3
   },
   "WenjieShu/LoopViT": {
+   "created_at": "2026-02-01",
    "pushed_at": "2026-02-04T04:19:51Z",
-   "stars": 61
+   "stars": 62
   },
   "WinterCCC/Distill-to-Loop": {
+   "created_at": "2026-11-22",
    "pushed_at": "2026-11-29T23:02:23Z",
    "stars": 11
   },
   "Xalp/LateComer": {
+   "created_at": "2026-10-28",
    "pushed_at": "2026-11-19T09:38:49Z",
    "stars": 4
   },
   "YC-Liang/DRT": {
+   "created_at": "2022-04-19",
    "pushed_at": "2023-05-16T00:27:10Z",
    "stars": 34
   },
   "YuMingQian1234/T-LoopFormer": {
+   "created_at": "2026-09-12",
    "pushed_at": "2026-09-28T13:58:06Z",
    "stars": 4
   },
   "Yuki-Ots/ReLaDrift": {
+   "created_at": "2026-10-15",
    "pushed_at": "2026-10-21T16:32:13Z",
    "stars": 0
   },
   "ZihanWang314/coe": {
+   "created_at": "2025-02-25",
    "pushed_at": "2025-11-04T14:49:21Z",
    "stars": 232
   },
   "akhljndl/smollm": {
+   "created_at": "2026-04-26",
    "pushed_at": "2026-05-27T18:16:29Z",
    "stars": 4
   },
   "aks2203/easy-to-hard": {
+   "created_at": "2021-06-07",
    "pushed_at": "2022-03-01T15:21:53Z",
    "stars": 61
   },
   "alexiglad/ebt": {
+   "created_at": "2025-06-26",
    "pushed_at": "2026-04-21T00:53:47Z",
    "stars": 669
   },
   "amazon-science/ALoDLM": {
+   "created_at": "2026-10-02",
    "pushed_at": "2026-10-08T19:49:33Z",
    "stars": 60
   },
   "amirbalef/is_one_layer_enough": {
+   "created_at": "2026-05-07",
    "pushed_at": "2026-12-07T11:42:39Z",
    "stars": 15
   },
   "andreamiele/fp-mgm": {
+   "created_at": "2026-05-26",
    "pushed_at": "2026-07-27T09:46:38Z",
    "stars": 6
   },
   "ant-8/Layer-Recurrent-Transformers": {
+   "created_at": "2025-04-21",
    "pushed_at": "2025-08-05T09:53:36Z",
    "stars": 7
   },
   "arahmani1/library-of-layers": {
+   "created_at": "2026-10-31",
    "pushed_at": "2026-11-03T12:44:33Z",
    "stars": 24
   },
   "arberzela/sfprm": {
+   "created_at": "2026-10-20",
    "pushed_at": "2026-10-20T12:56:50Z",
    "stars": 10
   },
   "armenjeddi/loopformer": {
+   "created_at": "2026-02-06",
    "pushed_at": "2026-03-28T15:18:39Z",
    "stars": 78
   },
   "artitw/tensor2tensor": {
+   "created_at": "2018-11-19",
    "pushed_at": "2019-02-13T02:23:43Z",
    "stars": 2
   },
   "camail-official/LoopedActor": {
+   "created_at": "2026-09-28",
    "pushed_at": "2026-09-28T12:06:43Z",
    "stars": 8
   },
   "camail-official/Quotient_Recurrent_Reasoner_QRR": {
+   "created_at": "2026-10-09",
    "pushed_at": "2026-10-09T13:27:55Z",
    "stars": 8
   },
   "ccapps42/CART": {
+   "created_at": "2026-05-01",
    "pushed_at": "2026-06-02T11:30:03Z",
    "stars": 1
   },
   "chandar-lab/AMPLIFY": {
+   "created_at": "2024-09-19",
    "pushed_at": "2026-10-29T17:31:13Z",
    "stars": 137
   },
   "che-shr-cat/utm-jax": {
+   "created_at": "2026-04-23",
    "pushed_at": "2026-05-12T19:22:39Z",
    "stars": 13
   },
   "clojure-finance/mythjure": {
+   "created_at": "2026-07-02",
    "pushed_at": "2026-10-28T14:44:20Z",
    "stars": 1
   },
   "creator-xi/SelfMorph": {
+   "created_at": "2026-10-27",
    "pushed_at": "2026-11-03T09:07:32Z",
    "stars": 2
   },
   "czl-david/latent-recurrent-thoughts": {
+   "created_at": "2026-08-28",
    "pushed_at": "2026-09-24T04:28:07Z",
    "stars": 5
   },
   "datamllab/LoopTitan": {
+   "created_at": "2026-10-27",
    "pushed_at": "2026-12-03T07:52:25Z",
-   "stars": 345
+   "stars": 353
   },
   "ddshif/TALA": {
+   "created_at": "2026-11-29",
    "pushed_at": "2026-12-11T06:07:02Z",
    "stars": 12
   },
   "digiLab-ai/bigr": {
+   "created_at": "2026-11-06",
    "pushed_at": "2026-11-11T10:48:59Z",
    "stars": 1
   },
   "dortirosh1/LIFT": {
+   "created_at": "2026-09-29",
    "pushed_at": "2026-09-29T10:03:07Z",
    "stars": 2
   },
   "dr-faustus/fp-rnn": {
+   "created_at": "2025-10-23",
    "pushed_at": "2025-12-08T22:16:24Z",
    "stars": 4
   },
   "epfml/looped-moe": {
+   "created_at": "2026-06-07",
    "pushed_at": "2026-06-16T08:45:48Z",
    "stars": 15
   },
   "facebookresearch/MobileLLM": {
+   "created_at": "2024-07-09",
    "pushed_at": "2026-12-01T21:36:17Z",
    "stars": 1474
   },
   "facebookresearch/coconut": {
+   "created_at": "2025-01-15",
    "pushed_at": "2026-07-02T08:17:30Z",
    "stars": 1766
   },
   "facebookresearch/loopmap": {
+   "created_at": "2026-12-04",
    "pushed_at": "2026-12-11T14:59:26Z",
-   "stars": 645
+   "stars": 677
   },
   "fengxuyy/LoopMOF": {
+   "created_at": "2026-11-17",
    "pushed_at": "2026-12-07T04:40:36Z",
    "stars": 2
   },
   "feufhd/LoopSight": {
+   "created_at": "2026-10-07",
    "pushed_at": "2026-12-10T14:33:51Z",
    "stars": 1
   },
   "fmarrabal/miuracognitive": {
+   "created_at": "2026-08-23",
    "pushed_at": "2026-08-30T21:44:28Z",
    "stars": 0
   },
   "gkaissis/step-decomposed-influence-oss": {
+   "created_at": "2026-02-08",
    "pushed_at": "2026-02-11T06:46:25Z",
    "stars": 5
   },
   "google-deepmind/alta": {
+   "created_at": "2024-10-10",
    "pushed_at": "2025-09-22T19:24:10Z",
    "stars": 35
   },
   "google-research/ALBERT": {
+   "created_at": "2019-11-26",
    "pushed_at": "2023-04-14T18:02:55Z",
    "stars": 3276
   },
   "gooogleshanghai/reflux": {
+   "created_at": "2026-09-26",
    "pushed_at": "2026-09-28T05:36:35Z",
    "stars": 3
   },
   "guillaume-osmo/autosearch-mlx": {},
   "haiquanlu/LoopMax": {
+   "created_at": "2026-12-04",
    "pushed_at": "2026-12-11T05:21:58Z",
-   "stars": 87
+   "stars": 88
   },
   "hed-ucas/LOOM": {
+   "created_at": "2026-10-05",
    "pushed_at": "2026-10-05T05:21:21Z",
    "stars": 13
   },
   "helblazer811/Flow-Reasoning-Models": {
+   "created_at": "2026-09-01",
    "pushed_at": "2026-10-18T18:16:43Z",
    "stars": 85
   },
   "hhchen1105/Depth-Recurrent-Transformer": {
+   "created_at": "2026-09-02",
    "pushed_at": "2026-09-15T05:22:20Z",
    "stars": 0
   },
   "hoeng4/LoopCD": {
+   "created_at": "2026-08-31",
    "pushed_at": "2026-10-16T08:01:44Z",
    "stars": 9
   },
   "howardheaton/fixed_point_networks": {
+   "created_at": "2021-01-19",
    "pushed_at": "2021-12-07T19:42:48Z",
    "stars": 42
   },
   "huawei-noah/noah-research": {
+   "created_at": "2020-06-17",
    "pushed_at": "2026-10-23T12:28:05Z",
-   "stars": 1017
+   "stars": 1018
   },
   "hustvl/MoLT": {
+   "created_at": "2026-11-25",
    "pushed_at": "2026-12-04T08:24:37Z",
    "stars": 185
   },
   "hym97/LoopMR": {
+   "created_at": "2026-11-10",
    "pushed_at": "2026-11-13T02:04:36Z",
-   "stars": 1
+   "stars": 2
   },
   "ifm-ai/LoRM": {
+   "created_at": "2026-11-12",
    "pushed_at": "2026-12-06T01:27:42Z",
    "stars": 30
   },
   "ifm-ai/xllm-loop": {
+   "created_at": "2026-09-28",
    "pushed_at": "2026-10-21T19:34:08Z",
    "stars": 71
   },
   "iiduka-researches/Lipschitz_mdeq": {
+   "created_at": "2026-01-23",
    "pushed_at": "2026-01-23T12:39:14Z",
    "stars": 0
   },
   "izaznov/causal-latent-workspace-transformer": {
+   "created_at": "2026-09-29",
    "pushed_at": "2026-10-19T03:09:48Z",
    "stars": 1
   },
   "jacobfa/Attractor": {
+   "created_at": "2026-05-11",
    "pushed_at": "2026-05-20T17:37:10Z",
    "stars": 32
   },
   "jialiang19/looped-transformer-mechanism-lengthGen": {
+   "created_at": "2026-09-26",
    "pushed_at": "2026-09-26T18:08:40Z",
    "stars": 0
   },
   "jlognn/depth-recurrent-convergence": {
+   "created_at": "2026-07-15",
    "pushed_at": "2026-07-15T21:09:21Z",
    "stars": 1
   },
   "joaodsmarques/recurrencehelpsegmentation": {
+   "created_at": "2026-11-02",
    "pushed_at": "2026-11-11T18:16:36Z",
    "stars": 2
   },
   "johnhalloran321/Nanbeige4.2-3B-mps-fix": {
+   "created_at": "2026-08-12",
    "pushed_at": "2026-08-17T16:50:35Z",
    "stars": 1
   },
   "jonathanlys01/looped-transformer": {
+   "created_at": "2025-06-05",
    "pushed_at": "2026-02-19T12:38:00Z",
    "stars": 0
   },
   "jonwill8/RLTT": {
+   "created_at": "2025-12-05",
    "pushed_at": "2026-05-26T20:06:12Z",
    "stars": 21
   },
   "joyjeet-singh/lazy-identity-deq": {
+   "created_at": "2026-07-10",
    "pushed_at": "2026-07-14T16:46:11Z",
    "stars": 0
   },
   "juchengshen/air": {
+   "created_at": "2026-05-09",
    "pushed_at": "2026-10-29T04:27:05Z",
    "stars": 2
   },
   "kevin671/cot-vs-loop": {
+   "created_at": "2025-03-14",
    "pushed_at": "2026-05-12T12:01:38Z",
    "stars": 10
   },
   "kschwethelm/continuous-depth-batching": {
+   "created_at": "2026-08-11",
    "pushed_at": "2026-11-27T15:07:15Z",
    "stars": 9
   },
   "kschwethelm/looped-lm-scaling": {
+   "created_at": "2026-04-23",
    "pushed_at": "2026-10-30T10:29:03Z",
    "stars": 13
   },
   "kvoyager/gatedloop-transformer": {
+   "created_at": "2026-11-24",
    "pushed_at": "2026-11-24T17:42:18Z",
    "stars": 0
   },
   "leiay/looped_transformer": {
+   "created_at": "2023-12-12",
    "pushed_at": "2023-12-12T05:10:05Z",
    "stars": 75
   },
   "leo-lj-zhu/jello-code": {
+   "created_at": "2026-12-05",
    "pushed_at": "2026-12-08T04:18:54Z",
    "stars": 1
   },
   "lernex/dromos": {
+   "created_at": "2026-10-24",
    "pushed_at": "2026-12-09T05:36:58Z",
    "stars": 0
   },
   "locuslab/deq": {
+   "created_at": "2019-08-06",
    "pushed_at": "2022-07-04T02:25:25Z",
    "stars": 814
   },
   "locuslab/eqr": {
+   "created_at": "2026-05-20",
    "pushed_at": "2026-09-14T06:45:23Z",
    "stars": 62
   },
   "locuslab/mdeq": {
+   "created_at": "2020-06-10",
    "pushed_at": "2021-06-29T07:35:05Z",
    "stars": 238
   },
   "locuslab/monotone_op_net": {
+   "created_at": "2020-06-14",
    "pushed_at": "2020-06-22T22:35:42Z",
    "stars": 54
   },
   "locuslab/trellisnet": {
+   "created_at": "2018-10-15",
    "pushed_at": "2019-08-20T20:35:32Z",
    "stars": 473
   },
   "lonewolf15116/lookahead-halting": {
+   "created_at": "2026-10-20",
    "pushed_at": "2026-12-11T02:56:02Z",
    "stars": 0
   },
   "loopxDINO/loopxDINO": {},
   "lxi01766/Scaling-Looped-MoE-Language-Models-under-Matched-Budgets-Information-Flow-and-Parameter-Allocation": {
+   "created_at": "2026-11-25",
    "pushed_at": "2026-12-01T08:58:39Z",
    "stars": 2
   },
   "machelreid/subformer": {
+   "created_at": "2020-12-24",
    "pushed_at": "2021-09-01T01:04:49Z",
    "stars": 16
   },
   "magnus-sesodia/insidetheloop": {
+   "created_at": "2026-05-07",
    "pushed_at": "2026-11-04T12:45:12Z",
    "stars": 1
   },
   "mcleish7/retrofitting-recurrence": {
+   "created_at": "2025-11-09",
    "pushed_at": "2025-11-11T13:06:45Z",
    "stars": 74
   },
   "mdgspace/Think-Deep-Speak-Once-ReLIT": {
+   "created_at": "2026-02-05",
    "pushed_at": "2026-02-05T20:03:35Z",
    "stars": 3
   },
   "michigan-traffic-lab/LoopT3": {
+   "created_at": "2026-12-02",
    "pushed_at": "2026-12-07T02:53:03Z",
    "stars": 0
   },
   "microsoft/implicit_languagemodels": {
+   "created_at": "2025-04-03",
    "pushed_at": "2026-08-14T16:51:31Z",
    "stars": 9
   },
   "mkturkcan/Loom": {
+   "created_at": "2026-03-19",
    "pushed_at": "2026-04-13T01:59:11Z",
    "stars": 7
   },
   "mpuu00001/LA-Sign": {
+   "created_at": "2026-04-03",
    "pushed_at": "2026-04-07T06:51:32Z",
    "stars": 2
   },
   "mscheong01/LoopVQ": {
+   "created_at": "2026-10-29",
    "pushed_at": "2026-11-11T05:42:13Z",
    "stars": 4
   },
   "myboker/concertina": {
+   "created_at": "2026-11-11",
    "pushed_at": "2026-12-10T07:06:55Z",
-   "stars": 18
+   "stars": 23
   },
   "ngocdaobao/A-Literature-Review-of-Looped-Transformers": {
+   "created_at": "2026-09-09",
    "pushed_at": "2026-12-01T04:54:20Z",
    "stars": 133
   },
   "nilskiKonjIzDunava/fprm": {
+   "created_at": "2026-06-11",
    "pushed_at": "2026-11-08T17:35:54Z",
    "stars": 37
   },
   "njuyxw/STARS": {
+   "created_at": "2026-05-14",
    "pushed_at": "2026-05-14T12:31:23Z",
    "stars": 13
   },
   "nlpie-research/MiniALBERT": {
+   "created_at": "2022-10-06",
    "pushed_at": "2024-03-26T17:48:46Z",
    "stars": 7
   },
   "parameterlab/dr-llm": {
+   "created_at": "2025-10-03",
    "pushed_at": "2026-04-24T20:56:14Z",
    "stars": 62
   },
   "pauliusrauba/autoregressive-TRM": {
+   "created_at": "2026-03-08",
    "pushed_at": "2026-03-09T07:32:43Z",
    "stars": 5
   },
@@ -8212,179 +8478,223 @@
    "stars": 16
   },
   "primecalibre-research/ltg-replication-receipts": {
+   "created_at": "2026-08-03",
    "pushed_at": "2026-08-18T05:53:33Z",
    "stars": 0
   },
   "princeton-vl/RAFT": {
+   "created_at": "2020-03-27",
    "pushed_at": "2025-08-24T23:34:28Z",
    "stars": 4131
   },
   "qifanyu/RELAY": {
+   "created_at": "2025-02-11",
    "pushed_at": "2026-03-20T02:58:15Z",
    "stars": 7
   },
   "qlabs-eng/scaling-exponents": {
+   "created_at": "2026-09-15",
    "pushed_at": "2026-10-18T02:26:49Z",
    "stars": 23
   },
   "raymin0223/mixture_of_recursions": {
+   "created_at": "2025-06-16",
    "pushed_at": "2026-09-19T16:40:15Z",
    "stars": 664
   },
   "rd-vla/rd-vla": {
+   "created_at": "2026-02-10",
    "pushed_at": "2026-03-12T18:33:59Z",
    "stars": 57
   },
   "rel-int/CircularEP": {
+   "created_at": "2026-11-19",
    "pushed_at": "2026-11-23T10:52:18Z",
    "stars": 14
   },
   "robertcsordas/moeut": {
+   "created_at": "2024-05-25",
    "pushed_at": "2024-08-18T17:25:41Z",
    "stars": 93
   },
   "robertcsordas/ndr": {
+   "created_at": "2021-10-07",
    "pushed_at": "2025-06-11T11:39:41Z",
    "stars": 34
   },
   "robertcsordas/transformer_generalization": {
+   "created_at": "2021-08-25",
    "pushed_at": "2022-12-16T13:10:07Z",
    "stars": 65
   },
   "rtqichen/torchdiffeq": {
+   "created_at": "2018-11-14",
    "pushed_at": "2025-04-04T01:06:00Z",
    "stars": 6504
   },
   "ruhai-lin/MixerLoop": {
+   "created_at": "2026-07-23",
    "pushed_at": "2026-09-30T22:32:59Z",
    "stars": 1
   },
   "saki-ciallo/REIMU-SDD": {
+   "created_at": "2026-08-01",
    "pushed_at": "2026-09-05T12:21:17Z",
    "stars": 1
   },
   "sandyresearch/parcae": {
+   "created_at": "2026-02-10",
    "pushed_at": "2026-10-23T17:27:59Z",
    "stars": 196
   },
   "sangin-lee/sr-vit": {},
   "sapientinc/HRM": {
+   "created_at": "2025-07-09",
    "pushed_at": "2026-03-31T23:08:31Z",
    "stars": 12675
   },
   "sapientinc/HRM-Text": {
+   "created_at": "2026-05-18",
    "pushed_at": "2026-09-21T21:24:01Z",
    "stars": 2436
   },
   "schneiderkamplab/HRM-Text": {
+   "created_at": "2026-05-20",
    "pushed_at": "2026-12-12T19:22:53Z",
    "stars": 12
   },
   "seal-rg/recurrent-pretraining": {
+   "created_at": "2025-02-07",
    "pushed_at": "2025-12-29T10:31:27Z",
    "stars": 1010
   },
   "serdardoesml/recursive-lm": {
+   "created_at": "2025-11-28",
    "pushed_at": "2026-05-22T20:13:57Z",
    "stars": 3
   },
   "shawntan/SUT": {
+   "created_at": "2023-10-20",
    "pushed_at": "2023-10-23T16:19:52Z",
    "stars": 20
   },
   "shu195/QuatTucker-ZigZagGPT": {
+   "created_at": "2026-11-21",
    "pushed_at": "2026-11-26T04:56:39Z",
    "stars": 0
   },
   "sibyllema/attention_universality": {
+   "created_at": "2026-09-29",
    "pushed_at": "2026-09-29T14:24:58Z",
    "stars": 0
   },
   "summerbro-hhj/wavefront-decoding": {
+   "created_at": "2026-06-15",
    "pushed_at": "2026-09-26T09:49:43Z",
    "stars": 4
   },
   "szq0214/SReT": {
+   "created_at": "2021-11-09",
    "pushed_at": "2022-09-06T15:03:54Z",
    "stars": 68
   },
   "tbn5pj/WISE_code": {
+   "created_at": "2026-09-23",
    "pushed_at": "2026-10-04T22:02:34Z",
    "stars": 5
   },
   "thu-nics/TaH": {
+   "created_at": "2025-10-16",
    "pushed_at": "2026-10-09T05:37:29Z",
    "stars": 124
   },
   "tianyi-lab/PoLar": {
+   "created_at": "2026-05-26",
    "pushed_at": "2026-09-28T20:09:18Z",
    "stars": 53
   },
   "tmpethick/sparrow": {
+   "created_at": "2026-11-24",
    "pushed_at": "2026-11-25T09:17:49Z",
    "stars": 0
   },
   "ubc-vision/solv3r": {
+   "created_at": "2026-11-02",
    "pushed_at": "2026-11-24T21:06:52Z",
-   "stars": 366
+   "stars": 369
   },
   "uf-hobi-informatics-lab/Med-Flan": {
+   "created_at": "2026-10-05",
    "pushed_at": "2026-10-22T14:44:28Z",
    "stars": 0
   },
   "vibe-hust/elp_code": {
+   "created_at": "2026-11-25",
    "pushed_at": "2026-12-11T06:20:57Z",
    "stars": 1
   },
   "wenquanlu/huginn-latent-cot": {
+   "created_at": "2025-04-13",
    "pushed_at": "2026-08-19T01:46:50Z",
    "stars": 22
   },
   "whucs21Mzy/loopahead": {
+   "created_at": "2026-09-22",
    "pushed_at": "2026-12-07T20:04:49Z",
    "stars": 1
   },
   "wjjpku/howloop": {
+   "created_at": "2026-09-25",
    "pushed_at": "2026-10-01T05:01:11Z",
    "stars": 5
   },
   "wuycM/Lobals": {
+   "created_at": "2026-05-25",
    "pushed_at": "2026-06-25T17:49:56Z",
    "stars": 0
   },
   "wwillchen/ebr": {
+   "created_at": "2026-10-29",
    "pushed_at": "2026-11-19T01:43:06Z",
    "stars": 99
   },
   "wwwwwwwwz/DenoisingRecursionModels": {
+   "created_at": "2026-04-17",
    "pushed_at": "2026-06-04T21:03:06Z",
    "stars": 8
   },
   "xidulu/Full-bandwidth-transformer": {
+   "created_at": "2026-08-17",
    "pushed_at": "2026-10-03T15:20:22Z",
    "stars": 25
   },
   "xrhan/AdaLoop": {
+   "created_at": "2026-10-31",
    "pushed_at": "2026-11-04T16:29:09Z",
    "stars": 12
   },
   "yancyou/Loopback": {
+   "created_at": "2026-11-08",
    "pushed_at": "2026-11-13T02:46:05Z",
    "stars": 23
   },
   "yifanzhang-pro/recurrent-looped-tranformer": {
+   "created_at": "2026-09-12",
    "pushed_at": "2026-12-07T19:07:25Z",
    "stars": 1165
   },
   "yingfan-bot/lotus": {
+   "created_at": "2026-06-29",
    "pushed_at": "2026-07-20T20:04:38Z",
    "stars": 58
   },
   "zgcagi/Recurloop": {
+   "created_at": "2026-11-26",
    "pushed_at": "2026-12-05T05:47:56Z",
    "stars": 111
   },
   "zhenyi4/codi": {
+   "created_at": "2025-06-04",
    "pushed_at": "2025-12-15T14:48:57Z",
    "stars": 114
   }

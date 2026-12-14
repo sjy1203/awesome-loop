@@ -2,27 +2,27 @@
 
 > Looped and recurrent-depth language models. Each deep card records the loop layout, what the main comparison holds fixed, the paper's results with table or figure references, and caveats taken from the paper. All numbers are author-reported; nothing is converted or extrapolated. Comparison keys: params = unique parameters, active-params = active parameters, flops = training FLOPs, kv = KV cache per token, tokens = training tokens, depth = executed layers per token, wallclock = wall-clock time.
 
-## Trending: core papers released in the last 30 days (2026-12-13)
+## Trending: core papers released in the last 30 days (2026-12-14)
 
 Ranked by likes plus GitHub stars per day since release. Core = looped or recurrent-depth Transformer language models (field `focus` in papers.json); related papers are not ranked.
 
-- [Introducing Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/): 259 per day; released 2026-11-20; likes 5955, stars 0.
-- [SenseNova-Loop-9B: Deeper Computation with Fewer Parameters](https://huggingface.co/sensenova/SenseNova-Loop-9B): 60.0 per day; released 2026-11-17; likes 1189, stars 372.
-- [GLM-5.4: Toward Generalized Coding with Our First Loop Transformer](https://z.ai/blog/glm-5.4): 59.5 per day; released 2026-11-23; likes 1191, stars 0.
-- [LoopMax: Aggressive Speculative Decoding for Looped Transformers](https://arxiv.org/abs/2612.11533): 26.2 per day; released 2026-12-07; likes 70, stars 87.
-- [LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?](https://arxiv.org/abs/2611.34821): 25.6 per day; released 2026-11-25; likes 115, stars 345.
-- [Recurloop Transformer: Superposition Across Depth and Tokens](https://arxiv.org/abs/2612.03907): 24.6 per day; released 2026-12-02; likes 160, stars 111.
-- [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923): 15.7 per day; released 2026-11-25; likes 97, stars 185.
-- [Looped Models are Fast Multi-Token Predictors](https://arxiv.org/abs/2611.33896): 10.9 per day; released 2026-11-25; likes 150, stars 46.
-- [Looped Transformers: Architecture, Training, and Inference](https://arxiv.org/abs/2611.35712): 7.8 per day; released 2026-11-26; likes 0, stars 133.
-- [Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals](https://arxiv.org/abs/2611.31094): 7.7 per day; released 2026-11-23; likes 33, stars 120.
+- [Introducing Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/): 251 per day; released 2026-11-20; likes 6018, stars 0.
+- [SenseNova-Loop-9B: Deeper Computation with Fewer Parameters](https://huggingface.co/sensenova/SenseNova-Loop-9B): 57.9 per day; released 2026-11-17; likes 1190, stars 372.
+- [GLM-5.4: Toward Generalized Coding with Our First Loop Transformer](https://z.ai/blog/glm-5.4): 56.7 per day; released 2026-11-23; likes 1191, stars 0.
+- [LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?](https://arxiv.org/abs/2611.34821): 24.6 per day; released 2026-11-25; likes 115, stars 353.
+- [LoopMax: Aggressive Speculative Decoding for Looped Transformers](https://arxiv.org/abs/2612.11533): 24.0 per day; released 2026-12-07; likes 80, stars 88.
+- [Recurloop Transformer: Superposition Across Depth and Tokens](https://arxiv.org/abs/2612.03907): 22.8 per day; released 2026-12-02; likes 163, stars 111.
+- [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923): 14.8 per day; released 2026-11-25; likes 97, stars 185.
+- [Looped Models are Fast Multi-Token Predictors](https://arxiv.org/abs/2611.33896): 10.4 per day; released 2026-11-25; likes 150, stars 47.
+- [Looped Transformers: Architecture, Training, and Inference](https://arxiv.org/abs/2611.35712): 7.4 per day; released 2026-11-26; likes 0, stars 133.
+- [Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals](https://arxiv.org/abs/2611.31094): 7.3 per day; released 2026-11-23; likes 33, stars 120.
 
 ## Top 10 must-read: core papers of any year, by citations per year
 
 Citations per year = total citations (the higher of Semantic Scholar and OpenAlex) divided by the years since the first public version, at least one. Stars and 30-day downloads are context only.
 
-- [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://arxiv.org/abs/2502.05171): 383 citations per year (706 since 2025-02-07); stars 1010, downloads (30 days) 21462.
-- [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741): 285 citations per year (320 since 2025-10-29); stars 0, downloads (30 days) 73957.
+- [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://arxiv.org/abs/2502.05171): 382 citations per year (706 since 2025-02-07); stars 1010, downloads (30 days) 20630.
+- [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741): 284 citations per year (320 since 2025-10-29); stars 0, downloads (30 days) 73957.
 - [Reasoning with Latent Thoughts: On the Power of Looped Transformers](https://arxiv.org/abs/2502.17416): 219 citations per year (394 since 2025-02-24); stars 0, downloads (30 days) 0.
 - [Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation](https://arxiv.org/abs/2507.10524): 179 citations per year (254 since 2025-07-14); stars 664, downloads (30 days) 0.
 - [Universal Transformers](https://arxiv.org/abs/1807.03819): 159 citations per year (1338 since 2018-07-10); stars 0, downloads (30 days) 0.
@@ -30,7 +30,7 @@ Citations per year = total citations (the higher of Semantic Scholar and OpenAle
 - [LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation](https://arxiv.org/abs/2602.11451): 117 citations per year (117 since 2026-02-11); stars 78, downloads (30 days) 137.
 - [Looped Transformers as Programmable Computers](https://arxiv.org/abs/2301.13196): 110 citations per year (425 since 2023-01-30); stars 0, downloads (30 days) 0.
 - [Parcae: Scaling Laws For Stable Looped Language Models](https://arxiv.org/abs/2604.12946): 109 citations per year (109 since 2026-04-14); stars 196, downloads (30 days) 1482.
-- [Teaching Pretrained Language Models to Think Deeper with Retrofitted Recurrence](https://arxiv.org/abs/2511.07384): 94 citations per year (102 since 2025-11-10); stars 74, downloads (30 days) 7472.
+- [Teaching Pretrained Language Models to Think Deeper with Retrofitted Recurrence](https://arxiv.org/abs/2511.07384): 93 citations per year (102 since 2025-11-10); stars 74, downloads (30 days) 7472.
 
 ## Deep cards
 
@@ -50,6 +50,18 @@ Citations per year = total citations (the higher of Semantic Scholar and OpenAle
 
 ## Other papers
 
+- [Refusal Beyond Training Depth: Representation-Behavior Dissociation in Looped Language Models](https://arxiv.org/abs/2612.18672): Finds that refusal remains decodable after generation deteriorates beyond training depth. SafeLoop intervenes on the refusal direction during recurrence without additional training. Category: safety; focus: core; 2026-12-11.
+- [Depth Without Composition: Why Pretrained Looped Language Models Fail Latent Two-Hop Reasoning](https://arxiv.org/abs/2612.17704): Tests pretrained Ouro and Huginn on paired factual queries. Extra loops improve individual fact recall but leave a gap in composing facts the models already know. Category: understanding; focus: core; 2026-12-10.
+- [LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers](https://arxiv.org/abs/2612.17080): Stops most prompt tokens halfway through the Core. Later rounds reuse midpoint KV plus a local window, while decoding still traverses every round. Category: systems; focus: core; 2026-12-10.
+- [Thinking is Talking: Looped Transformers Natively Support Latent Communication](https://arxiv.org/abs/2612.16395): Passes hidden states between instances of the same looped model through their existing recurrence interface, enabling latent communication without learning a translator. Category: applications; focus: core; 2026-12-10.
+- [LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine](https://arxiv.org/abs/2612.15928): Distills a dense checkpoint into a shared ternary core with pass-specific low-rank corrections initialized from the preceding quantization error. Reinforcement learning can then update only the refinements. Category: training; focus: core; 2026-12-10.
+- [When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers](https://arxiv.org/abs/2612.15632): Traces failures of deep synthetic composition to drift in operations waiting for inputs. Training waiting states to remain consistent lets a shared block compose far beyond its supervised depth. Category: understanding; focus: core; 2026-12-09.
+- [MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design](https://arxiv.org/abs/2612.15467): Trains separate low-rank adapters for each target recurrence depth and schedules requests by loop with depth-aware memory allocation to serve mixed compute budgets. Category: systems; focus: core; 2026-12-09.
+- [LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models](https://arxiv.org/abs/2612.15005): Reuses projection results across loops and selects channels to update from activation changes, exploiting shared weights without retraining the backbone. Category: systems; focus: core; 2026-12-09.
+- [Scaling Latent Width: Dynamic-Width Looped Transformers for Non-Monotonic Constraint Satisfaction](https://arxiv.org/abs/2612.14915): Evolves parallel hypothesis slots with shared weights, exchanges information through cross-slot attention and combines local predictions on constraint satisfaction tasks. Category: applications; focus: related; 2026-12-09.
+- [Direct Mixture Optimization: Your Looped Language Model is Secretly a Finite Mixture Model](https://arxiv.org/abs/2612.14712): Optimizes the likelihood of the predictive mixture induced by the exit head. This lets different depths contribute jointly to a token prediction and changes how compute is allocated across tokens. Category: depth; focus: core; 2026-12-09.
+- [LoopChem: Addressing Representation Alignment and Derivation-State Decay across Loops in Molecular String Generation](https://arxiv.org/abs/2612.14519): Studies how repeated blocks preserve representation alignment and molecular derivation state when generating molecular strings. Category: applications; focus: related; 2026-12-09.
+- [Scaling Looped Language Models: Regularization and Efficiency in Depth](https://arxiv.org/abs/2612.13385): Revisits a self-decoder block in HySparse2. Sharing only the routed experts gives the lowest held-out loss among the tested variants, with larger validation gains as agent trajectories repeat. Category: scaling; focus: core; 2026-12-08.
 - [Depth Is Not Enough: Compositional Generalization in Looped Transformers](https://arxiv.org/abs/2612.12889): Introduces a compositional task ladder—from prefix XOR and ordered scans (with and without decoys) to serialized postfix arithmetic trees—to separate operand localization (syntax inference) from execution in looped Transformers. Looped models fit every task in-range but extrapolate only when operands lie at fixed offsets: larger models, alternative positional encodings, chain-of-thought, and LoRA-adapted Huginn-0125 (3.5B; 0.94 at depth 4, falling to 0.57 at depth 5 and 0.16 at depth 8) do not close the gap, and adding iterations plateaus or drops (from 0.55 at 16 iterations to 0.41 at 128 on decoy scans), whereas test-time attention masking to true operand positions repairs scan extrapolation and most tree extrapolation one depth beyond training. Category: understanding; focus: core; 2026-12-08.
 - [Looped Foundation Transformer for Video Geometry](https://arxiv.org/abs/2612.12494): LoFT is a two-loop video geometry transformer trained on 80 public dataset sources: its first loop aggregates visual features over widening temporal windows alternating with full-clip attention, and its second loop predicts per-frame camera pose and field of view and feeds the updated camera state back into the next feature update, with each loop reusing its own weights across iterations under loop-depth sampling. Evaluated on SpatialBench, ClassicBench, and VRBench, scaling its initial local window radius with clip length at inference suppresses long-horizon trajectory drift, cutting ATE by 28.1% (0.9096 to 0.6544) on extended VRBench sequences up to 1,000 frames. Category: applications; focus: related; 2026-12-08.
 - [Expressivity Gains and Frozen-KV Bottlenecks in Looped Transformers](https://arxiv.org/abs/2612.12433): Proves expressivity separations between standard looped Transformers (LT, refreshing all context KVs each loop at O(Tn^2) attention and T-fold KV memory) and frozen-KV looped Transformers (FLT, single cache and O(n) per-loop attention). LT simulates any unshared Transformer of equal depth without extra heads, folds arbitrarily many one-layer heads into two single-head loops, and solves parity in two loops with logarithmic positional encodings; under finite-precision tiled softmax, freezing an uncontextualized KV cache reduces T-loop FLT to a T-round two-party communication protocol, requiring at least k loops on k-hop layered pointer chasing (vs. ceil(log2(k+1)) for LT) and linearly many loops on set disjointness (vs. two for LT), while initial LT loops before freezing halve remaining sequential FLT loops per initial loop. Category: theory; focus: core; 2026-12-08.

@@ -1,0 +1,27 @@
+id: '2612.18672'
+tier: radar
+title: 'Refusal Beyond Training Depth: Representation-Behavior Dissociation in Looped Language Models'
+date: '2026-12-11'
+authors:
+- Mohan Wang
+- Yanran Li
+- Fengxiang He
+- Fengshuo Liu
+- Jing Wang
+- Atsushi Suzuki
+- Xiaosong Yang
+- Jian Jun Zhang
+- Lu Yin
+links:
+  paper: https://arxiv.org/abs/2612.18672
+category: safety
+focus: core
+short: SafeLoop
+facets:
+  placement: n/a
+  depth_train: n/a
+  kv: n/a
+tldr:
+  en: Finds that refusal remains decodable after generation deteriorates beyond training depth. SafeLoop intervenes on the refusal direction during recurrence without additional training.
+  zh: 发现超出训练深度后，即使生成质量退化，拒答信息仍可解码。SafeLoop 在循环中干预拒答方向，无需额外训练。
+added: '2026-12-14'

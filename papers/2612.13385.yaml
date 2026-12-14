@@ -1,0 +1,29 @@
+id: '2612.13385'
+tier: radar
+title: 'Scaling Looped Language Models: Regularization and Efficiency in Depth'
+date: '2026-12-08'
+authors:
+- Boyi Zeng
+- Jianyu Wei
+- Bo Yang
+- Zekang Li
+- Shijie Cao
+- Zhouhan Lin
+- Fuli Luo
+links:
+  paper: https://arxiv.org/abs/2612.13385
+category: scaling
+focus: core
+short: MiMiMo
+facets:
+  placement: partial
+  depth_train: fixed
+  kv: per-pass
+  sharing: relaxed
+  origin: retrofit
+  ffn: moe
+  attention: hybrid
+tldr:
+  en: Revisits a self-decoder block in HySparse2. Sharing only the routed experts gives the lowest held-out loss among the tested variants, with larger validation gains as agent trajectories repeat.
+  zh: 在 HySparse2 中重复执行自解码器的一段模块。仅共享路由专家的方案在所测变体中留出集损失最低，智能体轨迹重复越多，验证收益越明显。
+added: '2026-12-14'

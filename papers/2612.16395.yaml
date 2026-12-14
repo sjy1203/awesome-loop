@@ -1,0 +1,18 @@
+id: '2612.16395'
+tier: radar
+title: 'Thinking is Talking: Looped Transformers Natively Support Latent Communication'
+date: '2026-12-10'
+authors:
+- Jiaheng Chen
+links:
+  paper: https://arxiv.org/abs/2612.16395
+category: applications
+focus: core
+facets:
+  placement: n/a
+  depth_train: n/a
+  kv: n/a
+tldr:
+  en: Passes hidden states between instances of the same looped model through their existing recurrence interface, enabling latent communication without learning a translator.
+  zh: 利用同一循环模型不同实例已有的递归接口传递隐状态，无需另训转换器即可实现潜在空间通信。
+added: '2026-12-14'

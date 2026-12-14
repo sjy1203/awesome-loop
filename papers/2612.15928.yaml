@@ -1,0 +1,22 @@
+id: '2612.15928'
+tier: radar
+title: 'LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine'
+date: '2026-12-10'
+authors:
+- Guanxiong Luo
+- Qianjun Zheng
+- Tianchi Yu
+- Junqing Ma
+links:
+  paper: https://arxiv.org/abs/2612.15928
+category: training
+focus: core
+short: LoopBit
+facets:
+  placement: n/a
+  depth_train: fixed
+  kv: n/a
+tldr:
+  en: Distills a dense checkpoint into a shared ternary core with pass-specific low-rank corrections initialized from the preceding quantization error. Reinforcement learning can then update only the refinements.
+  zh: 把稠密检查点蒸馏为共享三值核心，用上一轮量化误差初始化各轮专属低秩修正，随后可仅针对修正部分进行强化学习。
+added: '2026-12-14'
