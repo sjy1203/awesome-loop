@@ -44,14 +44,14 @@
 <text x="1181.4" y="225.0" text-anchor="end" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600" fill="#e9d5ff">2026 Q3: 81</text>
 <line x1="149.1" y1="317.0" x2="149.1" y2="282.0" stroke="#55648a" stroke-dasharray="2 3"/>
 <circle cx="149.1" cy="317.0" r="3" fill="#67e8f9"/>
-<text x="155.1" y="278.0" text-anchor="start" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#c7d2fe">Universal Transformers</text>
+<text x="155.1" y="278.0" text-anchor="start" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#c7d2fe">Universal Transformers<tspan fill="#8b9bc0" font-size="10.5"> (Google)</tspan></text>
 <line x1="996.0" y1="312.0" x2="996.0" y2="282.0" stroke="#55648a" stroke-dasharray="2 3"/>
 <circle cx="996.0" cy="312.0" r="3" fill="#67e8f9"/>
-<text x="1002.0" y="278.0" text-anchor="start" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#c7d2fe">Huginn</text>
+<text x="1002.0" y="278.0" text-anchor="start" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#c7d2fe">Huginn<tspan fill="#8b9bc0" font-size="10.5"> (UMD / ELLIS)</tspan></text>
 <line x1="1093.7" y1="304.0" x2="1093.7" y2="262.0" stroke="#55648a" stroke-dasharray="2 3"/>
 <circle cx="1093.7" cy="304.0" r="3" fill="#67e8f9"/>
-<text x="1087.7" y="258.0" text-anchor="end" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#c7d2fe">Ouro</text>
+<text x="1087.7" y="258.0" text-anchor="end" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#c7d2fe">Ouro<tspan fill="#8b9bc0" font-size="10.5"> (ByteDance Seed)</tspan></text>
 <line x1="1224.0" y1="142.0" x2="1224.0" y2="100.0" stroke="#55648a" stroke-dasharray="2 3"/>
 <circle cx="1224.0" cy="142.0" r="3" fill="#67e8f9"/>
-<text x="1218.0" y="96.0" text-anchor="end" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#c7d2fe">Inkling 2 Mini, GLM-5.4</text>
+<text x="1218.0" y="96.0" text-anchor="end" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#c7d2fe">Inkling 2 Mini<tspan fill="#8b9bc0" font-size="10.5"> (Thinking Machines)</tspan><tspan fill="#64748b"> · </tspan>GLM-5.4<tspan fill="#8b9bc0" font-size="10.5"> (Z.ai)</tspan></text>
 </svg>
