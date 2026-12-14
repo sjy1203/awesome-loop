@@ -2,6 +2,30 @@
  "updated": "2026-12-14",
  "candidates": [
   {
+   "id": "2612.18060",
+   "title": "Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision",
+   "date": "2026-12-11",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.18060",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Ouro"
+   ]
+  },
+  {
+   "id": "2612.18018",
+   "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+   "date": "2026-12-11",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.18018",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Ouro"
+   ]
+  },
+  {
    "id": "2612.14270",
    "title": "RMAngle: Physics-Informed Learning for Angular Radio Map Construction and Beam Management",
    "date": "2026-12-09",
