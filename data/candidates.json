@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "candidates": [
+  {
+   "id": "2612.24815",
+   "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
+   "date": "2026-12-15",
+   "authors": [
+    "Emmanouil Angelis",
+    "Tobias Höppe",
+    "Vincent Pauline",
+    "Kalyan Varma Nadimpalli",
+    "Stefan Bauer"
+   ],
+   "url": "https://arxiv.org/abs/2612.24815",
+   "terms": [
+    "looped transformer",
+    "looped transformers",
+    "looped model",
+    "looped models"
+   ],
+   "abstract": "Looped diffusion language models combine masked diffusion, which unmasks a sequence over many denoising steps, with looped transformers, which apply the same block of layers several times. They iterate along two axes, over denoising steps and over loop iterations within each step, and along each, more iterations buy quality at the cost of speed. In their standard form, however, both axes meet the same bottleneck: only the partially unmasked sequence passes from one denoising step to the next, wh",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.24497",
+   "title": "HelixLoop: Scaling Looped Transformers with Loop Transition Blocks",
+   "date": "2026-12-15",
+   "authors": [
+    "Muhan Xiao",
+    "Shijian Li"
+   ],
+   "url": "https://arxiv.org/abs/2612.24497",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Looped Transformers scale effective depth by repeatedly applying a weight-shared stack. Even with Attention Residuals, uniform looping suffers diminishing returns after a few passes, with abrupt readout shifts at shared exits while completed blocks remain static once written. Inserting linear recurrent mixers inside shared layers lowers loss, but can severely degrade exact associative recall. We introduce HelixLoop, separating unshared prelude and coda layers around an intact standard-attention ",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.24410",
+   "title": "Orthogonal Looped Transformer",
+   "date": "2026-12-15",
+   "authors": [
+    "Zijie Yu",
+    "Teng Long",
+    "Yue Song"
+   ],
+   "url": "https://arxiv.org/abs/2612.24410",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Looped Transformers increase computational depth by reusing the same layers, but inference cost grows with each additional loop. We introduce the Orthogonal Looped Transformer (OLT), which constrains each attention and MLP update to be orthogonal to the hidden state entering that branch. At matched training token budgets, OLT lowers validation perplexity at both 4 and 8 loops across four language model backbones (81M--330M parameters). At 8 loops, it also improves mean five-shot accuracy across ",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.23966",
+   "title": "Where Does More Computation Help? Investigating Spatial Heterogeneity in Geospatial Forecasting with Looped Transformers",
+   "date": "2026-12-15",
+   "authors": [
+    "Kaiqi Chen",
+    "Min Deng"
+   ],
+   "url": "https://arxiv.org/abs/2612.23966",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Geospatial forecasting models increasingly account for spatial heterogeneity through location-specific representations, spatial dependencies, and model parameters, yet typically apply the same computational depth to all locations. Do different geographical locations benefit from different amounts of computation? Inspired by recent advances in large language models, we develop two looped Transformer architectures for geospatial forecasting, Mid-Loop and Tail-Loop, which repeatedly execute the mid",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.23876",
+   "title": "Graph-Looped Transformer",
+   "date": "2026-12-15",
+   "authors": [
+    "Michael K. Chen",
+    "Samip Dahal",
+    "Akshay Vegesna"
+   ],
+   "url": "https://arxiv.org/abs/2612.23876",
+   "terms": [
+    "looped transformer",
+    "looped transformers",
+    "recurrent-depth"
+   ],
+   "abstract": "The existing LM training stack, spanning model architectures, training algorithms, and scaling laws, assumes compute-optimality as the north star. However, we are approaching a data-constrained, compute-abundant regime in language model training. We posit that compute-optimal model designs are not necessarily the most ideal ones in the data-optimal regime. Inspired by prior works on improving residual connections and incorporating looping (or recurrent-depth), we propose Graph-Looped Transformer",
+   "cites_seeds": []
+  },
   {
    "id": "2612.22671",
    "title": "DeltaLoop: Controlling Residual Writes in Looped Transformers",
@@ -113,6 +201,36 @@
    "cites_seeds": []
   },
   {
+   "id": "2612.23081",
+   "title": "Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin",
+   "date": "2026-12-13",
+   "authors": [
+    "Keqin Xie"
+   ],
+   "url": "https://arxiv.org/abs/2612.23081",
+   "terms": [
+    "looped transformer",
+    "looped transformers",
+    "latent recurrence"
+   ],
+   "abstract": "Standard autoregressive models tie context reading and target computation in one uniform stack, forcing memory/compute to scale symmetrically over long histories and prediction frontiers. Homogeneous looped Transformers relax fixed depth via weight reuse but repeat full-sequence passes and overwrite shared residual workspace. We introduce Asymmetric Two-Sweep Architecture (ATSA), a backbone-agnostic paradigm separating linear-time reading and exclusive prefix maintenance from target-selective la",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.23076",
+   "title": "Deep Latent State Propagation for Autoregressive Transformers",
+   "date": "2026-12-13",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.23076",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers",
+    "MoR",
+    "Ouro"
+   ]
+  },
+  {
    "id": "2612.20507",
    "title": "LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity",
    "date": "2026-12-13",
@@ -191,6 +309,20 @@
    "cites_seeds": []
   },
   {
+   "id": "2612.19754",
+   "title": "When Step-Level Gains Vanish: Serving Limits of Self-Speculative Decoding and Conditional Recurrence in a Hybrid Block-Diffusion MoE",
+   "date": "2026-12-12",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.19754",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers",
+    "MoR",
+    "Ouro"
+   ]
+  },
+  {
    "id": "2612.19736",
    "title": "Light the Corners: Slot-Memories Control Information Highways over Loops",
    "date": "2026-12-12",
@@ -263,6 +395,18 @@
    ],
    "abstract": "Recurrent parallel drafting leverages the multi-token predictive capabilities of looped language models, yet its effectiveness deteriorates substantially under stochastic sampling. We identify refinement--sampling mismatch as a structural source of this inefficiency, whereby independently sampled drafts may diverge from the trajectory along which recurrent computation has accumulated. Our analysis reveals trajectory coherence as a critical link between predictive fidelity and decoding efficiency",
    "cites_seeds": []
+  },
+  {
+   "id": "2612.19383",
+   "title": "Adaptive Supervision Helps Tiny Recursive Models Learn Better",
+   "date": "2026-12-11",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.19383",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Ouro"
+   ]
   },
   {
    "id": "2612.18060",
