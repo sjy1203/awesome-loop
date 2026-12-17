@@ -1,6 +1,118 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "candidates": [
+  {
+   "id": "2612.26922",
+   "title": "On Second Thought: Refusal Recovery in Looped Language Models",
+   "date": "2026-12-16",
+   "authors": [
+    "Alan Đurđević",
+    "Petar Štika",
+    "Laura Majer",
+    "Jona te Lintelo",
+    "Pin-Yu Chen",
+    "Stjepan Picek"
+   ],
+   "url": "https://arxiv.org/abs/2612.26922",
+   "terms": [
+    "looped language model",
+    "looped language models"
+   ],
+   "abstract": "Looped language models enable latent reasoning by repeatedly applying a shared set of parameters, yet the implications of this design for safety remain largely unexplored. In particular, it is unclear whether parameter sharing across loops gives rise to shared safety mechanisms, and how repeated computation affects their robustness. In this work, we investigate the localization, stability, and robustness of safety-related neurons in looped language models. We extend neuron-level attacks to loope",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.26865",
+   "title": "Trading Loops for Layers: Distilling Recurrent-Depth Transformers into Feed-Forward Students",
+   "date": "2026-12-16",
+   "authors": [
+    "James O' Neill",
+    "Fergal Reid"
+   ],
+   "url": "https://arxiv.org/abs/2612.26865",
+   "terms": [
+    "looped model",
+    "recurrent-depth"
+   ],
+   "abstract": "Recurrent-depth transformers such as Ouro and Huginn apply a shared block of layers several times. This buys depth without adding parameters, and it charges a full pass through the block for every loop at inference. We study the opposite trade. We unroll $t$ loops of a pretrained looped model into $t$ untied copies of its block, an ordinary feed-forward transformer with the layer evaluations of the teacher at $t$ loops, and train it towards the teacher's full-loop behaviour with a rank-32 adapte",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.26528",
+   "title": "SinkLoop: Aligned Shallow-Prefill KV Reuse for Long-Context Recurrent-Depth Language ModelsZuowei Zhang, Xiaotian Li, Siyuan Li, Te Sun, Shipeng Luo, Chenghao Sun, Hanbo Song",
+   "date": "2026-12-16",
+   "authors": [
+    "Zuowei Zhang",
+    "Xiaotian Li",
+    "Siyuan Li",
+    "Te Sun",
+    "Shipeng Luo",
+    "Chenghao Sun"
+   ],
+   "url": "https://arxiv.org/abs/2612.26528",
+   "terms": [
+    "looped model",
+    "looped models",
+    "recurrent-depth"
+   ],
+   "abstract": "Recurrent-depth (looped) language models reuse one block for $R$ loops, so every prefix token stores $R$ copies of its key-value (KV) cache and pays $R$ times the prefill compute, a cost that dominates long-context serving. A natural remedy is to prefill the context with only a shallow loop and stand in for deeper loops with cheap substitutes, yet we find that naive substitution fails not for lack of evidence but because it displaces the attention sink: aligned shallow keys drain the first posit",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.26501",
+   "title": "Loop-PNN: Recurrent Depth for Physics-Based Oscillator Networks",
+   "date": "2026-12-16",
+   "authors": [
+    "Yue Zhang"
+   ],
+   "url": "https://arxiv.org/abs/2612.26501",
+   "terms": [
+    "recurrent depth",
+    "recurrent-depth"
+   ],
+   "abstract": "We introduce Loop-PNN, a recurrent-depth extension of physics-based neural networks (PNNs) that replaces stacked independent layers with a pre-projection + shared physical core looped K times + post-projection topology. Dynamics follow a unified state equation over a complex-valued oscillator field, realized by an eight-operator physics core: coherence kernel, Boltzmann occupancy, Lorentz resonance, soft causal mask, retarded phase, standing wave, resonance nonlinearity, and energy normalization",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.26350",
+   "title": "LoopFlash: Multi-Token Self-Drafting and History Reuse for Looped Language Models",
+   "date": "2026-12-16",
+   "authors": [
+    "Wenshuai Yao",
+    "Yuannuo Feng",
+    "Yizhe Chen",
+    "Wenyong Zhou"
+   ],
+   "url": "https://arxiv.org/abs/2612.26350",
+   "terms": [
+    "looped transformer",
+    "looped transformers",
+    "looped language model",
+    "looped language models"
+   ],
+   "abstract": "Looped Transformers increase effective depth by applying the same layers repeatedly to each token. A prediction from an early loop lets the model start processing the next token while later loops finish the current one. Predicting several tokens at once could hide more decoding latency, but an early error invalidates every subsequent prediction along the same path. We introduce LoopFlash, a self-speculative decoder that applies trained low-rank adapters only at temporary noise positions, enablin",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.25599",
+   "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+   "date": "2026-12-15",
+   "authors": [
+    "Siqi Zhu",
+    "Zhanyang Jin",
+    "Suozhi Huang",
+    "Jiaxuan You"
+   ],
+   "url": "https://arxiv.org/abs/2612.25599",
+   "terms": [
+    "looped language model",
+    "looped language models",
+    "looped model",
+    "looped models"
+   ],
+   "abstract": "Looped language models scale test-time computation by repeatedly applying a shared block of Transformer layers. What does each loop compute in a pretrained language model? We examine the next-token predictions and hidden states of open-weight models after each loop and intervene on the hidden states. We find that loops do not generally correspond one-to-one to reasoning steps. A later loop refines an existing prediction far more often than it changes it: in every model it keeps the top-ranked to",
+   "cites_seeds": []
+  },
   {
    "id": "2612.24815",
    "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
@@ -88,6 +200,18 @@
    ],
    "abstract": "The existing LM training stack, spanning model architectures, training algorithms, and scaling laws, assumes compute-optimality as the north star. However, we are approaching a data-constrained, compute-abundant regime in language model training. We posit that compute-optimal model designs are not necessarily the most ideal ones in the data-optimal regime. Inspired by prior works on improving residual connections and incorporating looping (or recurrent-depth), we propose Graph-Looped Transformer",
    "cites_seeds": []
+  },
+  {
+   "id": "2612.23492",
+   "title": "C-Looped-DiTs: Compressed Looped Diffusion Transformers for Efficient Text-to-Image Synthesis",
+   "date": "2026-12-15",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.23492",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Ouro"
+   ]
   },
   {
    "id": "2612.22671",
