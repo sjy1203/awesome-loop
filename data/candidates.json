@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "candidates": [
+  {
+   "id": "2612.29078",
+   "title": "How Much Can Loops Replace Parameters? Sharp Parameter-Computation Frontiers for Looped Neural Networks",
+   "date": "2026-12-17",
+   "authors": [
+    "Enming Liang",
+    "Minghua Chen"
+   ],
+   "url": "https://arxiv.org/abs/2612.29078",
+   "terms": [
+    "recurrent-depth"
+   ],
+   "abstract": "Reusing neural modules across depth is common in recurrent networks, iterative refinement, and recurrent-depth language models, as it enables more computation without a proportional increase in parameter storage. Despite promising recent results, how the amount and timing of reuse jointly determine approximation accuracy remains largely open. We study multi-stage looped ReLU networks with $J$ stored modules and a budget of $T$ calls. We first establish a sharp parameter-computation frontier: for",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.28220",
+   "title": "SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models",
+   "date": "2026-12-17",
+   "authors": [
+    "Ming Xu",
+    "Yiding Sun",
+    "Lingxiang Hu",
+    "Linfang Shang",
+    "Ning Zheng",
+    "Wei Xu"
+   ],
+   "url": "https://arxiv.org/abs/2612.28220",
+   "terms": [
+    "looped language model",
+    "looped language models",
+    "recurrent depth"
+   ],
+   "abstract": "Shorter reasoning traces can improve accuracy and reduce inference cost, but do these gains come from the same problems? We find that the problems driving accuracy gains are largely distinct from those driving token savings, and that a common evaluation practice obscures this split: reusing a baseline response to both group problems by budget exhaustion and score accuracy adds a within-baseline term that can reverse the apparent sign below the limit. We study this with SelfLoop-RL, which rewards",
+   "cites_seeds": []
+  },
   {
    "id": "2612.26922",
    "title": "On Second Thought: Refusal Recovery in Looped Language Models",
@@ -92,6 +128,30 @@
    ],
    "abstract": "Looped Transformers increase effective depth by applying the same layers repeatedly to each token. A prediction from an early loop lets the model start processing the next token while later loops finish the current one. Predicting several tokens at once could hide more decoding latency, but an early error invalidates every subsequent prediction along the same path. We introduce LoopFlash, a self-speculative decoder that applies trained low-rank adapters only at temporary noise positions, enablin",
    "cites_seeds": []
+  },
+  {
+   "id": "2612.26220",
+   "title": "Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity",
+   "date": "2026-12-16",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.26220",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Huginn"
+   ]
+  },
+  {
+   "id": "2612.26093",
+   "title": "Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration",
+   "date": "2026-12-16",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.26093",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "MoR"
+   ]
   },
   {
    "id": "2612.25599",
