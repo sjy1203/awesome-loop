@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-20",
  "candidates": [
   {
    "id": "2612.29078",
@@ -15,6 +15,19 @@
    ],
    "abstract": "Reusing neural modules across depth is common in recurrent networks, iterative refinement, and recurrent-depth language models, as it enables more computation without a proportional increase in parameter storage. Despite promising recent results, how the amount and timing of reuse jointly determine approximation accuracy remains largely open. We study multi-stage looped ReLU networks with $J$ stored modules and a budget of $T$ calls. We first establish a sharp parameter-computation frontier: for",
    "cites_seeds": []
+  },
+  {
+   "id": "2612.28420",
+   "title": "OptLoop: Joint Step-and-Loop Allocation for Looped Diffusion Transformers",
+   "date": "2026-12-17",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.28420",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers",
+    "Huginn"
+   ]
   },
   {
    "id": "2612.28220",
@@ -36,6 +49,33 @@
    ],
    "abstract": "Shorter reasoning traces can improve accuracy and reduce inference cost, but do these gains come from the same problems? We find that the problems driving accuracy gains are largely distinct from those driving token savings, and that a common evaluation practice obscures this split: reusing a baseline response to both group problems by budget exhaustion and score accuracy adds a within-baseline term that can reverse the apparent sign below the limit. We study this with SelfLoop-RL, which rewards",
    "cites_seeds": []
+  },
+  {
+   "id": "2612.28061",
+   "title": "GenLoop: Adaptive Looped Diffusion Transformer for Video Generation",
+   "date": "2026-12-17",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.28061",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers",
+    "Huginn",
+    "MoR",
+    "Ouro"
+   ]
+  },
+  {
+   "id": "2612.27335",
+   "title": "Model Compression and Inference Acceleration for Large Language Models: A Survey",
+   "date": "2026-12-16",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.27335",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "MoR"
+   ]
   },
   {
    "id": "2612.26922",
@@ -110,6 +150,18 @@
    "cites_seeds": []
   },
   {
+   "id": "2612.26432",
+   "title": "Auxiliary Tasks for Mitigating Shortcut Learning in Autoregressive and Diffusion Language Models",
+   "date": "2026-12-16",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.26432",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers"
+   ]
+  },
+  {
    "id": "2612.26350",
    "title": "LoopFlash: Multi-Token Self-Drafting and History Reuse for Looped Language Models",
    "date": "2026-12-16",
@@ -151,6 +203,19 @@
    "abstract": "",
    "cites_seeds": [
     "MoR"
+   ]
+  },
+  {
+   "id": "2612.25654",
+   "title": "Frozen RNA Foundation Models Already Generalize: On-Policy Iterative Refinement with Vizsla",
+   "date": "2026-12-16",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.25654",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers",
+    "Huginn"
    ]
   },
   {
