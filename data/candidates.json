@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "candidates": [
+  {
+   "id": "2612.30129",
+   "title": "Depth Is a Privacy Surface: Auditing, Unlearning, and Controlling Privacy in Looped Language Models",
+   "date": "2026-12-18",
+   "authors": [
+    "Mingchen Li",
+    "Xufeng Yang. Zifan Peng"
+   ],
+   "url": "https://arxiv.org/abs/2612.30129",
+   "terms": [
+    "looped language model",
+    "looped language models",
+    "looped model",
+    "looped models",
+    "recurrent depth"
+   ],
+   "abstract": "Looped language models scale test-time compute by iterating a weight-tied core across recurrent steps, with optional early exit on easy tokens. Because every step decodes through the shared output head, early exit can serve intermediate steps directly to users, yet existing privacy tools inspect only the final step. We argue that recurrent depth itself is an exposed privacy surface and introduce a depth resolved framework pairing each step with a matched counterfactual: the pre-fine-tuning model",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.29763",
+   "title": "Short-term multi-region electricity demand forecasting using multitasking weight-tied recursive networks with deep ensembling",
+   "date": "2026-12-17",
+   "authors": [
+    "Ammar Kamoona",
+    "Hui Song",
+    "Mahdi Jalili",
+    "Peter McTaggart",
+    "Xinghuo Yu"
+   ],
+   "url": "https://arxiv.org/abs/2612.29763",
+   "terms": [
+    "looped transformer"
+   ],
+   "abstract": "Short-term electricity load demand forecasting across multiple interconnected regions is challenging and important for effective scheduling and demand management in smart grids. Yet, it is often carried out independently for each region and ignores the shared patterns that can be useful for more accurate forecasting. Using a shared architecture raises a new problem represented by negative transfer. Existing multitask approaches address this with mixture-of-experts routing, which adds parameters ",
+   "cites_seeds": []
+  },
   {
    "id": "2612.29078",
    "title": "How Much Can Loops Replace Parameters? Sharp Parameter-Computation Frontiers for Looped Neural Networks",
