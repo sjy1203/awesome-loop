@@ -1,6 +1,243 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "candidates": [
+  {
+   "id": "2612.35519",
+   "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+   "date": "2026-12-21",
+   "authors": [
+    "Jingbo Zhou",
+    "Huan Ma",
+    "Xinjiang Lu",
+    "Yihao Lv",
+    "Zhenghai Chen",
+    "Peixu Wang"
+   ],
+   "url": "https://arxiv.org/abs/2612.35519",
+   "terms": [
+    "looped transformer",
+    "looped transformers",
+    "loop transformer",
+    "looped llm",
+    "looped llms"
+   ],
+   "abstract": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish rapidly, whereas decoding latency grows roughly linearly with loop depth. For looping to scale efficiently, each additional loop should reliably improve accurac",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.35476",
+   "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+   "date": "2026-12-21",
+   "authors": [
+    "Baiyang Dai",
+    "Yuanda Xu"
+   ],
+   "url": "https://arxiv.org/abs/2612.35476",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier editors dismantle RL-hardened safety on Qwen3-4B-SafeRL ($+41.9 \\pm 5.9$ pp HarmBench across three ",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.35102",
+   "title": "Post-Training Loops Work in Hybrid LLMs",
+   "date": "2026-12-21",
+   "authors": [
+    "Binghui Xie",
+    "Yangkai Wei",
+    "Peiran Dong",
+    "Tianyi Zhang",
+    "Haoxiang Yang",
+    "Qixiong Jiang"
+   ],
+   "url": "https://arxiv.org/abs/2612.35102",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Looped Transformers spend more compute per token by reusing layers. Can a pretrained model learn to reason better by running its middle layers twice? We show that post- training alone is enough on 9B and 27B hybrid models. We train the shared middle layers, freeze the surrounding layers, and use a small gate to control what the first pass sends to the second. On math and science problems where both runs use exactly 1,024 thinking tokens, looping beats matched single-pass models by 4.8 percentage",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.35043",
+   "title": "The Depth Tax: How Looped Language Models Spend Recurrence Across Languages",
+   "date": "2026-12-21",
+   "authors": [
+    "Harshitha Chollangi",
+    "Sri Surya Sameer Vaddhiparthy",
+    "SVSLN Surya Suhas Vaddhiparthy"
+   ],
+   "url": "https://arxiv.org/abs/2612.35043",
+   "terms": [
+    "looped language model",
+    "looped language models"
+   ],
+   "abstract": "Looped language models reuse one block of layers a variable number of times, so the depth each token receives can be raised at test time or cut short by an exit rule. However, these exit rules were designed and evaluated in English, and whether the depth they grant is shared fairly across languages has not been examined. To address this, we measure how Ouro-1.4B, Ouro-2.6B, Huginn-0125 and a recurrence-retrofitted Llama spend their loops in 29 languages across six resource classes, reading every",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.34918",
+   "title": "Enabling DRAM- and Energy-Efficient Pipelined Self-Speculative Decoding of Looped Transformers on an Edge GPU",
+   "date": "2026-12-21",
+   "authors": [
+    "Stef Cuyckens",
+    "Robin Geens",
+    "Chao Fang",
+    "Marian Verhelst"
+   ],
+   "url": "https://arxiv.org/abs/2612.34918",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Single-user large language model (LLM) decoding on edge devices is bottlenecked by small, expensive DRAM, as each token fetches all weights and key-value (KV) cache entries. Looped transformers reach the reasoning accuracy of larger models with fewer weights by reusing one layer stack in loop iterations (LIs), which recent work pipelines as self-speculative decoding to fetch the weights once for several tokens in parallel. Yet, each LI keeps a separate KV cache, and these caches cause most of th",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.34239",
+   "title": "Where Does Capability Go? Decomposing the Cost of Compressing LLMs into Recurrent-Depth Students",
+   "date": "2026-12-21",
+   "authors": [
+    "Da-Yi Wu",
+    "Xuyang Wu"
+   ],
+   "url": "https://arxiv.org/abs/2612.34239",
+   "terms": [
+    "recurrent-depth"
+   ],
+   "abstract": "Compressing a large language model into a smaller student trades away capability, but it is rarely clear which capability is lost or why. We study this with Progressive Fold Compression~(\\pfc): we distill Qwen3-4B into recurrent-depth students that share and iterate a block of middle layers, storing 22.6\\% fewer parameters. A controlled ladder of four models trained under one recipe attributes the MMLU gap, step by step, to the distillation recipe ($-25.0$pp), capacity compression from folding (",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.33896",
+   "title": "How Inference Changes LLMs from Black Box to White Box: Unified-Memory Prototyping, Zero-Patch vLLM and SGLang Plug-ins, and Cross-Engine Equivalence",
+   "date": "2026-12-21",
+   "authors": [
+    "Jioh Jung"
+   ],
+   "url": "https://arxiv.org/abs/2612.33896",
+   "terms": [
+    "layer looping"
+   ],
+   "abstract": "Why do open-weight language models that are transparent in offline notebooks become sealed black boxes on production inference servers? Four walls enforce this divide: separate research processes duplicate weights and force multi-second restarts; per-request steering pollutes shared prefix key--value (KV) caches; static CUDA graphs strip dynamic Python hooks from replay; and layer looping naively clones entire engine KV pools while taxing plain requests. We resolve these walls by decoupling whit",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.33405",
+   "title": "When Looping Breaks Benign Overfitting: Spectral Sharpening and Statistical Overthinking in Looped Transformers",
+   "date": "2026-12-20",
+   "authors": [
+    "Haonan Xiao",
+    "Chunlin Li"
+   ],
+   "url": "https://arxiv.org/abs/2612.33405",
+   "terms": [
+    "looped transformer",
+    "looped transformers",
+    "looped model"
+   ],
+   "abstract": "Looped transformers reuse a single weight-tied block across loops, and running extra loops at test time often degrades accuracy beyond the trained depth, a failure usually blamed on unstable recurrent dynamics. We identify a distinct statistical cause: short multi-loop training breaks benign overfitting, so even a stable looped model overthinks as test depth grows. In looped linear in-context regression, we prove that one training loop preserves the spectral tail of the data, whereas multi-loop ",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.33353",
+   "title": "Pipelining the Loop Lattice: Exact Block-Speculative Decoding for Looped Language Models",
+   "date": "2026-12-20",
+   "authors": [
+    "Runguo Li",
+    "Zixiang Ni"
+   ],
+   "url": "https://arxiv.org/abs/2612.33353",
+   "terms": [
+    "looped language model",
+    "looped language models"
+   ],
+   "abstract": "Looped language models apply the same layers repeatedly to each token. Block drafters accelerate generation, but drafting pauses while deeper loops verify a window of tokens. On Ouro-1.4B, simply overlapping these stages reduces throughput by 14% relative to a four-block schedule. A single mistake can invalidate work on several later blocks. We present LoopLattice, a decoder that pipelines existing block drafters without retraining. The drafter reads the deepest available key and value at each p",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.32628",
+   "title": "Beyond Recursion Depth: Understanding and Learning Update Strength in Token-Routed Recursive Transformers",
+   "date": "2026-12-19",
+   "authors": [
+    "Yihao Fang",
+    "Boxing Chen"
+   ],
+   "url": "https://arxiv.org/abs/2612.32628",
+   "terms": [
+    "recursive transformer",
+    "recursive transformers"
+   ],
+   "abstract": "Token-routed recursive Transformers vary how often each token traverses shared layers. How much should each additional pass change the token's representation? We study this question in token-choice Mixture-of-Recursions (MoR), where repeated layers apply their full updates. Load balancing can favor deeper routes even when extra passes disrupt features that support accurate next-token predictions. To mitigate representation shift and ease potential competition between the two objectives, we propo",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.32448",
+   "title": "Reasoning under a cover text: the \"last-loop\" memory of a looped transformer can make its chain of thought silent about its computation",
+   "date": "2026-12-19",
+   "authors": [
+    "Marine Cases-Thomas"
+   ],
+   "url": "https://arxiv.org/abs/2612.32448",
+   "terms": [
+    "looped transformer"
+   ],
+   "abstract": "Monitoring a language model's chain of thought (CoT) assumes that the written text carries the computation. For an ordinary transformer this has a mechanical basis: the depth per token is bounded, so a long sequential computation must pass through written tokens. A looped transformer whose K/V cache keeps only the last loop of each token (last_loop) escapes this bound: every generated token adds the full depth of the recurrent block to a hidden chain of computation, whatever the text says. On Do",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.32260",
+   "title": "Depth-Shallow Alignment: Diagnosing Safety Blind Spots in Recurrent-Depth Models",
+   "date": "2026-12-19",
+   "authors": [
+    "Zesheng Shi",
+    "Yuxuan Zhou"
+   ],
+   "url": "https://arxiv.org/abs/2612.32260",
+   "terms": [
+    "recurrent-depth"
+   ],
+   "abstract": "Recurrent-depth language models reuse one weight set across \\textit{d} passes, turning inference-time depth into a deployment-time knob; whether safety alignment survives at every depth has not been measured. It does not: alignment edits concentrate in the first generated token (first-token KL is 3.1--7.0$\\times$ the tail) and leave the shallowest, cheapest depth the least protected: depth-restricted DPO reaches 12.4\\% mean ASR at \\textit{d}=1 versus $\\le$1.5\\% at \\textit{d}=2--4. A 2$\\times$2 f",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.32176",
+   "title": "DISA: A Depth-Indexed Safety Audit for Looped Language Models",
+   "date": "2026-12-19",
+   "authors": [
+    "Zesheng Shi",
+    "Yuxuan Zhou"
+   ],
+   "url": "https://arxiv.org/abs/2612.32176",
+   "terms": [
+    "looped language model",
+    "looped language models"
+   ],
+   "abstract": "Looped language models reuse a weight-tied block across recurrent steps, so the loop count $d$ is an inference-time knob that also moves safety behaviour. Prior work shows that refusal degrades under fewer loops and that jailbreak success varies with depth, but compares each depth against one reference direction and within one architecture. We introduce \\textbf{DISA} (Depth-Indexed Safety Audit), a single protocol that reads the same depth-indexed hidden-state trace through a geometric probe, a ",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.32117",
+   "title": "Loop.xpu: Efficient Looped Language Model Inference on Heterogeneous Mobile SoCs",
+   "date": "2026-12-19",
+   "authors": [
+    "Hailong Zou",
+    "Taohong Han",
+    "Maoliang Li",
+    "Yuze Lei",
+    "Jiayu Chen",
+    "Zihao Zheng"
+   ],
+   "url": "https://arxiv.org/abs/2612.32117",
+   "terms": [
+    "looped language model",
+    "looped language models"
+   ],
+   "abstract": "Looped language models (LoopLMs) are particularly attractive for memory-constrained smartphones, as they improve reasoning capabilities by increasing computational depth without increasing parameter storage. However, sequential dependencies between loops prolong token generation. Self-speculative decoding (SSD) alleviates this limitation by batching early-loop drafting with later-loop verification. On mobile SoCs, however, the increased execution cost per step can outweigh the benefits of fewer ",
+   "cites_seeds": []
+  },
   {
    "id": "2612.30129",
    "title": "Depth Is a Privacy Surface: Auditing, Unlearning, and Controlling Privacy in Looped Language Models",
