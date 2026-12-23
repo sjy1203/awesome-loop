@@ -1,6 +1,63 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "candidates": [
+  {
+   "id": "2612.36998",
+   "title": "Looping Can Improve LLM Self-Assessment",
+   "date": "2026-12-22",
+   "authors": [
+    "Shiyu Ni",
+    "Minghao Tang",
+    "Sunhao Dai",
+    "Jiafeng Guo",
+    "Keping Bi"
+   ],
+   "url": "https://arxiv.org/abs/2612.36998",
+   "terms": [
+    "looped llm",
+    "looped llms",
+    "recurrent depth"
+   ],
+   "abstract": "Accurate self-assessment is essential for trustworthy large language models (LLMs), yet the models tend to be overconfident. While the extra computation involved in explicit reasoning can benefit self-assessment, the generated reasoning content may also interfere with it. Looped LLMs offer a way to increase reasoning computation without generating more intermediate tokens. However, how such computation affects self-assessment remains largely unexplored. We systematically investigate self-assessm",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.36551",
+   "title": "Unifying Latent Denoiser with Decoder Makes Robust Image Generation",
+   "date": "2026-12-22",
+   "authors": [
+    "Lu Wang",
+    "Tianren Ma",
+    "Mu Zhang",
+    "Qixiang Ye"
+   ],
+   "url": "https://arxiv.org/abs/2612.36551",
+   "terms": [
+    "recursive transformer"
+   ],
+   "abstract": "Despite the substantial progress of latent diffusion models, the gap between generated latents and those encoded from real data remains, posing a fundamental tension between reconstruction fidelity and generative modeling. In this study, we explore a simple-yet-effective approach that jointly learns denoising and image reconstruction from encoded image latents, termed the Denoise-decode Joint Transformer (DJT). During training, the denoising and reconstruction objectives shape the shared backbon",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.36244",
+   "title": "Post-Training Loops Do Work in Hybrid LLMs",
+   "date": "2026-12-22",
+   "authors": [
+    "Binghui Xie",
+    "Yangkai Wei",
+    "Peiran Dong",
+    "Tianyi Zhang",
+    "Haoxiang Yang",
+    "Qixiong Jiang"
+   ],
+   "url": "https://arxiv.org/abs/2612.36244",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Looped Transformers spend more compute per token by reusing layers. Can a pretrained model learn to reason better by running its middle layers twice? We show that post- training alone is enough on 9B and 27B hybrid models. We train the shared middle layers, freeze the surrounding layers, and use a small gate to control what the first pass sends to the second. On math and science problems where both runs use exactly 1,024 thinking tokens, looping beats matched single-pass models by 4.8 percentage",
+   "cites_seeds": []
+  },
   {
    "id": "2612.35519",
    "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
@@ -25,6 +82,18 @@
    "cites_seeds": []
   },
   {
+   "id": "2612.35478",
+   "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
+   "date": "2026-12-21",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.35478",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers"
+   ]
+  },
+  {
    "id": "2612.35476",
    "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
    "date": "2026-12-21",
@@ -39,6 +108,18 @@
    ],
    "abstract": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier editors dismantle RL-hardened safety on Qwen3-4B-SafeRL ($+41.9 \\pm 5.9$ pp HarmBench across three ",
    "cites_seeds": []
+  },
+  {
+   "id": "2612.35332",
+   "title": "Language-Reasoning JEPA: A Latent World Model for Planning over Language",
+   "date": "2026-12-21",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.35332",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers"
+   ]
   },
   {
    "id": "2612.35102",
@@ -96,6 +177,18 @@
    "cites_seeds": []
   },
   {
+   "id": "2612.34778",
+   "title": "On the Interaction of Tokens in a Dynamic Field",
+   "date": "2026-12-21",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.34778",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers"
+   ]
+  },
+  {
    "id": "2612.34239",
    "title": "Where Does Capability Go? Decomposing the Cost of Compressing LLMs into Recurrent-Depth Students",
    "date": "2026-12-21",
@@ -111,6 +204,30 @@
    "cites_seeds": []
   },
   {
+   "id": "2612.33923",
+   "title": "Space, time, energy, and data: A multi-resource cost framework for neural computation",
+   "date": "2026-12-21",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.33923",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "MoR"
+   ]
+  },
+  {
+   "id": "2612.33897",
+   "title": "Shared Maps, Thin Veneers, and Pinpoint Switches: The Internal Geometry of Meaning, Alignment, and Surgical Control in Language Models",
+   "date": "2026-12-21",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.33897",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers"
+   ]
+  },
+  {
    "id": "2612.33896",
    "title": "How Inference Changes LLMs from Black Box to White Box: Unified-Memory Prototyping, Zero-Patch vLLM and SGLang Plug-ins, and Cross-Engine Equivalence",
    "date": "2026-12-21",
@@ -123,6 +240,18 @@
    ],
    "abstract": "Why do open-weight language models that are transparent in offline notebooks become sealed black boxes on production inference servers? Four walls enforce this divide: separate research processes duplicate weights and force multi-second restarts; per-request steering pollutes shared prefix key--value (KV) caches; static CUDA graphs strip dynamic Python hooks from replay; and layer looping naively clones entire engine KV pools while taxing plain requests. We resolve these walls by decoupling whit",
    "cites_seeds": []
+  },
+  {
+   "id": "2612.33832",
+   "title": "Learning When to Stop: Adaptive Depth for Spatial Gene Expression Prediction from Histology",
+   "date": "2026-12-21",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.33832",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers"
+   ]
   },
   {
    "id": "2612.33405",
@@ -158,6 +287,57 @@
    "cites_seeds": []
   },
   {
+   "id": "2612.33168",
+   "title": "From Digits to Operands: The Granularity of Information Routing in Transformer Arithmetic",
+   "date": "2026-12-20",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.33168",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers",
+    "Ouro"
+   ]
+  },
+  {
+   "id": "2612.33003",
+   "title": "Expanding Language Models: An Alternative Path for Test-Time Scaling",
+   "date": "2026-12-20",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.33003",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers",
+    "MoR"
+   ]
+  },
+  {
+   "id": "2612.32943",
+   "title": "A Shared Causal Interface for Variable Binding Across Language Model Architectures",
+   "date": "2026-12-20",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.32943",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Ouro"
+   ]
+  },
+  {
+   "id": "2612.32796",
+   "title": "How Should We Loop a Video Diffusion Transformer?",
+   "date": "2026-12-20",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.32796",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers",
+    "MoR"
+   ]
+  },
+  {
    "id": "2612.32628",
    "title": "Beyond Recursion Depth: Understanding and Learning Update Strength in Token-Routed Recursive Transformers",
    "date": "2026-12-19",
@@ -172,6 +352,18 @@
    ],
    "abstract": "Token-routed recursive Transformers vary how often each token traverses shared layers. How much should each additional pass change the token's representation? We study this question in token-choice Mixture-of-Recursions (MoR), where repeated layers apply their full updates. Load balancing can favor deeper routes even when extra passes disrupt features that support accurate next-token predictions. To mitigate representation shift and ease potential competition between the two objectives, we propo",
    "cites_seeds": []
+  },
+  {
+   "id": "2612.32497",
+   "title": "Infinite from finite: Recursive basis networks",
+   "date": "2026-12-19",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.32497",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers"
+   ]
   },
   {
    "id": "2612.32448",
@@ -237,6 +429,18 @@
    ],
    "abstract": "Looped language models (LoopLMs) are particularly attractive for memory-constrained smartphones, as they improve reasoning capabilities by increasing computational depth without increasing parameter storage. However, sequential dependencies between loops prolong token generation. Self-speculative decoding (SSD) alleviates this limitation by batching early-loop drafting with later-loop verification. On mobile SoCs, however, the increased execution cost per step can outweigh the benefits of fewer ",
    "cites_seeds": []
+  },
+  {
+   "id": "2612.31482",
+   "title": "Video KV Cache Compression via Coverage-Aware Selection",
+   "date": "2026-12-18",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.31482",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers"
+   ]
   },
   {
    "id": "2612.30129",
@@ -610,6 +814,18 @@
    "abstract": "",
    "cites_seeds": [
     "Ouro"
+   ]
+  },
+  {
+   "id": "2612.32314",
+   "title": "A Place to Think: The Reasoning Workspace of Video Generators",
+   "date": "2026-12-14",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.32314",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers"
    ]
   },
   {
