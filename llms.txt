@@ -2,35 +2,35 @@
 
 > Looped and recurrent-depth language models. Each deep card records the loop layout, what the main comparison holds fixed, the paper's results with table or figure references, and caveats taken from the paper. All numbers are author-reported; nothing is converted or extrapolated. Comparison keys: params = unique parameters, active-params = active parameters, flops = training FLOPs, kv = KV cache per token, tokens = training tokens, depth = executed layers per token, wallclock = wall-clock time.
 
-## Trending: core papers released in the last 30 days (2026-12-23)
+## Trending: core papers released in the last 30 days (2026-12-24)
 
 Ranked by likes plus GitHub stars per day since release. Core = looped or recurrent-depth Transformer language models (field `focus` in papers.json); related papers are not ranked.
 
-- [LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?](https://arxiv.org/abs/2611.34821): 20.1 per day; released 2026-11-25; likes 117, stars 447.
-- [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923): 17.1 per day; released 2026-11-25; likes 267, stars 211.
-- [Recurloop Transformer: Superposition Across Depth and Tokens](https://arxiv.org/abs/2612.03907): 13.3 per day; released 2026-12-02; likes 163, stars 117.
-- [LoopMax: Aggressive Speculative Decoding for Looped Transformers](https://arxiv.org/abs/2612.11533): 10.2 per day; released 2026-12-07; likes 65, stars 98.
-- [Looped Models are Fast Multi-Token Predictors](https://arxiv.org/abs/2611.33896): 7.1 per day; released 2026-11-25; likes 150, stars 48.
-- [Looped Transformers: Architecture, Training, and Inference](https://arxiv.org/abs/2611.35712): 5.0 per day; released 2026-11-26; likes 0, stars 136.
+- [LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?](https://arxiv.org/abs/2611.34821): 19.6 per day; released 2026-11-25; likes 117, stars 452.
+- [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923): 16.6 per day; released 2026-11-25; likes 268, stars 212.
+- [Recurloop Transformer: Superposition Across Depth and Tokens](https://arxiv.org/abs/2612.03907): 12.8 per day; released 2026-12-02; likes 163, stars 118.
+- [LoopMax: Aggressive Speculative Decoding for Looped Transformers](https://arxiv.org/abs/2612.11533): 8.4 per day; released 2026-12-07; likes 65, stars 77.
+- [Looped Models are Fast Multi-Token Predictors](https://arxiv.org/abs/2611.33896): 6.9 per day; released 2026-11-25; likes 150, stars 49.
+- [Looped Transformers: Architecture, Training, and Inference](https://arxiv.org/abs/2611.35712): 4.9 per day; released 2026-11-26; likes 0, stars 138.
 - [Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents](https://arxiv.org/abs/2611.39694): 1.2 per day; released 2026-11-29; likes 15, stars 14.
 - [Scaling Looped Language Models: Regularization and Efficiency in Depth](https://arxiv.org/abs/2612.13385): 0.6 per day; released 2026-12-08; likes 9, stars 0.
-- [MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design](https://arxiv.org/abs/2612.15467): 0.4 per day; released 2026-12-09; likes 5, stars 0.
+- [MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design](https://arxiv.org/abs/2612.15467): 0.3 per day; released 2026-12-09; likes 5, stars 0.
 - [Shallow Training, Deep Gains: Scaling Reward Fine-Tuning Across Depths in Looped Models](https://arxiv.org/abs/2612.03067): 0.2 per day; released 2026-12-02; likes 0, stars 4.
 
 ## Top 10 must-read: core papers of any year, by citations per year
 
 Citations per year = total citations (the higher of Semantic Scholar and OpenAlex) divided by the years since the first public version, at least one. Stars and 30-day downloads are context only.
 
-- [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://arxiv.org/abs/2502.05171): 449 citations per year (840 since 2025-02-07); stars 1009, downloads (30 days) 19550.
-- [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741): 350 citations per year (402 since 2025-10-29); stars 0, downloads (30 days) 77316.
-- [Reasoning with Latent Thoughts: On the Power of Looped Transformers](https://arxiv.org/abs/2502.17416): 244 citations per year (446 since 2025-02-24); stars 0, downloads (30 days) 0.
-- [Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation](https://arxiv.org/abs/2507.10524): 209 citations per year (302 since 2025-07-14); stars 666, downloads (30 days) 0.
-- [Universal Transformers](https://arxiv.org/abs/1807.03819): 165 citations per year (1398 since 2018-07-10); stars 0, downloads (30 days) 0.
-- [Deep Equilibrium Models](https://arxiv.org/abs/1909.01377): 161 citations per year (1173 since 2019-09-03); stars 814, downloads (30 days) 0.
-- [LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation](https://arxiv.org/abs/2602.11451): 126 citations per year (126 since 2026-02-11); stars 78, downloads (30 days) 140.
-- [Parcae: Scaling Laws For Stable Looped Language Models](https://arxiv.org/abs/2604.12946): 125 citations per year (125 since 2026-04-14); stars 195, downloads (30 days) 1741.
-- [Looped Transformers as Programmable Computers](https://arxiv.org/abs/2301.13196): 124 citations per year (482 since 2023-01-30); stars 0, downloads (30 days) 0.
-- [Teaching Pretrained Language Models to Think Deeper with Retrofitted Recurrence](https://arxiv.org/abs/2511.07384): 107 citations per year (120 since 2025-11-10); stars 75, downloads (30 days) 6767.
+- [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://arxiv.org/abs/2502.05171): 460 citations per year (862 since 2025-02-07); stars 1009, downloads (30 days) 18409.
+- [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741): 363 citations per year (418 since 2025-10-29); stars 0, downloads (30 days) 74970.
+- [Reasoning with Latent Thoughts: On the Power of Looped Transformers](https://arxiv.org/abs/2502.17416): 249 citations per year (456 since 2025-02-24); stars 0, downloads (30 days) 0.
+- [Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation](https://arxiv.org/abs/2507.10524): 214 citations per year (309 since 2025-07-14); stars 666, downloads (30 days) 0.
+- [Universal Transformers](https://arxiv.org/abs/1807.03819): 167 citations per year (1409 since 2018-07-10); stars 0, downloads (30 days) 0.
+- [Deep Equilibrium Models](https://arxiv.org/abs/1909.01377): 161 citations per year (1177 since 2019-09-03); stars 814, downloads (30 days) 0.
+- [LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation](https://arxiv.org/abs/2602.11451): 129 citations per year (129 since 2026-02-11); stars 78, downloads (30 days) 138.
+- [Parcae: Scaling Laws For Stable Looped Language Models](https://arxiv.org/abs/2604.12946): 129 citations per year (129 since 2026-04-14); stars 195, downloads (30 days) 1653.
+- [Looped Transformers as Programmable Computers](https://arxiv.org/abs/2301.13196): 126 citations per year (492 since 2023-01-30); stars 0, downloads (30 days) 0.
+- [Teaching Pretrained Language Models to Think Deeper with Retrofitted Recurrence](https://arxiv.org/abs/2511.07384): 109 citations per year (122 since 2025-11-10); stars 75, downloads (30 days) 6034.
 
 ## Deep cards
 
