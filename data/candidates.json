@@ -1,6 +1,162 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "candidates": [
+  {
+   "id": "2612.39723",
+   "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+   "date": "2026-12-23",
+   "authors": [
+    "Konstantinos Sarantinos",
+    "Gregory Sarantinos"
+   ],
+   "url": "https://arxiv.org/abs/2612.39723",
+   "terms": [
+    "looped transformer",
+    "looped transformers",
+    "looped language model",
+    "looped language models",
+    "looped model",
+    "looped models"
+   ],
+   "abstract": "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidden states exiting a loop lie off the input embedding manifold, and in-place updates lack key-value (KV) memory slots separating intermediate state from the prompt. We introduce Marlin, a parameter-free recurrent KV memory mechanism for looped decoding. Phase 1 projects hidden stat",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.39608",
+   "title": "Polyphase Looped Language Models",
+   "date": "2026-12-23",
+   "authors": [
+    "Zekun Wang",
+    "Shijie Geng",
+    "Huiyuan Chen",
+    "Chuanneng Sun",
+    "Zekai Wang",
+    "Yingqiang Ge"
+   ],
+   "url": "https://arxiv.org/abs/2612.39608",
+   "terms": [
+    "looped language model",
+    "looped language models"
+   ],
+   "abstract": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so that the state converges before the next token is decoded, in the hope of better reasoning. No matter how many rounds the loop runs, the state it converges to is a point estimate of the latent state. People, in contrast,",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.39444",
+   "title": "Where to Place a Rank-One Update in a Frozen Looped Language Model",
+   "date": "2026-12-23",
+   "authors": [
+    "Haoyuan Zhu",
+    "Jie Zhang"
+   ],
+   "url": "https://arxiv.org/abs/2612.39444",
+   "terms": [
+    "looped language model"
+   ],
+   "abstract": "Where should a trainable update act in a frozen language model that runs the same block twice? We fit separate rank-one maps between the two loops of Ouro-1.4B and just before readout. Each map has 4,096 trainable parameters, and the two runs for each seed share initial values, training batches and a schedule of 1,250 steps. On 1,000 sealed addition problems, teacher-forced exact match averages 90.33% between loops, 81.73% before readout and 81.40% without an update. The earlier placement gains ",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.38938",
+   "title": "RefractLoop: Decoupling Write Boundaries from Read Depth for Memory-Preserving Hierarchical Recursion",
+   "date": "2026-12-23",
+   "authors": [
+    "Daichi Watanabe"
+   ],
+   "url": "https://arxiv.org/abs/2612.38938",
+   "terms": [
+    "recursive transformer",
+    "recursive transformers"
+   ],
+   "abstract": "Adaptive-depth recursive Transformers allocate token-level compute, but early halting at position t degrades key-value (KV) states read by future tokens. Using an exact four-way decomposition (F/I/M/J), we isolate this effect in a shared-KV baseline (R_3): (J-F)/(M-I) is 77.3% (probe A) and 79.9% (probe G), while stochastic mixed-depth training (R_4) degrades uniform-depth accuracy by +0.39% bpb. We introduce RefractLoop (formerly R8-K2), a write-decoupled hierarchical recursive architecture (K=",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.38614",
+   "title": "LoopSlice-CIM: Cross-Loop Incremental Compute-in-Memory for Looped LLMs",
+   "date": "2026-12-23",
+   "authors": [
+    "Junyi Chen"
+   ],
+   "url": "https://arxiv.org/abs/2612.38614",
+   "terms": [
+    "looped llm",
+    "looped llms"
+   ],
+   "abstract": "Deploying reasoning-capable large language models (LLMs) at the edge demands compact parameter counts. Looped LLMs reduce model size by reusing one shared block across 3-32 passes per token, with deeper loops scaling multi-step reasoning without adding weights. Because each pass applies the same weights to refine one token's hidden state, looped LLMs exhibit high weight reuse and cross-loop correlation suited to digital compute-in-memory (CIM) acceleration. On edge SRAM-CIM chips, however, on-ch",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.38583",
+   "title": "Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?",
+   "date": "2026-12-23",
+   "authors": [
+    "Boxuan Jiang",
+    "Lingyu Li",
+    "Yingyuan Pu",
+    "Yang Yao",
+    "Yan Teng",
+    "Xia Hu"
+   ],
+   "url": "https://arxiv.org/abs/2612.38583",
+   "terms": [
+    "looped transformer",
+    "looped transformers",
+    "looped model"
+   ],
+   "abstract": "When must a language model write down an intermediate result to continue reasoning? We identify Reversal Blocking, a widespread asymmetry in reasoning without chain-of-thought (CoT). Along the same numerical trajectory, swapping which operation comes first (a lookup or a modular addition) drops accuracy from 76.5% to 16.0% in a looped model and 82.0% to 14.5% in a 27B non-looped model, even when a looped model chains six consecutive lookups in one forward pass. Across 31 Transformers from 13 fam",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.37880",
+   "title": "Motion Boundary Detection with Pooled Global Context: Early Exit and Continual Learning on CompMo",
+   "date": "2026-12-22",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.37880",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers"
+   ]
+  },
+  {
+   "id": "2612.37803",
+   "title": "When Decodable Grid States Fail to Compose",
+   "date": "2026-12-22",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.37803",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers"
+   ]
+  },
+  {
+   "id": "2612.37755",
+   "title": "ConvNets Beat Transformers in Parameter-Matched Looped Vision Models",
+   "date": "2026-12-22",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.37755",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers",
+    "Huginn",
+    "MoR"
+   ]
+  },
+  {
+   "id": "2612.37545",
+   "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+   "date": "2026-12-22",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.37545",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Huginn"
+   ]
+  },
   {
    "id": "2612.36998",
    "title": "Looping Can Improve LLM Self-Assessment",
@@ -37,6 +193,18 @@
    ],
    "abstract": "Despite the substantial progress of latent diffusion models, the gap between generated latents and those encoded from real data remains, posing a fundamental tension between reconstruction fidelity and generative modeling. In this study, we explore a simple-yet-effective approach that jointly learns denoising and image reconstruction from encoded image latents, termed the Denoise-decode Joint Transformer (DJT). During training, the denoising and reconstruction objectives shape the shared backbon",
    "cites_seeds": []
+  },
+  {
+   "id": "2612.36453",
+   "title": "When Does Looping Help? Adaptive Depth and Risk Reversal in Neural Networks",
+   "date": "2026-12-22",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.36453",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers"
+   ]
   },
   {
    "id": "2612.36244",
@@ -254,6 +422,19 @@
    ]
   },
   {
+   "id": "2612.35533",
+   "title": "Rethinking World Models: Turning Intermediate Results Into Premises",
+   "date": "2026-12-20",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.35533",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers",
+    "Huginn"
+   ]
+  },
+  {
    "id": "2612.33405",
    "title": "When Looping Breaks Benign Overfitting: Spectral Sharpening and Statistical Overthinking in Looped Transformers",
    "date": "2026-12-20",
@@ -297,6 +478,18 @@
    "cites_seeds": [
     "Universal Transformers",
     "Ouro"
+   ]
+  },
+  {
+   "id": "2612.33056",
+   "title": "Choose Your Moment: Selective Evolution of LLM Agents via Latent Reasoning Dynamics",
+   "date": "2026-12-20",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.33056",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Huginn"
    ]
   },
   {
