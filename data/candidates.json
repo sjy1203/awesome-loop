@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "candidates": [
   {
    "id": "2612.41432",
@@ -37,6 +37,33 @@
    "cites_seeds": []
   },
   {
+   "id": "2612.41022",
+   "title": "Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making",
+   "date": "2026-12-24",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.41022",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Huginn"
+   ]
+  },
+  {
+   "id": "2612.40991",
+   "title": "EmoLoop: A Looped Vision-Language Model for Emotion Recognition and Understanding",
+   "date": "2026-12-24",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.40991",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers",
+    "Huginn",
+    "MoR",
+    "Ouro"
+   ]
+  },
+  {
    "id": "2612.40640",
    "title": "ACE Music v1 Flash: Loop Is All You Need for SOTA Music Generation",
    "date": "2026-12-24",
@@ -54,6 +81,18 @@
    ],
    "abstract": "We present ACE Music v1 Flash, a text-to-song model that (1) stays small enough for consumer devices without giving up model depth, and (2) streams audio long before the full song is generated. To achieve (1), we use a looped Transformer that, given a user prompt, writes a song plan, an optional ABC score (melody and chords in text notation) and 25 Hz semantic music tokens. By reusing its eight middle layers, a Transformer with only 1.95B parameters executes 32 layers per token at its default de",
    "cites_seeds": []
+  },
+  {
+   "id": "2612.39962",
+   "title": "Look It Up: A Static Token Table Carries Most of a Routed FFN's Gain",
+   "date": "2026-12-23",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.39962",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "MoR"
+   ]
   },
   {
    "id": "2612.39723",
@@ -172,6 +211,20 @@
    ],
    "abstract": "When must a language model write down an intermediate result to continue reasoning? We identify Reversal Blocking, a widespread asymmetry in reasoning without chain-of-thought (CoT). Along the same numerical trajectory, swapping which operation comes first (a lookup or a modular addition) drops accuracy from 76.5% to 16.0% in a looped model and 82.0% to 14.5% in a 27B non-looped model, even when a looped model chains six consecutive lookups in one forward pass. Across 31 Transformers from 13 fam",
    "cites_seeds": []
+  },
+  {
+   "id": "2612.40766",
+   "title": "Loop or Ask? Where Decision Models Should Spend Extra Compute",
+   "date": "2026-12-22",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.40766",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers",
+    "Huginn",
+    "Ouro"
+   ]
   },
   {
    "id": "2612.37880",
