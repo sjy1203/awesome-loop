@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "models": {
   "Amr-Hegazy/grt-large-isoflop": {
    "downloads": 27,
@@ -14,27 +14,27 @@
    "likes": 0
   },
   "Amr-Hegazy/grt-medium-isoparam": {
-   "downloads": 28,
+   "downloads": 27,
    "likes": 0
   },
   "ByteDance/Ouro-1.4B": {
-   "downloads": 31331,
+   "downloads": 30867,
    "likes": 172
   },
   "ByteDance/Ouro-1.4B-Thinking": {
-   "downloads": 15415,
+   "downloads": 15116,
    "likes": 60
   },
   "ByteDance/Ouro-2.6B": {
-   "downloads": 13757,
+   "downloads": 13671,
    "likes": 106
   },
   "ByteDance/Ouro-2.6B-Thinking": {
-   "downloads": 12546,
+   "downloads": 11731,
    "likes": 167
   },
   "Danielement321/RLD-Ouro-1.4B": {
-   "downloads": 70,
+   "downloads": 71,
    "likes": 0
   },
   "Danielement321/RLD-Ouro-2.6B": {
@@ -42,43 +42,43 @@
    "likes": 0
   },
   "IQuestLab/IQuest-Coder-V1-40B-Loop-Instruct": {
-   "downloads": 1549,
+   "downloads": 1564,
    "likes": 320
   },
   "IQuestLab/IQuest-Coder-V1-40B-Loop-Thinking": {
-   "downloads": 123,
+   "downloads": 121,
    "likes": 18
   },
   "Lernex/Metis-1.6-Logos": {
-   "downloads": 400,
+   "downloads": 351,
    "likes": 2
   },
   "Lernex/Metis-1.6-Logos-Base": {
-   "downloads": 58,
+   "downloads": 57,
    "likes": 0
   },
   "Lernex/Metis-1.6-Logos-FP8": {
-   "downloads": 19,
+   "downloads": 20,
    "likes": 0
   },
   "Lernex/Metis-1.6-Logos-GGUF": {
-   "downloads": 1023,
+   "downloads": 1032,
    "likes": 2
   },
   "Lernex/Metis-1.6-Logos-MLX-4bit": {
-   "downloads": 18,
+   "downloads": 17,
    "likes": 0
   },
   "Lernex/Metis-1.6-Logos-MLX-8bit": {
-   "downloads": 18,
+   "downloads": 17,
    "likes": 0
   },
   "Lernex/Metis-1.6-Logos-NVFP4": {
-   "downloads": 15,
+   "downloads": 16,
    "likes": 0
   },
   "Lernex/Metis-1.6-Praxis": {
-   "downloads": 202,
+   "downloads": 161,
    "likes": 1
   },
   "Lernex/Metis-1.6-Praxis-Base": {
@@ -86,19 +86,19 @@
    "likes": 0
   },
   "Lernex/Metis-1.6-Praxis-FP8": {
-   "downloads": 30,
+   "downloads": 29,
    "likes": 0
   },
   "Lernex/Metis-1.6-Praxis-GGUF": {
-   "downloads": 926,
+   "downloads": 915,
    "likes": 0
   },
   "Lernex/Metis-1.6-Praxis-MLX-4bit": {
-   "downloads": 19,
+   "downloads": 18,
    "likes": 0
   },
   "Lernex/Metis-1.6-Praxis-MLX-8bit": {
-   "downloads": 17,
+   "downloads": 16,
    "likes": 0
   },
   "Lernex/Metis-1.6-Praxis-NVFP4": {
@@ -106,59 +106,59 @@
    "likes": 0
   },
   "Multilingual-Multimodal-NLP/LoopCoder-V2": {
-   "downloads": 645,
+   "downloads": 626,
    "likes": 54
   },
   "Nanbeige/Nanbeige4.2-3B": {
-   "downloads": 7764,
+   "downloads": 7574,
    "likes": 856
   },
   "Nanbeige/Nanbeige4.2-3B-Base": {
-   "downloads": 1887,
+   "downloads": 1761,
    "likes": 71
   },
   "Nanbeige/Nanbeige4.2-3B-FP8": {
-   "downloads": 125,
+   "downloads": 131,
    "likes": 12
   },
   "Nanbeige/Nanbeige4.2-3B-GPTQ-Int8": {
-   "downloads": 171,
+   "downloads": 181,
    "likes": 8
   },
   "NaturalScale/LoopTitan-Base-1.3B-A0.2B": {
-   "downloads": 1135,
+   "downloads": 1087,
    "likes": 0
   },
   "NaturalScale/LoopTitan-Looped-1.3B-A0.2B-AdamW": {
-   "downloads": 1146,
+   "downloads": 1105,
    "likes": 0
   },
   "NaturalScale/LoopTitan-Looped-1.3B-A0.2B-Muon": {
-   "downloads": 1550,
+   "downloads": 1510,
    "likes": 2
   },
   "OneCreamBox/DyLoMo-DiT-ImageNet256": {
-   "downloads": 211,
+   "downloads": 184,
    "likes": 4
   },
   "OneCreamBox/DyLoMo-DiT-T2I-Preview": {
-   "downloads": 151,
+   "downloads": 145,
    "likes": 9
   },
   "SandyResearch/parcae-1.3b": {
-   "downloads": 442,
+   "downloads": 447,
    "likes": 8
   },
   "SandyResearch/parcae-140m": {
-   "downloads": 583,
+   "downloads": 605,
    "likes": 3
   },
   "SandyResearch/parcae-370m": {
-   "downloads": 439,
+   "downloads": 445,
    "likes": 3
   },
   "SandyResearch/parcae-770m": {
-   "downloads": 217,
+   "downloads": 222,
    "likes": 4
   },
   "ShimaRinC/Distill-to-Loop": {
@@ -170,23 +170,23 @@
    "likes": 2
   },
   "Survivor613/BabyLM2026-Strict-Small-looped_GPT-BERT": {
-   "downloads": 89,
+   "downloads": 84,
    "likes": 0
   },
   "Thrillcrazyer/Phi4_LoopUS": {
-   "downloads": 40,
+   "downloads": 41,
    "likes": 1
   },
   "Thrillcrazyer/Qwen3-4B_LoopUS": {
-   "downloads": 71,
+   "downloads": 70,
    "likes": 2
   },
   "Thrillcrazyer/Qwen3-8B_LoopUS": {
-   "downloads": 59,
+   "downloads": 64,
    "likes": 1
   },
   "Thrillcrazyer/Qwen3_1.7B_LoopUS": {
-   "downloads": 122,
+   "downloads": 125,
    "likes": 3
   },
   "Thrillcrazyer/Qwen3_1.7B_LoopUS_SFT": {
@@ -198,68 +198,68 @@
    "likes": 1
   },
   "TierFlow/LoopVL": {
-   "downloads": 423,
+   "downloads": 422,
    "likes": 7
   },
   "ai-forever/OrbitLM-1.8B-Thinking": {
-   "downloads": 2452,
+   "downloads": 2341,
    "likes": 57
   },
   "amazon/ALoDLM-1.7B": {
-   "downloads": 700,
+   "downloads": 699,
    "likes": 14
   },
   "amazon/ALoDLM-8B": {
-   "downloads": 779,
+   "downloads": 769,
    "likes": 68
   },
   "armenjeddi/LoopFormer-2block-12iterations": {
-   "downloads": 27,
+   "downloads": 29,
    "likes": 0
   },
   "armenjeddi/LoopFormer-3block-8iterations": {
-   "downloads": 77,
+   "downloads": 83,
    "likes": 1
   },
   "armenjeddi/LoopFormer-3block-8iterations-FineWeb300K": {
-   "downloads": 44,
+   "downloads": 42,
    "likes": 0
   },
   "btzyd/Accordion-6B-A0.5B-Base-32K": {
-   "downloads": 61,
+   "downloads": 58,
    "likes": 0
   },
   "btzyd/Accordion-6B-A0.5B-Base-8K": {
-   "downloads": 46,
+   "downloads": 36,
    "likes": 0
   },
   "btzyd/Accordion-6B-A0.5B-RL": {
-   "downloads": 81,
+   "downloads": 83,
    "likes": 1
   },
   "btzyd/Accordion-6B-A0.5B-SFT": {
-   "downloads": 49,
+   "downloads": 47,
    "likes": 0
   },
   "danish-foundation-models/DFM-Mimir": {
-   "downloads": 1067,
+   "downloads": 1078,
    "likes": 87
   },
   "danish-foundation-models/DFM-Mimir-GGUF": {
-   "downloads": 313,
+   "downloads": 315,
    "likes": 0
   },
   "danish-foundation-models/DFM-Mimir-v1.5": {
-   "downloads": 587,
+   "downloads": 559,
    "likes": 6
   },
   "danish-foundation-models/DFM-Mimir-v1.5-GGUF": {
-   "downloads": 388,
+   "downloads": 408,
    "likes": 3
   },
   "facebook/loopmap": {
-   "downloads": 5115,
-   "likes": 386
+   "downloads": 5304,
+   "likes": 389
   },
   "fengxuyy/LoopMOF": {
    "downloads": 0,
@@ -270,23 +270,23 @@
    "likes": 0
   },
   "haiquanlu/Huginn-0125-LoopMax": {
-   "downloads": 231,
+   "downloads": 237,
    "likes": 5
   },
   "haiquanlu/Ouro-1.4B-LoopMax": {
-   "downloads": 337,
+   "downloads": 346,
    "likes": 5
   },
   "haiquanlu/Ouro-2.6B-LoopMax": {
-   "downloads": 300,
+   "downloads": 306,
    "likes": 6
   },
   "internlm/Intern-S2-Mobius": {
-   "downloads": 799,
+   "downloads": 792,
    "likes": 66
   },
   "internlm/Intern-S2-Mobius-FP8": {
-   "downloads": 185,
+   "downloads": 187,
    "likes": 9
   },
   "jacobfa1/attractor-140m": {
@@ -310,55 +310,55 @@
    "likes": 0
   },
   "myboker/Concertina-2.27B": {
-   "downloads": 140,
+   "downloads": 142,
    "likes": 4
   },
   "nics-efc/TaH-plus-1.7B": {
-   "downloads": 91,
+   "downloads": 89,
    "likes": 2
   },
   "nics-efc/TaH2-1.7B-max2": {
-   "downloads": 109,
+   "downloads": 114,
    "likes": 1
   },
   "nics-efc/TaH2-1.7B-max4": {
-   "downloads": 51,
+   "downloads": 53,
    "likes": 0
   },
   "nics-efc/TaH2-1.7B-max8": {
-   "downloads": 61,
+   "downloads": 62,
    "likes": 0
   },
   "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16": {
-   "downloads": 11844,
+   "downloads": 11871,
    "likes": 303
   },
   "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-GGUF": {
-   "downloads": 18861,
+   "downloads": 18913,
    "likes": 122
   },
   "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-MXFP8": {
-   "downloads": 830,
-   "likes": 9
+   "downloads": 799,
+   "likes": 10
   },
   "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-NVFP4": {
-   "downloads": 27203,
+   "downloads": 27101,
    "likes": 41
   },
   "oahzxl/LoopRes-Qwen3-1.7B": {
-   "downloads": 1760,
+   "downloads": 1701,
    "likes": 8
   },
   "osunlp/ARLoop-0.6B": {
-   "downloads": 632,
+   "downloads": 631,
    "likes": 5
   },
   "osunlp/ARLoop-1.2B": {
-   "downloads": 939,
+   "downloads": 918,
    "likes": 10
   },
   "osunlp/PreNormLoop-0.6B": {
-   "downloads": 329,
+   "downloads": 344,
    "likes": 2
   },
   "saitejautpala/looped_udlm": {
@@ -366,23 +366,23 @@
    "likes": 0
   },
   "sapientinc/HRM-Text-1B": {
-   "downloads": 2961,
-   "likes": 539
+   "downloads": 2992,
+   "likes": 540
   },
   "sensenova/SenseNova-Loop-9B": {
-   "downloads": 8635,
+   "downloads": 8454,
    "likes": 661
   },
   "sensenova/SenseNova-Loop-9B-AWQ": {
-   "downloads": 958,
+   "downloads": 918,
    "likes": 27
   },
   "sensenova/SenseNova-Loop-9B-GGUF": {
-   "downloads": 96408,
+   "downloads": 89983,
    "likes": 182
   },
   "sensenova/SenseNova-Loop-9B-Preview": {
-   "downloads": 2823,
+   "downloads": 2852,
    "likes": 316
   },
   "smcleish/Recurrent-Llama-3.2-train-recurrence-16": {
@@ -390,39 +390,39 @@
    "likes": 0
   },
   "smcleish/Recurrent-Llama-3.2-train-recurrence-32": {
-   "downloads": 2777,
+   "downloads": 2429,
    "likes": 1
   },
   "smcleish/Recurrent-Llama-3.2-train-recurrence-4": {
-   "downloads": 360,
-   "likes": 0
-  },
-  "smcleish/Recurrent-Llama-3.2-train-recurrence-8": {
-   "downloads": 186,
-   "likes": 0
-  },
-  "smcleish/Recurrent-Llama-3.2-untrained": {
-   "downloads": 60,
-   "likes": 0
-  },
-  "smcleish/Recurrent-OLMo-2-0425-train-recurrence-16": {
    "downloads": 344,
    "likes": 0
   },
+  "smcleish/Recurrent-Llama-3.2-train-recurrence-8": {
+   "downloads": 182,
+   "likes": 0
+  },
+  "smcleish/Recurrent-Llama-3.2-untrained": {
+   "downloads": 55,
+   "likes": 0
+  },
+  "smcleish/Recurrent-OLMo-2-0425-train-recurrence-16": {
+   "downloads": 339,
+   "likes": 0
+  },
   "smcleish/Recurrent-OLMo-2-0425-train-recurrence-32": {
-   "downloads": 526,
+   "downloads": 518,
    "likes": 3
   },
   "smcleish/Recurrent-OLMo-2-0425-train-recurrence-4": {
-   "downloads": 160,
+   "downloads": 166,
    "likes": 1
   },
   "smcleish/Recurrent-OLMo-2-0425-train-recurrence-8": {
-   "downloads": 76,
+   "downloads": 78,
    "likes": 0
   },
   "smcleish/Recurrent-OLMo-2-0425-untrained": {
-   "downloads": 92,
+   "downloads": 91,
    "likes": 0
   },
   "smcleish/Recurrent-TinyLlama-3T-train-recurrence-16": {
@@ -430,27 +430,27 @@
    "likes": 1
   },
   "smcleish/Recurrent-TinyLlama-3T-train-recurrence-32": {
-   "downloads": 548,
+   "downloads": 541,
    "likes": 2
   },
   "smcleish/Recurrent-TinyLlama-3T-train-recurrence-4": {
-   "downloads": 172,
+   "downloads": 168,
    "likes": 0
   },
   "smcleish/Recurrent-TinyLlama-3T-train-recurrence-4-single-phase": {
-   "downloads": 31,
+   "downloads": 27,
    "likes": 0
   },
   "smcleish/Recurrent-TinyLlama-3T-train-recurrence-4-two-phase": {
-   "downloads": 73,
+   "downloads": 64,
    "likes": 0
   },
   "smcleish/Recurrent-TinyLlama-3T-train-recurrence-8": {
-   "downloads": 76,
+   "downloads": 75,
    "likes": 0
   },
   "smcleish/Recurrent-TinyLlama-3T-untrained": {
-   "downloads": 64,
+   "downloads": 61,
    "likes": 0
   },
   "spacetime9/QuatTucker-ZigZagGPT-12-78M": {
@@ -474,35 +474,35 @@
    "likes": 0
   },
   "thinkingmachines/Inkling-2-Mini": {
-   "downloads": 514241,
-   "likes": 4940
+   "downloads": 504310,
+   "likes": 4997
   },
   "thinkingmachines/TML-d24-varloop-research": {
-   "downloads": 20394,
+   "downloads": 20802,
    "likes": 141
   },
   "tomg-group-umd/huginn-0125": {
-   "downloads": 16482,
+   "downloads": 16334,
    "likes": 322
   },
   "tomg-group-umd/huginn_swa_100_10_avg_0.9_merge": {
-   "downloads": 31,
+   "downloads": 29,
    "likes": 0
   },
   "tomg-group-umd/huginn_swa_75_7_ema_0.9_merge": {
-   "downloads": 53,
+   "downloads": 50,
    "likes": 1
   },
   "tomg-group-umd/step-00006144-recurrence_full_512_0": {
-   "downloads": 52,
+   "downloads": 50,
    "likes": 0
   },
   "tomg-group-umd/step-00010752-recurrence_full_512_0": {
-   "downloads": 56,
+   "downloads": 55,
    "likes": 0
   },
   "tomg-group-umd/step-00011904-recurrence_full_512_0": {
-   "downloads": 37,
+   "downloads": 36,
    "likes": 0
   },
   "tomg-group-umd/step-00017920-recurrence_full_512_0": {
@@ -514,15 +514,15 @@
    "likes": 0
   },
   "tomg-group-umd/step-00029824-recurrence_full_512_0": {
-   "downloads": 35,
+   "downloads": 34,
    "likes": 0
   },
   "tomg-group-umd/step-00035840-recurrence_full_512_0": {
-   "downloads": 33,
+   "downloads": 31,
    "likes": 0
   },
   "tomg-group-umd/step-00041728-recurrence_full_512_0": {
-   "downloads": 46,
+   "downloads": 44,
    "likes": 0
   },
   "yhx12/LatentLoop": {
@@ -530,43 +530,43 @@
    "likes": 1
   },
   "zeng123/PonderLM-2-Pythia-1.4b": {
-   "downloads": 74,
+   "downloads": 85,
    "likes": 3
   },
   "zeng123/PonderLM-2-Pythia-410m": {
-   "downloads": 66,
+   "downloads": 79,
    "likes": 3
   },
   "zeng123/PonderingPythia-1.4B": {
-   "downloads": 24,
+   "downloads": 23,
    "likes": 1
   },
   "zeng123/PonderingPythia-2.8B": {
-   "downloads": 49,
+   "downloads": 48,
    "likes": 1
   },
   "zgcagi/Recurloop-1.3B": {
-   "downloads": 1134,
+   "downloads": 1154,
    "likes": 4
   },
   "zgcagi/Recurloop-113M": {
-   "downloads": 1067,
+   "downloads": 1080,
    "likes": 2
   },
   "zgcagi/Recurloop-400M": {
-   "downloads": 980,
+   "downloads": 988,
    "likes": 2
   },
   "zgcagi/Recurloop-766M": {
-   "downloads": 943,
+   "downloads": 951,
    "likes": 2
   },
   "zitian-gao/Loopie-20B-A2B-preview": {
-   "downloads": 674,
+   "downloads": 668,
    "likes": 7
   },
   "zitian-gao/Loopie-6B-A0.6B-preview": {
-   "downloads": 800,
+   "downloads": 815,
    "likes": 8
   }
  },
@@ -595,13 +595,13 @@
    "s2_citations": 422
   },
   "1603.08983": {
-   "citations": 1328,
+   "citations": 1329,
    "citations_source": "openalex",
    "hf_upvotes": 2,
    "hn_points": 2,
    "influential": 106,
-   "openalex_citations": 1328,
-   "s2_citations": 1105
+   "openalex_citations": 1329,
+   "s2_citations": 1106
   },
   "1708.04116": {
    "citations": 5,
@@ -615,17 +615,17 @@
    "s2_citations": 5
   },
   "1806.07366": {
-   "citations": 9048,
+   "citations": 9052,
    "citations_source": "openalex",
    "hf_upvotes": 1,
    "hn_points": 243,
-   "influential": 1497,
+   "influential": 1498,
    "institutions": [
     "University of Toronto",
     "Vector Institute"
    ],
-   "openalex_citations": 9048,
-   "s2_citations": 8883
+   "openalex_citations": 9052,
+   "s2_citations": 8887
   },
   "1807.03819": {
    "citations": 1422,
@@ -638,7 +638,7 @@
     "University of Amsterdam",
     "Google (United States)"
    ],
-   "openalex_citations": 1067,
+   "openalex_citations": 1070,
    "s2_citations": 1422
   },
   "1807.05353": {
@@ -694,7 +694,7 @@
    "s2_citations": 9
   },
   "1909.01377": {
-   "citations": 1183,
+   "citations": 1184,
    "citations_source": "semanticscholar",
    "hf_upvotes": 1,
    "hn_points": 0,
@@ -703,11 +703,11 @@
     "Carnegie Mellon University",
     "Intel (United States)"
    ],
-   "openalex_citations": 481,
-   "s2_citations": 1183
+   "openalex_citations": 482,
+   "s2_citations": 1184
   },
   "1909.11942": {
-   "citations": 9310,
+   "citations": 9312,
    "citations_source": "openalex",
    "hf_upvotes": 4,
    "hn_points": 4,
@@ -717,8 +717,8 @@
     "Toyota Technological Institute at Chicago",
     "New York University"
    ],
-   "openalex_citations": 9310,
-   "s2_citations": 8166
+   "openalex_citations": 9312,
+   "s2_citations": 8170
   },
   "1910.10593": {
    "citations": 218,
@@ -748,7 +748,7 @@
    "s2_citations": 10
   },
   "2003.12039": {
-   "citations": 5454,
+   "citations": 5457,
    "citations_source": "openalex",
    "hf_upvotes": 1,
    "hn_points": 0,
@@ -756,8 +756,8 @@
    "institutions": [
     "Princeton University"
    ],
-   "openalex_citations": 5454,
-   "s2_citations": 4868
+   "openalex_citations": 5457,
+   "s2_citations": 4869
   },
   "2006.08591": {
    "citations": 199,
@@ -831,7 +831,7 @@
    "s2_citations": 53
   },
   "2103.03206": {
-   "citations": 2162,
+   "citations": 2164,
    "citations_source": "openalex",
    "hf_upvotes": 2,
    "hn_points": 1,
@@ -839,8 +839,8 @@
    "institutions": [
     "Google DeepMind (United Kingdom)"
    ],
-   "openalex_citations": 2162,
-   "s2_citations": 1936
+   "openalex_citations": 2164,
+   "s2_citations": 1935
   },
   "2103.12803": {
    "citations": 215,
@@ -870,14 +870,14 @@
   },
   "2106.04279": {
    "citations": 25,
-   "citations_source": "openalex",
+   "citations_source": "semanticscholar",
    "hn_points": 0,
    "influential": 3,
    "institutions": [
     "Meta (United States)"
    ],
    "openalex_citations": 25,
-   "s2_citations": 24
+   "s2_citations": 25
   },
   "2106.04537": {
    "citations": 176,
@@ -1131,7 +1131,7 @@
    "s2_citations": 2
   },
   "2301.13196": {
-   "citations": 498,
+   "citations": 499,
    "citations_source": "openalex",
    "hf_upvotes": 1,
    "hn_points": 4,
@@ -1140,7 +1140,7 @@
     "University of Wisconsin–Madison",
     "Princeton University"
    ],
-   "openalex_citations": 498,
+   "openalex_citations": 499,
    "s2_citations": 405
   },
   "2303.13072": {
@@ -1216,7 +1216,7 @@
     "École Polytechnique Fédérale de Lausanne"
    ],
    "openalex_citations": 45,
-   "s2_citations": 42
+   "s2_citations": 43
   },
   "2311.12424": {
    "citations": 262,
@@ -1269,12 +1269,12 @@
    "s2_citations": 10
   },
   "2402.14905": {
-   "citations": 522,
+   "citations": 523,
    "citations_source": "openalex",
    "hf_upvotes": 134,
    "hn_points": 9,
    "influential": 29,
-   "openalex_citations": 522,
+   "openalex_citations": 523,
    "s2_citations": 431
   },
   "2403.00720": {
@@ -1437,7 +1437,7 @@
    "s2_citations": 11
   },
   "2410.20672": {
-   "citations": 207,
+   "citations": 208,
    "citations_source": "openalex",
    "hf_upvotes": 10,
    "hn_points": 1,
@@ -1447,7 +1447,7 @@
     "Google DeepMind (United Kingdom)",
     "Google (United States)"
    ],
-   "openalex_citations": 207,
+   "openalex_citations": 208,
    "s2_citations": 193
   },
   "2410.21698": {
@@ -1465,16 +1465,16 @@
    "s2_citations": 12
   },
   "2412.06769": {
-   "citations": 1321,
+   "citations": 1322,
    "citations_source": "openalex",
    "hf_upvotes": 91,
    "hn_points": 284,
-   "influential": 190,
+   "influential": 192,
    "institutions": [
     "University of California San Diego"
    ],
-   "openalex_citations": 1321,
-   "s2_citations": 1040
+   "openalex_citations": 1322,
+   "s2_citations": 1043
   },
   "2501.10688": {
    "citations": 18,
@@ -1512,19 +1512,19 @@
    "s2_citations": 5
   },
   "2502.05171": {
-   "citations": 874,
+   "citations": 878,
    "citations_source": "openalex",
    "hf_upvotes": 162,
    "hn_points": 150,
-   "influential": 172,
+   "influential": 173,
    "institutions": [
     "Tübingen AI Center",
     "ELLIS Institute Tübingen",
     "University of Maryland, College Park",
     "Lawrence Livermore National Laboratory"
    ],
-   "openalex_citations": 874,
-   "s2_citations": 766
+   "openalex_citations": 878,
+   "s2_citations": 767
   },
   "2502.07503": {
    "citations": 22,
@@ -1535,7 +1535,7 @@
     "Google DeepMind (United Kingdom)"
    ],
    "openalex_citations": 22,
-   "s2_citations": 19
+   "s2_citations": 20
   },
   "2502.07827": {
    "citations": 32,
@@ -1582,7 +1582,7 @@
    "s2_citations": 6
   },
   "2502.13842": {
-   "citations": 84,
+   "citations": 85,
    "citations_source": "openalex",
    "hf_upvotes": 0,
    "hn_points": 0,
@@ -1594,11 +1594,11 @@
     "Baidu (China)",
     "Beijing Normal University"
    ],
-   "openalex_citations": 84,
+   "openalex_citations": 85,
    "s2_citations": 79
   },
   "2502.17416": {
-   "citations": 463,
+   "citations": 466,
    "citations_source": "openalex",
    "hf_upvotes": 0,
    "hn_points": 0,
@@ -1607,7 +1607,7 @@
     "Google (United States)",
     "Toyota Technological Institute at Chicago"
    ],
-   "openalex_citations": 463,
+   "openalex_citations": 466,
    "s2_citations": 422
   },
   "2502.21074": {
@@ -1615,13 +1615,13 @@
    "citations_source": "openalex",
    "hf_upvotes": 5,
    "hn_points": 0,
-   "influential": 81,
+   "influential": 82,
    "institutions": [
     "King's College London",
     "The Alan Turing Institute"
    ],
    "openalex_citations": 420,
-   "s2_citations": 351
+   "s2_citations": 352
   },
   "2502.21212": {
    "citations": 47,
@@ -1797,7 +1797,7 @@
     "Harvard University"
    ],
    "openalex_citations": 74,
-   "s2_citations": 55
+   "s2_citations": 56
   },
   "2507.02199": {
    "citations": 40,
@@ -1826,7 +1826,7 @@
    "s2_citations": 8
   },
   "2507.10524": {
-   "citations": 313,
+   "citations": 314,
    "citations_source": "openalex",
    "hf_upvotes": 74,
    "hn_points": 5,
@@ -1839,7 +1839,7 @@
     "Google (United States)",
     "Université de Montréal"
    ],
-   "openalex_citations": 313,
+   "openalex_citations": 314,
    "s2_citations": 286
   },
   "2508.15553": {
@@ -2051,7 +2051,7 @@
    "s2_citations": 50
   },
   "2510.25741": {
-   "citations": 425,
+   "citations": 426,
    "citations_source": "openalex",
    "hf_upvotes": 147,
    "hn_points": 84,
@@ -2067,7 +2067,7 @@
     "University of Pennsylvania",
     "University of Manchester"
    ],
-   "openalex_citations": 425,
+   "openalex_citations": 426,
    "s2_citations": 363
   },
   "2511.07384": {
@@ -2085,7 +2085,7 @@
     "ELLIS Institute Tübingen",
     "Columbia University"
    ],
-   "openalex_citations": 120,
+   "openalex_citations": 121,
    "s2_citations": 122
   },
   "2511.08577": {
@@ -2237,7 +2237,7 @@
   },
   "2602.02156": {
    "citations": 27,
-   "citations_source": "openalex",
+   "citations_source": "semanticscholar",
    "hf_upvotes": 13,
    "hn_points": 0,
    "influential": 4,
@@ -2246,7 +2246,7 @@
     "Hong Kong University of Science and Technology"
    ],
    "openalex_citations": 27,
-   "s2_citations": 26
+   "s2_citations": 27
   },
   "2602.03297": {
    "citations": 3,
@@ -2262,21 +2262,21 @@
   },
   "2602.05359": {
    "citations": 9,
-   "citations_source": "openalex",
+   "citations_source": "semanticscholar",
    "hn_points": 0,
-   "influential": 1,
+   "influential": 2,
    "institutions": [
     "Nanyang Technological University"
    ],
    "openalex_citations": 9,
-   "s2_citations": 8
+   "s2_citations": 9
   },
   "2602.07845": {
    "citations": 35,
    "citations_source": "openalex",
    "hf_upvotes": 70,
    "hn_points": 0,
-   "influential": 5,
+   "influential": 6,
    "institutions": [
     "Stanford University",
     "Technical University of Munich",
@@ -2284,7 +2284,7 @@
     "Allen Institute for Artificial Intelligence"
    ],
    "openalex_citations": 35,
-   "s2_citations": 29
+   "s2_citations": 30
   },
   "2602.08100": {
    "citations": 3,
@@ -2734,7 +2734,7 @@
     "Hasso Plattner Institute",
     "University of Potsdam"
    ],
-   "openalex_citations": 59,
+   "openalex_citations": 60,
    "s2_citations": 61
   },
   "2604.21254": {
@@ -3015,7 +3015,7 @@
   "2605.20613": {
    "citations": 22,
    "citations_source": "openalex",
-   "hf_upvotes": 82,
+   "hf_upvotes": 83,
    "hn_points": 9,
    "influential": 5,
    "institutions": [
@@ -3070,7 +3070,7 @@
    "s2_citations": 9
   },
   "2605.26099": {
-   "citations": 19,
+   "citations": 20,
    "citations_source": "openalex",
    "hf_upvotes": 12,
    "hn_points": 212,
@@ -3079,7 +3079,7 @@
     "Carnegie Mellon University",
     "University of Maryland, College Park"
    ],
-   "openalex_citations": 19,
+   "openalex_citations": 20,
    "s2_citations": 6
   },
   "2605.26106": {
@@ -3166,14 +3166,14 @@
    "s2_citations": 4
   },
   "2605.30757": {
-   "citations": 10,
+   "citations": 11,
    "citations_source": "openalex",
    "hn_points": 0,
    "influential": 1,
    "institutions": [
     "University of Idaho"
    ],
-   "openalex_citations": 10,
+   "openalex_citations": 11,
    "s2_citations": 6
   },
   "2605.31215": {
@@ -3421,7 +3421,7 @@
     "University of Wisconsin–Madison",
     "ETH Zurich"
    ],
-   "openalex_citations": 25,
+   "openalex_citations": 26,
    "s2_citations": 28
   },
   "2606.31796": {
@@ -3613,7 +3613,7 @@
    "s2_citations": 0
   },
   "2607.20519": {
-   "citations": 24,
+   "citations": 25,
    "citations_source": "openalex",
    "hf_upvotes": 8,
    "hn_points": 0,
@@ -3621,7 +3621,7 @@
    "institutions": [
     "University of Cambridge"
    ],
-   "openalex_citations": 24,
+   "openalex_citations": 25,
    "s2_citations": 20
   },
   "2607.20594": {
@@ -3647,12 +3647,12 @@
    "s2_citations": 0
   },
   "2607.22083": {
-   "citations": 33,
+   "citations": 34,
    "citations_source": "openalex",
    "hf_upvotes": 13,
    "hn_points": 0,
    "influential": 1,
-   "openalex_citations": 33,
+   "openalex_citations": 34,
    "s2_citations": 23
   },
   "2607.25915": {
@@ -4516,7 +4516,7 @@
    "s2_citations": 14
   },
   "2609.35748": {
-   "citations": 16,
+   "citations": 17,
    "citations_source": "openalex",
    "hf_upvotes": 65,
    "hn_points": 0,
@@ -4525,7 +4525,7 @@
     "Tsinghua University",
     "Yale University"
    ],
-   "openalex_citations": 16,
+   "openalex_citations": 17,
    "s2_citations": 15
   },
   "2609.35751": {
@@ -4564,7 +4564,7 @@
    "s2_citations": 1
   },
   "2609.36636": {
-   "citations": 7,
+   "citations": 8,
    "citations_source": "openalex",
    "hf_upvotes": 8,
    "hn_points": 0,
@@ -4573,7 +4573,7 @@
     "Chinese University of Hong Kong",
     "Mohamed bin Zayed University of Artificial Intelligence"
    ],
-   "openalex_citations": 7,
+   "openalex_citations": 8,
    "s2_citations": 4
   },
   "2609.36653": {
@@ -4687,7 +4687,7 @@
    "s2_citations": 3
   },
   "2609.40305": {
-   "citations": 37,
+   "citations": 38,
    "citations_source": "openalex",
    "hf_upvotes": 6,
    "hn_points": 0,
@@ -4696,7 +4696,7 @@
     "Tsinghua University",
     "Nanyang Technological University"
    ],
-   "openalex_citations": 37,
+   "openalex_citations": 38,
    "s2_citations": 31
   },
   "2609.40316": {
@@ -4918,7 +4918,7 @@
    "s2_citations": 0
   },
   "2610.07591": {
-   "citations": 6,
+   "citations": 7,
    "citations_source": "openalex",
    "hf_upvotes": 25,
    "hn_points": 0,
@@ -4927,7 +4927,7 @@
     "Princeton University",
     "University of Pennsylvania"
    ],
-   "openalex_citations": 6,
+   "openalex_citations": 7,
    "s2_citations": 3
   },
   "2610.07730": {
@@ -5108,7 +5108,7 @@
   "2610.12582": {
    "citations": 19,
    "citations_source": "openalex",
-   "hf_upvotes": 14,
+   "hf_upvotes": 16,
    "hn_points": 0,
    "influential": 2,
    "openalex_citations": 19,
@@ -5892,15 +5892,15 @@
    "s2_citations": 6
   },
   "2610.40325": {
-   "citations": 13,
-   "citations_source": "semanticscholar",
+   "citations": 14,
+   "citations_source": "openalex",
    "hf_upvotes": 0,
    "hn_points": 0,
    "influential": 1,
    "institutions": [
     "Massachusetts Institute of Technology"
    ],
-   "openalex_citations": 13,
+   "openalex_citations": 14,
    "s2_citations": 13
   },
   "2610.41720": {
@@ -5947,14 +5947,14 @@
    "s2_citations": 2
   },
   "2610.42030": {
-   "citations": 5,
+   "citations": 6,
    "citations_source": "openalex",
    "hn_points": 0,
    "influential": 0,
    "institutions": [
     "Microsoft (United States)"
    ],
-   "openalex_citations": 5,
+   "openalex_citations": 6,
    "s2_citations": 4
   },
   "2611.01740": {
@@ -6005,12 +6005,12 @@
    "s2_citations": 0
   },
   "2611.03998": {
-   "citations": 19,
+   "citations": 20,
    "citations_source": "openalex",
    "hf_upvotes": 17,
    "hn_points": 1,
    "influential": 7,
-   "openalex_citations": 19,
+   "openalex_citations": 20,
    "s2_citations": 18
   },
   "2611.04137": {
@@ -6039,12 +6039,12 @@
    "s2_citations": 0
   },
   "2611.05150": {
-   "citations": 7,
+   "citations": 8,
    "citations_source": "openalex",
    "hf_upvotes": 0,
    "hn_points": 0,
    "influential": 1,
-   "openalex_citations": 7,
+   "openalex_citations": 8,
    "s2_citations": 6
   },
   "2611.05234": {
@@ -6112,14 +6112,14 @@
    "s2_citations": 4
   },
   "2611.07211": {
-   "citations": 5,
+   "citations": 6,
    "citations_source": "openalex",
    "hn_points": 0,
    "influential": 0,
    "institutions": [
     "Duke University"
    ],
-   "openalex_citations": 5,
+   "openalex_citations": 6,
    "s2_citations": 3
   },
   "2611.07226": {
@@ -6234,12 +6234,12 @@
    "s2_citations": 1
   },
   "2611.12293": {
-   "citations": 1,
-   "citations_source": "semanticscholar",
+   "citations": 2,
+   "citations_source": "openalex",
    "hf_upvotes": 0,
    "hn_points": 0,
    "influential": 0,
-   "openalex_citations": 1,
+   "openalex_citations": 2,
    "s2_citations": 1
   },
   "2611.13378": {
@@ -6322,7 +6322,7 @@
    "s2_citations": 0
   },
   "2611.19446": {
-   "citations": 4,
+   "citations": 6,
    "citations_source": "openalex",
    "hf_upvotes": 0,
    "hn_points": 0,
@@ -6330,7 +6330,7 @@
    "institutions": [
     "Johannes Kepler University of Linz"
    ],
-   "openalex_citations": 4,
+   "openalex_citations": 6,
    "s2_citations": 3
   },
   "2611.19649": {
@@ -6756,14 +6756,14 @@
   "2611.30844": {
    "citations": 2,
    "citations_source": "semanticscholar",
-   "hf_upvotes": 51,
+   "hf_upvotes": 53,
    "hn_points": 0,
    "influential": 0,
    "openalex_citations": 2,
    "s2_citations": 2
   },
   "2611.31094": {
-   "citations": 9,
+   "citations": 10,
    "citations_source": "openalex",
    "hf_upvotes": 27,
    "hn_points": 0,
@@ -6771,7 +6771,7 @@
    "institutions": [
     "National University of Singapore"
    ],
-   "openalex_citations": 9,
+   "openalex_citations": 10,
    "s2_citations": 6
   },
   "2611.31154": {
@@ -6802,6 +6802,7 @@
   "2611.31513": {
    "citations": 1,
    "citations_source": "openalex",
+   "hf_upvotes": 0,
    "hn_points": 0,
    "influential": 0,
    "openalex_citations": 1,
@@ -6818,7 +6819,7 @@
   "2611.31977": {
    "citations": 5,
    "citations_source": "semanticscholar",
-   "hf_upvotes": 7,
+   "hf_upvotes": 8,
    "hn_points": 0,
    "influential": 0,
    "institutions": [
@@ -6828,7 +6829,7 @@
    "s2_citations": 5
   },
   "2611.32067": {
-   "citations": 3,
+   "citations": 4,
    "citations_source": "openalex",
    "hf_upvotes": 12,
    "hn_points": 0,
@@ -6836,7 +6837,7 @@
    "institutions": [
     "Great Bay University"
    ],
-   "openalex_citations": 3,
+   "openalex_citations": 4,
    "s2_citations": 1
   },
   "2611.32175": {
@@ -6965,6 +6966,7 @@
   "2611.34492": {
    "citations": 1,
    "citations_source": "openalex",
+   "hf_upvotes": 0,
    "hn_points": 0,
    "influential": 0,
    "openalex_citations": 1,
@@ -6973,7 +6975,7 @@
   "2611.34821": {
    "citations": 3,
    "citations_source": "semanticscholar",
-   "hf_upvotes": 115,
+   "hf_upvotes": 117,
    "hn_points": 0,
    "influential": 0,
    "institutions": [
@@ -6987,7 +6989,7 @@
   "2611.34923": {
    "citations": 8,
    "citations_source": "semanticscholar",
-   "hf_upvotes": 99,
+   "hf_upvotes": 100,
    "hn_points": 171,
    "influential": 0,
    "institutions": [
@@ -6999,7 +7001,7 @@
    "s2_citations": 8
   },
   "2611.35712": {
-   "citations": 4,
+   "citations": 5,
    "citations_source": "openalex",
    "hn_points": 0,
    "influential": 0,
@@ -7010,7 +7012,7 @@
     "University of Oregon",
     "Rutgers, The State University of New Jersey"
    ],
-   "openalex_citations": 4,
+   "openalex_citations": 5,
    "s2_citations": 2
   },
   "2611.35881": {
@@ -7061,11 +7063,12 @@
    "s2_citations": 0
   },
   "2611.37142": {
-   "citations": 1,
-   "citations_source": "semanticscholar",
+   "citations": 2,
+   "citations_source": "openalex",
+   "hf_upvotes": 0,
    "hn_points": 0,
    "influential": 0,
-   "openalex_citations": 1,
+   "openalex_citations": 2,
    "s2_citations": 1
   },
   "2611.37439": {
@@ -7097,7 +7100,7 @@
   "2611.38227": {
    "citations": 1,
    "citations_source": "semanticscholar",
-   "hf_upvotes": 13,
+   "hf_upvotes": 14,
    "hn_points": 0,
    "influential": 1,
    "institutions": [
@@ -7152,7 +7155,7 @@
   "2611.39477": {
    "citations": 0,
    "citations_source": "semanticscholar",
-   "hf_upvotes": 3,
+   "hf_upvotes": 4,
    "hn_points": 0,
    "influential": 0,
    "openalex_citations": 0,
@@ -7161,7 +7164,7 @@
   "2611.39694": {
    "citations": 5,
    "citations_source": "openalex",
-   "hf_upvotes": 14,
+   "hf_upvotes": 15,
    "hn_points": 0,
    "influential": 0,
    "institutions": [
@@ -7190,6 +7193,7 @@
   "2611.40535": {
    "citations": 0,
    "citations_source": "semanticscholar",
+   "hf_upvotes": 0,
    "hn_points": 0,
    "influential": 0,
    "institutions": [
@@ -7216,6 +7220,7 @@
   "2611.40948": {
    "citations": 0,
    "citations_source": "semanticscholar",
+   "hf_upvotes": 0,
    "hn_points": 0,
    "influential": 0,
    "institutions": [
@@ -7253,7 +7258,7 @@
   "2611.41582": {
    "citations": 0,
    "citations_source": "semanticscholar",
-   "hf_upvotes": 3,
+   "hf_upvotes": 4,
    "hn_points": 0,
    "influential": 0,
    "institutions": [
@@ -7307,11 +7312,11 @@
    "s2_citations": 0
   },
   "2612.02014": {
-   "citations": 0,
-   "citations_source": "semanticscholar",
+   "citations": 1,
+   "citations_source": "openalex",
    "hn_points": 0,
    "influential": 0,
-   "openalex_citations": 0,
+   "openalex_citations": 1,
    "s2_citations": 0
   },
   "2612.02451": {
@@ -7397,7 +7402,7 @@
   "2612.03907": {
    "citations": 4,
    "citations_source": "openalex",
-   "hf_upvotes": 149,
+   "hf_upvotes": 150,
    "hn_points": 4,
    "influential": 0,
    "institutions": [
@@ -7410,12 +7415,12 @@
    "s2_citations": 2
   },
   "2612.04683": {
-   "citations": 4,
+   "citations": 5,
    "citations_source": "openalex",
    "hf_upvotes": 0,
    "hn_points": 0,
    "influential": 0,
-   "openalex_citations": 4,
+   "openalex_citations": 5,
    "s2_citations": 3
   },
   "2612.04990": {
@@ -7563,14 +7568,14 @@
    "s2_citations": 1
   },
   "2612.09976": {
-   "citations": 2,
-   "citations_source": "semanticscholar",
+   "citations": 3,
+   "citations_source": "openalex",
    "hn_points": 0,
    "influential": 0,
    "institutions": [
     "Tsinghua University"
    ],
-   "openalex_citations": 2,
+   "openalex_citations": 3,
    "s2_citations": 2
   },
   "2612.10105": {
@@ -7737,7 +7742,7 @@
    "s2_citations": 2
   },
   "2612.13385": {
-   "citations": 9,
+   "citations": 10,
    "citations_source": "openalex",
    "hf_upvotes": 11,
    "hn_points": 0,
@@ -7745,7 +7750,7 @@
    "institutions": [
     "Shanghai Jiao Tong University"
    ],
-   "openalex_citations": 9,
+   "openalex_citations": 10,
    "s2_citations": 8
   },
   "2612.14519": {
@@ -7797,15 +7802,15 @@
    "s2_citations": 1
   },
   "2612.15467": {
-   "citations": 3,
-   "citations_source": "semanticscholar",
+   "citations": 4,
+   "citations_source": "openalex",
    "hf_upvotes": 6,
    "hn_points": 0,
    "influential": 1,
    "institutions": [
     "University of Pennsylvania"
    ],
-   "openalex_citations": 3,
+   "openalex_citations": 4,
    "s2_citations": 3
   },
   "2612.15632": {
@@ -7844,12 +7849,12 @@
    "s2_citations": 2
   },
   "2612.17704": {
-   "citations": 2,
+   "citations": 3,
    "citations_source": "openalex",
    "hf_upvotes": 0,
    "hn_points": 0,
    "influential": 1,
-   "openalex_citations": 2,
+   "openalex_citations": 3,
    "s2_citations": 1
   },
   "2612.18672": {
@@ -7933,7 +7938,7 @@
   },
   "HorizonRobotics/LoFT": {
    "pushed_at": "2026-12-15T06:36:08Z",
-   "stars": 10
+   "stars": 9
   },
   "IQuestLab/IQuest-Coder-V1": {
    "pushed_at": "2026-03-02T11:58:44Z",
@@ -7945,7 +7950,7 @@
   },
   "Inception3D/LoopViM": {
    "pushed_at": "2026-12-08T08:37:17Z",
-   "stars": 122
+   "stars": 123
   },
   "IndigoPurple/DEQSCI": {
    "pushed_at": "2023-07-09T06:37:45Z",
@@ -7953,7 +7958,7 @@
   },
   "Intellindust-AI-Lab/LoopDVR": {
    "pushed_at": "2026-12-27T06:01:30Z",
-   "stars": 78
+   "stars": 80
   },
   "JRC1995/InvestigatingRecurrentTransformers": {
    "pushed_at": "2024-09-03T02:19:01Z",
@@ -8023,7 +8028,7 @@
   },
   "OneBoxCream/DyLoMo-DiT": {
    "pushed_at": "2026-12-24T10:53:15Z",
-   "stars": 615
+   "stars": 649
   },
   "OoDBag/Latent_recurrent_transformer": {
    "pushed_at": "2026-09-19T06:36:23Z",
@@ -8035,7 +8040,7 @@
   },
   "OpenSenseNova/Looped-DiT": {
    "pushed_at": "2026-10-30T04:33:41Z",
-   "stars": 134
+   "stars": 135
   },
   "OpenSenseNova/SenseNova-Loop": {
    "pushed_at": "2026-12-02T11:03:13Z",
@@ -8212,10 +8217,10 @@
   },
   "datamllab/LoopTitan": {
    "pushed_at": "2026-12-03T07:52:25Z",
-   "stars": 487
+   "stars": 496
   },
   "ddshif/TALA": {
-   "pushed_at": "2026-12-17T12:43:01Z",
+   "pushed_at": "2026-12-28T01:46:32Z",
    "stars": 14
   },
   "digiLab-ai/bigr": {
@@ -8240,11 +8245,11 @@
   },
   "facebookresearch/coconut": {
    "pushed_at": "2026-07-02T08:17:30Z",
-   "stars": 1772
+   "stars": 1773
   },
   "facebookresearch/loopmap": {
    "pushed_at": "2026-12-22T11:13:55Z",
-   "stars": 877
+   "stars": 883
   },
   "fengxuyy/LoopMOF": {
    "pushed_at": "2026-12-07T04:40:36Z",
@@ -8277,7 +8282,7 @@
   "guillaume-osmo/autosearch-mlx": {},
   "haiquanlu/LoopMax": {
    "pushed_at": "2026-12-11T05:21:58Z",
-   "stars": 77
+   "stars": 78
   },
   "hed-ucas/LOOM": {
    "stars": 13,
@@ -8305,7 +8310,7 @@
   },
   "hustvl/MoLT": {
    "pushed_at": "2026-12-22T10:57:46Z",
-   "stars": 215
+   "stars": 216
   },
   "hym97/LoopMR": {
    "pushed_at": "2026-12-16T00:25:59Z",
@@ -8462,7 +8467,7 @@
   },
   "ngocdaobao/A-Literature-Review-of-Looped-Transformers": {
    "pushed_at": "2026-12-22T02:33:28Z",
-   "stars": 138
+   "stars": 140
   },
   "nilskiKonjIzDunava/fprm": {
    "pushed_at": "2026-11-08T17:35:54Z",
@@ -8494,7 +8499,7 @@
   },
   "princeton-vl/RAFT": {
    "pushed_at": "2025-08-24T23:34:28Z",
-   "stars": 4137
+   "stars": 4138
   },
   "qifanyu/RELAY": {
    "pushed_at": "2026-03-20T02:58:15Z",
@@ -8506,7 +8511,7 @@
   },
   "raymin0223/mixture_of_recursions": {
    "pushed_at": "2026-09-19T16:40:15Z",
-   "stars": 666
+   "stars": 667
   },
   "rd-vla/rd-vla": {
    "pushed_at": "2026-03-12T18:33:59Z",
@@ -8530,7 +8535,7 @@
   },
   "rtqichen/torchdiffeq": {
    "pushed_at": "2025-04-04T01:06:00Z",
-   "stars": 6511
+   "stars": 6519
   },
   "ruhai-lin/MixerLoop": {
    "pushed_at": "2026-09-30T22:32:59Z",
@@ -8551,10 +8556,10 @@
   },
   "sapientinc/HRM-Text": {
    "pushed_at": "2026-09-21T21:24:01Z",
-   "stars": 2498
+   "stars": 2502
   },
   "schneiderkamplab/HRM-Text": {
-   "pushed_at": "2026-12-26T13:43:40Z",
+   "pushed_at": "2026-12-28T07:00:56Z",
    "stars": 12
   },
   "seal-rg/recurrent-pretraining": {
@@ -8603,7 +8608,7 @@
   },
   "ubc-vision/solv3r": {
    "pushed_at": "2026-11-24T21:06:52Z",
-   "stars": 378
+   "stars": 379
   },
   "uf-hobi-informatics-lab/Med-Flan": {
    "pushed_at": "2026-10-22T14:44:28Z",
@@ -8651,7 +8656,7 @@
   },
   "yifanzhang-pro/recurrent-looped-tranformer": {
    "pushed_at": "2026-12-17T03:21:02Z",
-   "stars": 1170
+   "stars": 1169
   },
   "yingfan-bot/lotus": {
    "pushed_at": "2026-07-20T20:04:38Z",
