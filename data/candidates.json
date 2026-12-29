@@ -1,6 +1,187 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-29",
  "candidates": [
+  {
+   "id": "2612.44685",
+   "title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
+   "date": "2026-12-28",
+   "authors": [
+    "Jiarun Liu",
+    "Yutang Ge",
+    "Xueqing Chen",
+    "Changhao Nai",
+    "Boxiao Wang",
+    "Zhaoran Feng"
+   ],
+   "url": "https://arxiv.org/abs/2612.44685",
+   "terms": [
+    "looped transformer"
+   ],
+   "abstract": "A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework remains open. We introduce dual-system reinforcement learning (RL) and use it to train ShiftMind, an agent that infers molecular structures from nuclear magnetic resonance (NMR) spectra. A frozen specialist (System 1) proposes candidates, which a reasoning language model (System 2) verifies and revis",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.44595",
+   "title": "GameLoop: Recurrent Decision Model for Real-Time Visual Game Control",
+   "date": "2026-12-28",
+   "authors": [
+    "Jiacheng Sui",
+    "Zhongxu Sun",
+    "Zhicheng Liu",
+    "Wenlin Liu",
+    "Ting-Bing Xu",
+    "Huilin Deng"
+   ],
+   "url": "https://arxiv.org/abs/2612.44595",
+   "terms": [
+    "loop transformer"
+   ],
+   "abstract": "Real-time visual control requires balancing deliberate reasoning against strict reaction budgets. Existing vision-language-action (VLA) policies face a sharp trade-off: autoregressive controllers suffer serial decoding bottlenecks, whereas fixed-depth parallel policies spend uniform compute regardless of ambiguity. We present GameLoop, a 1B recurrent VLA controller pairing a weight-shared Loop Transformer with a schema-portable, non-autoregressive grouped pointer readout to predict multi-step ac",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.44397",
+   "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+   "date": "2026-12-28",
+   "authors": [
+    "Yecheng Wu",
+    "Song Han",
+    "Han Cai"
+   ],
+   "url": "https://arxiv.org/abs/2612.44397",
+   "terms": [
+    "looped transformer",
+    "looped transformers",
+    "looped model",
+    "looped models",
+    "recurrent depth"
+   ],
+   "abstract": "Looped Transformers give each token more computation by applying the same layers repeatedly. Existing approaches typically train looped models from scratch or adapt pretrained base models to use loops. We introduce ReDAPT, a two-stage pipeline that converts fully post-trained non-recurrent Transformers into looped models with three passes through their middle layers. Supervised fine-tuning (SFT) first adapts the model to recurrence. On-policy distillation (OPD) then uses feedback on the model's ",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.44395",
+   "title": "Shortcut Learning Across Recurrent Depths in Language Models",
+   "date": "2026-12-28",
+   "authors": [
+    "Qunbo Zhou"
+   ],
+   "url": "https://arxiv.org/abs/2612.44395",
+   "terms": [
+    "looped language model",
+    "looped language models",
+    "recurrent depth"
+   ],
+   "abstract": "Looped language models allow additional computation at inference time by repeatedly applying a shared set of parameters. While increasing computational depth can improve reasoning performance, its effect on how models interpret information in a prompt remains less understood. We study how fine-tuning shapes the reliance of looped language models on superficial features of their inputs and find that models with nearly identical accuracy under standard evaluation can differ substantially in whethe",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.43807",
+   "title": "The Watermelon Game: Can Looped Transformers Compose What They Learn Apart?",
+   "date": "2026-12-27",
+   "authors": [
+    "Jiaheng Chen"
+   ],
+   "url": "https://arxiv.org/abs/2612.43807",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Latent communication enables language models to reason together by exchanging internal representations. Thinking is Talking (TiT) showed that instances of a looped Transformer with identical weights can exchange hidden states at recurrent boundaries without additional training or alignment. Can models still share computation as they independently acquire different skills? We study the cognitive composability of independently specialized models. Specialists fine-tuned separately from a common che",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.43564",
+   "title": "FastLoop: Accelerating Inference of Looped Language Models",
+   "date": "2026-12-27",
+   "authors": [
+    "David Berghaus",
+    "Rafet Sifa",
+    "Volkan Cevher",
+    "Arber Zela"
+   ],
+   "url": "https://arxiv.org/abs/2612.43564",
+   "terms": [
+    "looped language model",
+    "looped language models",
+    "looped model",
+    "looped models"
+   ],
+   "abstract": "Looped language models reuse a block of layers several times per token, which lets a small model match the accuracy of larger ones with a smaller GPU memory footprint. Standard inference, however, runs a token's loops one after another, keeps a separate key-value cache for every loop and processes the prompt at full depth. We present FastLoop, a training-free inference library for looped models, with a CUDA engine and ports to llama.cpp and MLX. FastLoop runs the loops of consecutive tokens in p",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.43392",
+   "title": "Infinite-Width Limit of Transformers via Tensor Programs",
+   "date": "2026-12-27",
+   "authors": [
+    "Tansheng Zhu",
+    "Jian Li"
+   ],
+   "url": "https://arxiv.org/abs/2612.43392",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Infinite-width limits provide tractable descriptions of neural network computations at random initialization. Tensor Programs (Yang, 2019) provide a common framework for such analyses, but their original attention formulation uses $1/n$-scaled scalar dot-products with dimensionality $n$, which differs from the standard $1/\\sqrt{n}$ scaling (Vaswani et al., 2017). In this paper, we introduce a tensor program language with $1/\\sqrt{n}$-scaled scalar dot-products to preserve the randomness of atten",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.42705",
+   "title": "Transformer Depth Up-Scaling: An Infinite-Depth Perspective",
+   "date": "2026-12-26",
+   "authors": [
+    "Tianyi Han",
+    "Zicheng Qiu",
+    "Hongfeng Zhou",
+    "Dongdong Zhan",
+    "Zhensheng Di",
+    "Lili Jia"
+   ],
+   "url": "https://arxiv.org/abs/2612.42705",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Progressive training iteratively up-scales small checkpoints to reduce the cost of training large language models. We observe that, as base-model depth increases, layer concatenation leads to greater performance degradation immediately after up-scaling, whereas in-place stacking becomes more stable. Inspired by this depth-dependence trend, we consider an infinite-depth formulation of Transformers, treating depth up-scaling as continuation of parameters and study the consistency problems with a c",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.41996",
+   "title": "The Generalist Edge: Revisiting Speculative Decoding for Looped Transformers",
+   "date": "2026-12-25",
+   "authors": [
+    "Shengyin Sun",
+    "Yiming Li",
+    "Xianzhi Yu",
+    "Ying Zhang",
+    "Weihua He",
+    "Yaoyuan Wang"
+   ],
+   "url": "https://arxiv.org/abs/2612.41996",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Looped transformers apply shared layers repeatedly, exposing tentative predictions before the final pass. Loop-aware methods can overlap early drafts or screened copies with verification. Yet predicting earlier does not guarantee decoding faster. We compare four general-purpose methods with five loop-aware baselines across model families, math and code tasks, and serving loads. In each setting we tested, the fastest method uses a trained parallel drafter originally designed for conventional tran",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.41726",
+   "title": "U-Loop: Rethinking Recurrent Computation in Looped Transformers",
+   "date": "2026-12-25",
+   "authors": [
+    "Yanzuo Jiang",
+    "Tonghan Wang"
+   ],
+   "url": "https://arxiv.org/abs/2612.41726",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Looped Transformers increase effective depth by repeatedly executing shared layers. Existing training-free methods typically allocate the same amount of computation to each recurrent iteration. We therefore introduce U-Loop, a training-free architecture that allows recurrent spans to contract and expand across iterations while retaining a common terminal layer. To identify effective schedules without expensive downstream evaluations, we propose Entropy-Aware Recurrent Scheduling (EARS), an offli",
+   "cites_seeds": []
+  },
   {
    "id": "2612.41432",
    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
