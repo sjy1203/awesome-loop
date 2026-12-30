@@ -10,7 +10,7 @@ English · [简体中文](../zh/2611.31094.md) · [Back to the list](../../READM
 
 > Finetune a pretrained LLM into a prelude-core-coda loop whose core layers attend over the block outputs of the previous loop, with a trained loop-aware key on each source.
 
-**Category**: Architecture: cross-pass state and residuals · **Status**: draft (numbers not yet re-checked) · **Impact**: cites 11 (+10) · stars 137 (+41) · HF upvotes 27 (+1)
+**Category**: Architecture: cross-pass state and residuals · **Status**: draft (numbers not yet re-checked) · **Impact**: cites 13 (+12) · stars 138 (+42) · HF upvotes 27 (+1)
 
 [paper](https://arxiv.org/abs/2611.31094) · [code](https://github.com/NUS-HPC-AI-Lab/LoopRes) · [weights](https://huggingface.co/oahzxl/LoopRes-Qwen3-1.7B)
 
@@ -556,7 +556,7 @@ English · [简体中文](../zh/2611.07211.md) · [Back to the list](../../READM
 
 > Serve looped Transformers with fewer core loops for ordinary prompt tokens than for the last prompt token and the decoded tokens, run the deep tail as a compact batch in vLLM, and lower prefilling depth when the queue grows.
 
-**Category**: Systems and inference · **Status**: draft (numbers not yet re-checked) · **Impact**: cites 6 (+4)
+**Category**: Systems and inference · **Status**: draft (numbers not yet re-checked) · **Impact**: cites 7 (+5)
 
 [paper](https://arxiv.org/abs/2611.07211)
 
@@ -825,7 +825,7 @@ English · [简体中文](../zh/2604.12946.md) · [Back to the list](../../READM
 
 > Constrain the loop's injection to a stable negative-diagonal form, sample depth per sequence, and fit training and test-time scaling laws for looping at fixed parameter count.
 
-**Category**: Scaling and budget · **Status**: draft (numbers not yet re-checked) · **Impact**: cites 131 (+32) · stars 195 (-1) · HF upvotes 11
+**Category**: Scaling and budget · **Status**: draft (numbers not yet re-checked) · **Impact**: cites 133 (+34) · stars 195 (-1) · HF upvotes 11
 
 [paper](https://arxiv.org/abs/2604.12946) · [code](https://github.com/sandyresearch/parcae) · [project](https://sandyresearch.github.io/parcae/) · [weights](https://huggingface.co/SandyResearch/parcae-140m)
 
@@ -1095,7 +1095,7 @@ English · [简体中文](../zh/2511.07384.md) · [Back to the list](../../READM
 
 > Turn pretrained 1B models into prelude-core-coda recurrent models by dropping middle layers and looping a block, then keep training while a curriculum raises the mean recurrence.
 
-**Category**: Training and retrofitting · **Status**: draft (numbers not yet re-checked) · **Impact**: cites 122 (+36) · stars 74 (+2) · HF upvotes 21
+**Category**: Training and retrofitting · **Status**: draft (numbers not yet re-checked) · **Impact**: cites 124 (+38) · stars 74 (+2) · HF upvotes 21
 
 [paper](https://arxiv.org/abs/2511.07384) · [code](https://github.com/mcleish7/retrofitting-recurrence) · [weights](https://huggingface.co/collections/tomg-group-umd/retrofitting-recurrence)
 
@@ -1235,7 +1235,7 @@ English · [简体中文](../zh/2510.25741.md) · [Back to the list](../../READM
 
 > Pre-train a weight-tied layer stack that repeats 4 times, with a learned exit gate, on 7.7T tokens; the authors report that the 1.4B and 2.6B models match dense models of up to 12B parameters.
 
-**Category**: Depth control · **Status**: draft (numbers not yet re-checked) · **Impact**: cites 429 (+153) · HF upvotes 147 (+1) · HN points 84
+**Category**: Depth control · **Status**: draft (numbers not yet re-checked) · **Impact**: cites 441 (+165) · HF upvotes 147 (+1) · HN points 84
 
 [paper](https://arxiv.org/abs/2510.25741) · [project](https://ouro-llm.github.io) · [weights](https://huggingface.co/ByteDance/Ouro-1.4B)
 
@@ -1397,7 +1397,7 @@ English · [简体中文](../zh/2510.24824.md) · [Back to the list](../../READM
 
 > Run loop l of token i in the same forward pass as loop l+1 of token i-1, let later loops reuse the first loop's KV plus a gated SWA, and a looped model decodes at close to unlooped latency and KV.
 
-**Category**: Systems and inference · **Status**: draft (numbers not yet re-checked) · **Impact**: cites 54 (+14) · HF upvotes 18 · HN points 3
+**Category**: Systems and inference · **Status**: draft (numbers not yet re-checked) · **Impact**: cites 55 (+15) · HF upvotes 18 · HN points 3
 
 [paper](https://arxiv.org/abs/2510.24824)
 
@@ -1533,7 +1533,7 @@ English · [简体中文](../zh/2507.10524.md) · [Back to the list](../../READM
 
 > Routers give each token its own number of passes through a shared middle block, and each pass caches KV only for its active tokens; at equal training FLOPs MoR beats fixed-depth recursive baselines and often vanilla, with fewer parameters.
 
-**Category**: Depth control · **Status**: draft (numbers not yet re-checked) · **Impact**: cites 317 (+94) · stars 667 (+14) · HF upvotes 74 · HN points 5
+**Category**: Depth control · **Status**: draft (numbers not yet re-checked) · **Impact**: cites 322 (+99) · stars 667 (+14) · HF upvotes 74 · HN points 5
 
 [paper](https://arxiv.org/abs/2507.10524) · [code](https://github.com/raymin0223/mixture_of_recursions) · [weights](https://drive.google.com/drive/folders/1pYKJOu2aBGC-jgoWbfP6T_vqEYtUVxa4)
 
@@ -1678,7 +1678,7 @@ English · [简体中文](../zh/2502.05171.md) · [Back to the list](../../READM
 
 > Pretrain a 3.5B prelude-core-coda transformer with a randomly sampled number of core iterations, so test-time compute scales by iterating the core more.
 
-**Category**: Architecture: where to loop, what to share · **Status**: draft (numbers not yet re-checked) · **Impact**: cites 884 (+246) · stars 1,009 (+5) · HF upvotes 162 · HN points 150
+**Category**: Architecture: where to loop, what to share · **Status**: draft (numbers not yet re-checked) · **Impact**: cites 904 (+266) · stars 1,010 (+6) · HF upvotes 162 · HN points 150
 
 [paper](https://arxiv.org/abs/2502.05171) · [code](https://github.com/seal-rg/recurrent-pretraining) · [weights](https://huggingface.co/tomg-group-umd/huginn-0125)
 

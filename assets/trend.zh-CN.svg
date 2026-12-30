@@ -10,13 +10,13 @@
 <line x1="84" y1="318.0" x2="1224" y2="318.0" stroke="#1d2947" stroke-width="1"/>
 <text x="72" y="322.0" text-anchor="end" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" fill="#6f7fa3">0</text>
 <line x1="84" y1="268.0" x2="1224" y2="268.0" stroke="#1d2947" stroke-width="1"/>
-<text x="72" y="272.0" text-anchor="end" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" fill="#6f7fa3">62.5</text>
+<text x="72" y="272.0" text-anchor="end" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" fill="#6f7fa3">75</text>
 <line x1="84" y1="218.0" x2="1224" y2="218.0" stroke="#1d2947" stroke-width="1"/>
-<text x="72" y="222.0" text-anchor="end" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" fill="#6f7fa3">125</text>
+<text x="72" y="222.0" text-anchor="end" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" fill="#6f7fa3">150</text>
 <line x1="84" y1="168.0" x2="1224" y2="168.0" stroke="#1d2947" stroke-width="1"/>
-<text x="72" y="172.0" text-anchor="end" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" fill="#6f7fa3">187.5</text>
+<text x="72" y="172.0" text-anchor="end" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" fill="#6f7fa3">225</text>
 <line x1="84" y1="118.0" x2="1224" y2="118.0" stroke="#1d2947" stroke-width="1"/>
-<text x="72" y="122.0" text-anchor="end" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" fill="#6f7fa3">250</text>
+<text x="72" y="122.0" text-anchor="end" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" fill="#6f7fa3">300</text>
 <line x1="84.0" y1="318" x2="84.0" y2="323" stroke="#3b4a6e"/>
 <text x="84.0" y="340" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#8b9bc0">2018</text>
 <line x1="214.3" y1="318" x2="214.3" y2="323" stroke="#3b4a6e"/>
@@ -35,23 +35,23 @@
 <text x="996.0" y="340" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#8b9bc0">2025</text>
 <line x1="1126.3" y1="318" x2="1126.3" y2="323" stroke="#3b4a6e"/>
 <text x="1126.3" y="340" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#8b9bc0">2026</text>
-<path d="M84.0,318.0 L116.6,318.0 L149.1,317.2 L181.7,317.2 L214.3,317.2 L246.9,315.6 L279.4,317.2 L312.0,316.4 L344.6,315.6 L377.1,317.2 L409.7,318.0 L442.3,318.0 L474.9,318.0 L507.4,317.2 L540.0,314.8 L572.6,316.4 L605.1,317.2 L637.7,315.6 L670.3,316.4 L702.9,317.2 L735.4,314.8 L768.0,317.2 L800.6,317.2 L833.1,314.0 L865.7,315.6 L898.3,315.6 L930.9,316.4 L963.4,310.8 L996.0,313.2 L1028.6,314.8 L1061.1,315.6 L1093.7,306.8 L1126.3,302.0 L1158.9,278.0 L1191.4,253.2 L1191.4,318 L84.0,318 Z" fill="url(#fill)"/>
-<path d="M84.0,318.0 L116.6,318.0 L149.1,317.2 L181.7,317.2 L214.3,317.2 L246.9,315.6 L279.4,317.2 L312.0,316.4 L344.6,315.6 L377.1,317.2 L409.7,318.0 L442.3,318.0 L474.9,318.0 L507.4,317.2 L540.0,314.8 L572.6,316.4 L605.1,317.2 L637.7,315.6 L670.3,316.4 L702.9,317.2 L735.4,314.8 L768.0,317.2 L800.6,317.2 L833.1,314.0 L865.7,315.6 L898.3,315.6 L930.9,316.4 L963.4,310.8 L996.0,313.2 L1028.6,314.8 L1061.1,315.6 L1093.7,306.8 L1126.3,302.0 L1158.9,278.0 L1191.4,253.2" fill="none" stroke="url(#stroke)" stroke-width="2.6" stroke-linejoin="round"/>
-<path d="M1191.4,253.2 L1224.0,122.0" fill="none" stroke="#c084fc" stroke-width="2" stroke-dasharray="4 4"/>
-<circle cx="1224.0" cy="122.0" r="4" fill="#0b1020" stroke="#c084fc" stroke-width="2"/>
-<text x="1214.0" y="110.0" text-anchor="end" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600" fill="#d8b4fe">2026 Q4: 245*</text>
-<circle cx="1191.4" cy="253.2" r="4.5" fill="#c084fc"/>
-<text x="1181.4" y="241.2" text-anchor="end" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600" fill="#e9d5ff">2026 Q3: 81</text>
-<line x1="149.1" y1="317.2" x2="149.1" y2="282.0" stroke="#55648a" stroke-dasharray="2 3"/>
-<circle cx="149.1" cy="317.2" r="3" fill="#67e8f9"/>
+<path d="M84.0,318.0 L116.6,318.0 L149.1,317.3 L181.7,317.3 L214.3,317.3 L246.9,316.0 L279.4,317.3 L312.0,316.7 L344.6,316.0 L377.1,317.3 L409.7,318.0 L442.3,318.0 L474.9,318.0 L507.4,317.3 L540.0,315.3 L572.6,316.7 L605.1,317.3 L637.7,316.0 L670.3,316.7 L702.9,317.3 L735.4,315.3 L768.0,317.3 L800.6,317.3 L833.1,314.7 L865.7,316.0 L898.3,316.0 L930.9,316.7 L963.4,312.0 L996.0,314.0 L1028.6,315.3 L1061.1,316.0 L1093.7,308.7 L1126.3,304.7 L1158.9,284.7 L1191.4,264.0 L1191.4,318 L84.0,318 Z" fill="url(#fill)"/>
+<path d="M84.0,318.0 L116.6,318.0 L149.1,317.3 L181.7,317.3 L214.3,317.3 L246.9,316.0 L279.4,317.3 L312.0,316.7 L344.6,316.0 L377.1,317.3 L409.7,318.0 L442.3,318.0 L474.9,318.0 L507.4,317.3 L540.0,315.3 L572.6,316.7 L605.1,317.3 L637.7,316.0 L670.3,316.7 L702.9,317.3 L735.4,315.3 L768.0,317.3 L800.6,317.3 L833.1,314.7 L865.7,316.0 L898.3,316.0 L930.9,316.7 L963.4,312.0 L996.0,314.0 L1028.6,315.3 L1061.1,316.0 L1093.7,308.7 L1126.3,304.7 L1158.9,284.7 L1191.4,264.0" fill="none" stroke="url(#stroke)" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M1191.4,264.0 L1224.0,149.3" fill="none" stroke="#c084fc" stroke-width="2" stroke-dasharray="4 4"/>
+<circle cx="1224.0" cy="149.3" r="4" fill="#0b1020" stroke="#c084fc" stroke-width="2"/>
+<text x="1214.0" y="137.3" text-anchor="end" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600" fill="#d8b4fe">2026 Q4: 253*</text>
+<circle cx="1191.4" cy="264.0" r="4.5" fill="#c084fc"/>
+<text x="1181.4" y="252.0" text-anchor="end" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600" fill="#e9d5ff">2026 Q3: 81</text>
+<line x1="149.1" y1="317.3" x2="149.1" y2="282.0" stroke="#55648a" stroke-dasharray="2 3"/>
+<circle cx="149.1" cy="317.3" r="3" fill="#67e8f9"/>
 <text x="155.1" y="278.0" text-anchor="start" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#c7d2fe">Universal Transformers<tspan fill="#8b9bc0" font-size="10.5"> (Google)</tspan></text>
-<line x1="996.0" y1="313.2" x2="996.0" y2="282.0" stroke="#55648a" stroke-dasharray="2 3"/>
-<circle cx="996.0" cy="313.2" r="3" fill="#67e8f9"/>
+<line x1="996.0" y1="314.0" x2="996.0" y2="282.0" stroke="#55648a" stroke-dasharray="2 3"/>
+<circle cx="996.0" cy="314.0" r="3" fill="#67e8f9"/>
 <text x="1002.0" y="278.0" text-anchor="start" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#c7d2fe">Huginn<tspan fill="#8b9bc0" font-size="10.5"> (UMD / ELLIS)</tspan></text>
-<line x1="1093.7" y1="306.8" x2="1093.7" y2="222.0" stroke="#55648a" stroke-dasharray="2 3"/>
-<circle cx="1093.7" cy="306.8" r="3" fill="#67e8f9"/>
+<line x1="1093.7" y1="308.7" x2="1093.7" y2="222.0" stroke="#55648a" stroke-dasharray="2 3"/>
+<circle cx="1093.7" cy="308.7" r="3" fill="#67e8f9"/>
 <text x="1087.7" y="218.0" text-anchor="end" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#c7d2fe">Ouro<tspan fill="#8b9bc0" font-size="10.5"> (ByteDance Seed)</tspan></text>
-<line x1="1224.0" y1="122.0" x2="1224.0" y2="80.0" stroke="#55648a" stroke-dasharray="2 3"/>
-<circle cx="1224.0" cy="122.0" r="3" fill="#67e8f9"/>
-<text x="1218.0" y="76.0" text-anchor="end" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#c7d2fe">Inkling 2 Mini<tspan fill="#8b9bc0" font-size="10.5"> (Thinking Machines)</tspan><tspan fill="#64748b"> · </tspan>GLM-5.4<tspan fill="#8b9bc0" font-size="10.5"> (Z.ai)</tspan></text>
+<line x1="1224.0" y1="149.3" x2="1224.0" y2="107.3" stroke="#55648a" stroke-dasharray="2 3"/>
+<circle cx="1224.0" cy="149.3" r="3" fill="#67e8f9"/>
+<text x="1218.0" y="103.3" text-anchor="end" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#c7d2fe">Inkling 2 Mini<tspan fill="#8b9bc0" font-size="10.5"> (Thinking Machines)</tspan><tspan fill="#64748b"> · </tspan>GLM-5.4<tspan fill="#8b9bc0" font-size="10.5"> (Z.ai)</tspan></text>
 </svg>
