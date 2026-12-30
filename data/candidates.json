@@ -1,6 +1,188 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "candidates": [
+  {
+   "id": "2612.46794",
+   "title": "Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models",
+   "date": "2026-12-29",
+   "authors": [
+    "Zhixu Du",
+    "Yuhan Cheng",
+    "Hancheng Ye",
+    "Dongting Li",
+    "Mingyuan Ma",
+    "Hai Helen Li"
+   ],
+   "url": "https://arxiv.org/abs/2612.46794",
+   "terms": [
+    "looped language model",
+    "looped language models",
+    "looped model",
+    "looped models"
+   ],
+   "abstract": "Looped language models reuse one block of layers many times per token, and every loop reads the whole key-value (K/V) cache again. At a 4K context, a model with 32 loops reads 11\\,GB to generate one token, and with 64 concurrent requests these reads take 82\\% of a decode step. The cached keys and values do not change between loops, so one read could serve them all. Reusing an early read as it is, however, loses 12 of 62 points on RULER, a long-context benchmark. We find that what the context say",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.46746",
+   "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+   "date": "2026-12-29",
+   "authors": [
+    "Zhiyi Hong",
+    "Shilin Li",
+    "Shoukun Han",
+    "Yuyang Ding",
+    "Mingqing Yuan",
+    "Juntao Li"
+   ],
+   "url": "https://arxiv.org/abs/2612.46746",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context. We show that retaining access to this context does not require updating every position at every layer. In Shared-KV Transformers, upper layers can read keys and values (KV) computed by lower layers. We introduce LossSlice, which traces dependencies from supervised positions and distrib",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.46493",
+   "title": "CASS: Critical-Path-Aware Scheduling for Self-Speculative Decoding in Looped Language Models",
+   "date": "2026-12-29",
+   "authors": [
+    "Xinpei Gao"
+   ],
+   "url": "https://arxiv.org/abs/2612.46493",
+   "terms": [
+    "looped language model",
+    "looped language models",
+    "looped model"
+   ],
+   "abstract": "Looped language models scale effective depth and latent reasoning by reusing shared Transformer blocks, but sequential per-token recurrence severely bottlenecks autoregressive decoding. Self-speculative decoding pipelines candidate tokens across positions and depths; however, indiscriminately expanding execution batches wastes compute on rejected branches and inflates per-step latency. We propose CASS (Critical-Path-Aware Scheduling for Self-Speculative Decoding), an online framework that couple",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.46180",
+   "title": "From Weight Sharing to Circuit Reuse: Enabling Silent Serial Computation in Looped Transformers",
+   "date": "2026-12-29",
+   "authors": [
+    "Boxuan Jiang",
+    "Lingyu Li",
+    "Yan Teng",
+    "Xia Hu"
+   ],
+   "url": "https://arxiv.org/abs/2612.46180",
+   "terms": [
+    "looped transformer",
+    "looped transformers",
+    "looped model",
+    "looped models"
+   ],
+   "abstract": "Why can language models without chain of thought (CoT) solve difficult arithmetic in isolation yet stall when composing it serially? Prior work attributed this reversal blocking to exact arithmetic circuits concentrating near output layers. Across 37 models and 143 operators, we decompose single-forward-pass serial computation into single execution (solving an operator alone), transfer (passing its result downstream), and re-execution (invoking the same operator repeatedly in one pass without al",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.46094",
+   "title": "Weight-Space Programming as Compilation",
+   "date": "2026-12-29",
+   "authors": [
+    "Ahmed Bahloul"
+   ],
+   "url": "https://arxiv.org/abs/2612.46094",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and carries no formal guarantees. We introduce wsp-compiler, an open-source framework for deterministic weight-space programming that separates writing readable Python logic from generating PyTorch weights, using neither gradient descent nor LLM",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.45988",
+   "title": "LeapStep: Learning to Reduce Recurrent Computation in Looped Transformers",
+   "date": "2026-12-29",
+   "authors": [
+    "Xuanqi Zhang",
+    "Yushu Li",
+    "Jiaqi Liu",
+    "Xiaoxiao Li"
+   ],
+   "url": "https://arxiv.org/abs/2612.45988",
+   "terms": [
+    "looped transformer",
+    "looped transformers",
+    "looped model",
+    "looped models"
+   ],
+   "abstract": "How much of a looped Transformer's computation can be predicted and avoided? Across eight looped models, a linear map of the first hidden-state update (the residual) explains 23% to 83% of the variance in the next update. We study how this predictability translates into faster inference on Huginn, a 3.5B-parameter looped Transformer. First, a single update can predict how the trajectory will turn. When we predict the state at pass 32 from pass 2, most of the reduction in squared error comes from",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.45939",
+   "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+   "date": "2026-12-29",
+   "authors": [
+    "Xiaoyang Chen",
+    "Zefeng He",
+    "Xinyu Zhang",
+    "Yunkai Chai",
+    "Dehong Zheng",
+    "Jingyi Yang"
+   ],
+   "url": "https://arxiv.org/abs/2612.45939",
+   "terms": [
+    "looped transformer",
+    "looped transformers",
+    "looped llm",
+    "looped llms",
+    "looped model",
+    "looped models"
+   ],
+   "abstract": "Looped Transformers repeatedly apply a shared block of layers per token, which inherently entails parameter reuse. Although recent looped LLMs report higher accuracy alongside shorter Chain-of-Thought (CoT) responses, prior studies do not isolate the effect of parameter reuse, leaving open whether parameter reuse itself yields these gains. Across six open-weight models under an identical long-CoT SFT setup, we test this directly by comparing weight-tied (Shared) pretrained looped models against ",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.45637",
+   "title": "TransLoopMPC: Model Predictive Control of Internal Computational Dynamics in Looped Transformers",
+   "date": "2026-12-28",
+   "authors": [
+    "Athanasios Zeris"
+   ],
+   "url": "https://arxiv.org/abs/2612.45637",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Language models based on Transformers form predictions from internal representations that are refined through successive computational operations. Looped Transformers make this refinement explicit by reusing the same layers before selecting an output token. We investigate whether model predictive control (MPC) can guide this process during inference without retraining the language model. TransLoopMPC measures intermediate output distributions and changes in hidden representations, and uses an id",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.45524",
+   "title": "Looping in Context: Node Classification with Looped Prior-Fitted Networks",
+   "date": "2026-12-28",
+   "authors": [
+    "Jeongwhan Choi",
+    "Jonghyeok Shin",
+    "Jongwoo Kim",
+    "Woosung Kang",
+    "Noseong Park"
+   ],
+   "url": "https://arxiv.org/abs/2612.45524",
+   "terms": [
+    "looped transformer"
+   ],
+   "abstract": "Prior-fitted networks (PFNs) for graphs classify nodes on arbitrary graphs in a single forward pass. However, how their predictions are formed across layers remains unclear. For tabular foundation models, mechanistic studies show that depth performs iterative refinement and that a single looped transformer block can recover a full-depth model. We investigate whether this holds for graphs, where each layer also performs one hop of propagation. Six mechanistic experiments on the 12-layer NodePFN a",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.45239",
+   "title": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
+   "date": "2026-12-28",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.45239",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers"
+   ]
+  },
   {
    "id": "2612.44685",
    "title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
@@ -127,6 +309,31 @@
    "cites_seeds": []
   },
   {
+   "id": "2612.43344",
+   "title": "Equivariance and Minimum Head Counts in Looped Self-Attention",
+   "date": "2026-12-27",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.43344",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers"
+   ]
+  },
+  {
+   "id": "2612.42720",
+   "title": "LoopIn: Closed-Loop Latent Reasoning with Frozen Large Language Models",
+   "date": "2026-12-26",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.42720",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers",
+    "MoR"
+   ]
+  },
+  {
    "id": "2612.42705",
    "title": "Transformer Depth Up-Scaling: An Infinite-Depth Perspective",
    "date": "2026-12-26",
@@ -147,6 +354,18 @@
    "cites_seeds": []
   },
   {
+   "id": "2612.42556",
+   "title": "Folding Pretrained Tabular Foundation Models",
+   "date": "2026-12-26",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.42556",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers"
+   ]
+  },
+  {
    "id": "2612.41996",
    "title": "The Generalist Edge: Revisiting Speculative Decoding for Looped Transformers",
    "date": "2026-12-25",
@@ -165,6 +384,18 @@
    ],
    "abstract": "Looped transformers apply shared layers repeatedly, exposing tentative predictions before the final pass. Loop-aware methods can overlap early drafts or screened copies with verification. Yet predicting earlier does not guarantee decoding faster. We compare four general-purpose methods with five loop-aware baselines across model families, math and code tasks, and serving loads. In each setting we tested, the fastest method uses a trained parallel drafter originally designed for conventional tran",
    "cites_seeds": []
+  },
+  {
+   "id": "2612.41873",
+   "title": "APUS-Reflex4-10M: A Unified Foundation Architecture for Zero-CoT Multimodal Decision Modeling at 10M-Token Scale",
+   "date": "2026-12-25",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.41873",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers"
+   ]
   },
   {
    "id": "2612.41726",
@@ -262,6 +493,18 @@
    ],
    "abstract": "We present ACE Music v1 Flash, a text-to-song model that (1) stays small enough for consumer devices without giving up model depth, and (2) streams audio long before the full song is generated. To achieve (1), we use a looped Transformer that, given a user prompt, writes a song plan, an optional ABC score (melody and chords in text notation) and 25 Hz semantic music tokens. By reusing its eight middle layers, a Transformer with only 1.95B parameters executes 32 layers per token at its default de",
    "cites_seeds": []
+  },
+  {
+   "id": "2612.43567",
+   "title": "Loop-Aware Compression for Looped Mixture-of-Experts: Pass-Stratified Expert Pruning and L2-Anchored Differentiable GGUF Block-Scale Distillation",
+   "date": "2026-12-23",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.43567",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Universal Transformers"
+   ]
   },
   {
    "id": "2612.39962",
