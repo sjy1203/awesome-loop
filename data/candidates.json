@@ -1,6 +1,73 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "candidates": [
+  {
+   "id": "2612.51096",
+   "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+   "date": "2026-12-31",
+   "authors": [
+    "Shivesh Rane"
+   ],
+   "url": "https://arxiv.org/abs/2612.51096",
+   "terms": [
+    "loop transformer",
+    "loop transformers"
+   ],
+   "abstract": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential reasoning from text into hidden loops. I test this via controlled GRPO on TML-d24-varloop-research (Thinking Machines Lab's 26.4B MoE model with 12 looped core layers), fixing base weights, prompts, Lo",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.50820",
+   "title": "LoopDive: Cross-Depth Coupling for Speculative Decoding in Looped Transformers",
+   "date": "2026-12-31",
+   "authors": [
+    "Muhan Xiao",
+    "Shijian Li"
+   ],
+   "url": "https://arxiv.org/abs/2612.50820",
+   "terms": [
+    "looped transformer",
+    "looped transformers",
+    "looped language model",
+    "looped language models"
+   ],
+   "abstract": "Looped language models reuse the same layers across depth, allowing a speculative decoder to verify one block while drafting the next. Starting early requires anticipating how many proposals the verifier will accept and which token it will emit next. Guessing this boundary incorrectly wastes the draft, while waiting leaves less time to prepare it. We introduce LoopDive, a speculative decoder built on the observation that a boundary can be hard to predict yet easy to preserve. Many boundaries may",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.49994",
+   "title": "PassFlow: Serving Looped LMs One Pass at a Time",
+   "date": "2026-12-31",
+   "authors": [
+    "Ruiyang Ding",
+    "Zhicheng Xu",
+    "Xianlong Lv",
+    "Yuze Sun"
+   ],
+   "url": "https://arxiv.org/abs/2612.49994",
+   "terms": [
+    "looped transformer",
+    "looped transformers",
+    "depth recurrence"
+   ],
+   "abstract": "Looped Transformers can rival much larger models on selected benchmarks by applying a shared block of layers multiple times per token. Translating this parameter efficiency into efficient inference serving remains challenging. Although recurrent passes share weights, each pass may require a separate attention history. Existing parallelization strategies incur repeated communication across GPUs, while token-synchronous batching makes requests with fewer passes wait for those with more. We observe",
+   "cites_seeds": []
+  },
+  {
+   "id": "2612.49438",
+   "title": "Beyond Training Depth in Small Looped Transformers: When Gating Helps and When Solutions Drift",
+   "date": "2026-12-30",
+   "authors": [
+    "Luyuan Li"
+   ],
+   "url": "https://arxiv.org/abs/2612.49438",
+   "terms": [
+    "looped transformer",
+    "looped transformers"
+   ],
+   "abstract": "Weight-tied looped Transformers can solve a constraint problem at an intermediate step and later overwrite that solution. We study this trade-off on Sudoku, spanning-tree mazes, and unique-solution 3-SAT by separating fixed-round accuracy, post-solve retention, and verifier-halted solve rates. At width 96 under shared defaults, a single-stream model with a post-normalized candidate and a grouped linear gate (B-lin) exceeded an anchored decay baseline (A) by 7.8-39.8 percentage points at round 64",
+   "cites_seeds": []
+  },
   {
    "id": "2612.49145",
    "title": "Loocas: a skillful small looped neural network for global weather forecasting",
@@ -33,6 +100,18 @@
    ],
    "abstract": "Looped language models scale test-time computation by repeatedly applying a block of transformer layers. Despite weight sharing across loops, we find that a model can recall seemingly forgotten facts by running for fewer or more loops. On TOFU, negative preference optimization (NPO) induces forgetting at whichever loop we supervise in Ouro-2.6B, but not at all four loops. Even when we inject and unlearn facts only at loop 4, some remain accessible at loop 1. We observe uneven forgetting across l",
    "cites_seeds": []
+  },
+  {
+   "id": "2612.49068",
+   "title": "CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models",
+   "date": "2026-12-30",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.49068",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Huginn"
+   ]
   },
   {
    "id": "2612.48999",
@@ -91,6 +170,31 @@
    ],
    "abstract": "Looped diffusion language models run a shared block of layers for several loops within each denoising step. Their default decoder restarts the loops at every step and keeps a cache for every loop, although consecutive steps differ by only a few tokens. We find that the remedy of autoregressive looped models, fewer loops reading the deepest cache, fails here: tokens restarted from noise gain much less from that cache than tokens continuing from the previous step, and may even be harmed. We theref",
    "cites_seeds": []
+  },
+  {
+   "id": "2612.48634",
+   "title": "AdaWrite: Adaptive Write Depth Routing for Test-Time Training",
+   "date": "2026-12-30",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.48634",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "MoR"
+   ]
+  },
+  {
+   "id": "2612.48479",
+   "title": "R-DiT: Recursive Diffusion Transformers",
+   "date": "2026-12-30",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.48479",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Huginn",
+    "MoR"
+   ]
   },
   {
    "id": "2612.48228",
