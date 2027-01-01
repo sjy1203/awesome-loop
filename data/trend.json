@@ -23,7 +23,7 @@
   "weight-tied layers",
   "latent recurrence"
  ],
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "bins": [
   {
    "period": "2018Q1",
@@ -274,7 +274,14 @@
    "period": "2026Q4",
    "start": "2026-10-01",
    "end": "2026-12-31",
-   "count": 262,
+   "count": 266,
+   "partial": false
+  },
+  {
+   "period": "2027Q1",
+   "start": "2027-01-01",
+   "end": "2027-03-31",
+   "count": 0,
    "partial": true
   }
  ]
