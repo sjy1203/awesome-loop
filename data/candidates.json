@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "candidates": [
   {
    "id": "2612.51096",
@@ -15,6 +15,18 @@
    ],
    "abstract": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential reasoning from text into hidden loops. I test this via controlled GRPO on TML-d24-varloop-research (Thinking Machines Lab's 26.4B MoE model with 12 looped core layers), fixing base weights, prompts, Lo",
    "cites_seeds": []
+  },
+  {
+   "id": "2612.50924",
+   "title": "Forecasting Short-Budget Reasoning Accuracy: Grid Artifacts, Extrapolation Limits, and Readout Sensitivity",
+   "date": "2026-12-31",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.50924",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Huginn"
+   ]
   },
   {
    "id": "2612.50820",
@@ -52,6 +64,19 @@
    ],
    "abstract": "Looped Transformers can rival much larger models on selected benchmarks by applying a shared block of layers multiple times per token. Translating this parameter efficiency into efficient inference serving remains challenging. Although recurrent passes share weights, each pass may require a separate attention history. Existing parallelization strategies incur repeated communication across GPUs, while token-synchronous batching makes requests with fewer passes wait for those with more. We observe",
    "cites_seeds": []
+  },
+  {
+   "id": "2612.49660",
+   "title": "A Coupled-Graph Theory of Foundation-Model Post-Training: Composition, Self-Training, and Inference",
+   "date": "2026-12-31",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.49660",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Huginn",
+    "Ouro"
+   ]
   },
   {
    "id": "2612.49438",
@@ -212,6 +237,18 @@
    ],
    "abstract": "Looped language models store a shared block of weights once but read it repeatedly to generate each token. We study the trade-off between accuracy and the number of weight bits read per token while keeping the stored weights and loop count fixed. We find that the lowest bits of shared weights often make similar corrections to a layer's output across consecutive loops, allowing later loops to reuse an earlier correction without rereading those bits. By choosing when to read the lowest bits and wh",
    "cites_seeds": []
+  },
+  {
+   "id": "2612.48191",
+   "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+   "date": "2026-12-30",
+   "authors": [],
+   "url": "https://arxiv.org/abs/2612.48191",
+   "terms": [],
+   "abstract": "",
+   "cites_seeds": [
+    "Ouro"
+   ]
   },
   {
    "id": "2612.48093",
